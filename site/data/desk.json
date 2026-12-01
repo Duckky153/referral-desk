@@ -9,7 +9,7 @@
     "id": "P08",
     "field": "urgency",
     "bar_without_it": 60,
-    "label": "Urgency, as marked",
+    "label": "Urgency",
     "rating": 68
    }
   ],
@@ -59,7 +59,7 @@
     "tick_between"
    ],
    "cause": "a tick drawn between two boxes",
-   "label": "Urgency, as marked"
+   "label": "Urgency"
   }
  ],
  "wrong": [
@@ -76,7 +76,7 @@
     "tick_between"
    ],
    "cause": "a tick drawn between two boxes",
-   "label": "Urgency, as marked",
+   "label": "Urgency",
    "cause_words": "The X sits between two boxes; the answer key says unclear."
   },
   {
@@ -106,7 +106,7 @@
     "tick_between"
    ],
    "cause": "a tick drawn between two boxes",
-   "label": "Urgency, as marked",
+   "label": "Urgency",
    "cause_words": "The X sits between two boxes; the answer key says unclear."
   }
  ],
@@ -123,7 +123,7 @@
    "tick_between"
   ],
   "cause": "a tick drawn between two boxes",
-  "label": "Urgency, as marked",
+  "label": "Urgency",
   "cause_words": "The X sits between two boxes; the answer key says unclear.",
   "max_rating": 80,
   "reads": 6
@@ -330,7 +330,7 @@
      "tier": 2,
      "contested": false,
      "planted": [],
-     "label": "Urgency, as marked",
+     "label": "Urgency",
      "group": "Referral",
      "box": [
       110,
@@ -562,7 +562,7 @@
      "tier": 2,
      "contested": false,
      "planted": [],
-     "label": "Urgency, as marked",
+     "label": "Urgency",
      "group": "Referral",
      "box": [
       110,
@@ -792,7 +792,7 @@
      "tier": 2,
      "contested": false,
      "planted": [],
-     "label": "Urgency, as marked",
+     "label": "Urgency",
      "group": "Referral",
      "box": [
       110,
@@ -1024,7 +1024,7 @@
      "tier": 2,
      "contested": false,
      "planted": [],
-     "label": "Urgency, as marked",
+     "label": "Urgency",
      "group": "Referral",
      "box": [
       110,
@@ -1256,7 +1256,7 @@
      "planted": [
       "no_urgency"
      ],
-     "label": "Urgency, as marked",
+     "label": "Urgency",
      "group": "Referral",
      "box": null
     },
@@ -1481,7 +1481,7 @@
      "tier": 2,
      "contested": false,
      "planted": [],
-     "label": "Urgency, as marked",
+     "label": "Urgency",
      "group": "Referral",
      "box": [
       110,
@@ -1713,7 +1713,7 @@
      "planted": [
       "no_urgency"
      ],
-     "label": "Urgency, as marked",
+     "label": "Urgency",
      "group": "Referral",
      "box": null
     },
@@ -1940,7 +1940,7 @@
      "tier": 2,
      "contested": false,
      "planted": [],
-     "label": "Urgency, as marked",
+     "label": "Urgency",
      "group": "Referral",
      "box": [
       110,
@@ -2170,7 +2170,7 @@
      "tier": 2,
      "contested": false,
      "planted": [],
-     "label": "Urgency, as marked",
+     "label": "Urgency",
      "group": "Referral",
      "box": [
       110,
@@ -2402,7 +2402,7 @@
      "tier": 2,
      "contested": false,
      "planted": [],
-     "label": "Urgency, as marked",
+     "label": "Urgency",
      "group": "Referral",
      "box": [
       110,
@@ -2636,7 +2636,7 @@
      "tier": 2,
      "contested": false,
      "planted": [],
-     "label": "Urgency, as marked",
+     "label": "Urgency",
      "group": "Referral",
      "box": [
       102,
@@ -2872,7 +2872,7 @@
      "planted": [
       "no_urgency"
      ],
-     "label": "Urgency, as marked",
+     "label": "Urgency",
      "group": "Referral",
      "box": [
       105,
@@ -3104,7 +3104,7 @@
      "tier": 2,
      "contested": false,
      "planted": [],
-     "label": "Urgency, as marked",
+     "label": "Urgency",
      "group": "Referral",
      "box": [
       106,
@@ -3336,7 +3336,7 @@
      "tier": 2,
      "contested": false,
      "planted": [],
-     "label": "Urgency, as marked",
+     "label": "Urgency",
      "group": "Referral",
      "box": [
       106,
@@ -3573,7 +3573,7 @@
       "tick_between"
      ],
      "cause": "a tick drawn between two boxes",
-     "label": "Urgency, as marked",
+     "label": "Urgency",
      "group": "Referral",
      "box": [
       106,
@@ -3807,7 +3807,7 @@
      "tier": 2,
      "contested": false,
      "planted": [],
-     "label": "Urgency, as marked",
+     "label": "Urgency",
      "group": "Referral",
      "box": [
       103,
@@ -4043,7 +4043,7 @@
      "planted": [
       "no_urgency"
      ],
-     "label": "Urgency, as marked",
+     "label": "Urgency",
      "group": "Referral",
      "box": [
       109,
@@ -4277,7 +4277,7 @@
      "tier": 2,
      "contested": false,
      "planted": [],
-     "label": "Urgency, as marked",
+     "label": "Urgency",
      "group": "Referral",
      "box": [
       104,
@@ -4511,7 +4511,7 @@
      "tier": 2,
      "contested": false,
      "planted": [],
-     "label": "Urgency, as marked",
+     "label": "Urgency",
      "group": "Referral",
      "box": [
       103,
@@ -4746,7 +4746,7 @@
       "tick_between"
      ],
      "cause": "a tick drawn between two boxes",
-     "label": "Urgency, as marked",
+     "label": "Urgency",
      "group": "Referral",
      "box": [
       107,
@@ -4980,7 +4980,7 @@
      "tier": 2,
      "contested": false,
      "planted": [],
-     "label": "Urgency, as marked",
+     "label": "Urgency",
      "group": "Referral",
      "box": [
       106,
@@ -5212,7 +5212,7 @@
      "tier": 2,
      "contested": false,
      "planted": [],
-     "label": "Urgency, as marked",
+     "label": "Urgency",
      "group": "Referral",
      "box": [
       106,
@@ -5445,7 +5445,7 @@
      "tier": 2,
      "contested": false,
      "planted": [],
-     "label": "Urgency, as marked",
+     "label": "Urgency",
      "group": "Referral",
      "box": [
       106,
@@ -5677,7 +5677,7 @@
      "tier": 2,
      "contested": false,
      "planted": [],
-     "label": "Urgency, as marked",
+     "label": "Urgency",
      "group": "Referral",
      "box": [
       106,
@@ -5909,7 +5909,7 @@
      "tier": 2,
      "contested": false,
      "planted": [],
-     "label": "Urgency, as marked",
+     "label": "Urgency",
      "group": "Referral",
      "box": [
       106,
@@ -6141,7 +6141,7 @@
      "tier": 2,
      "contested": false,
      "planted": [],
-     "label": "Urgency, as marked",
+     "label": "Urgency",
      "group": "Referral",
      "box": [
       106,
@@ -6373,7 +6373,7 @@
      "tier": 2,
      "contested": false,
      "planted": [],
-     "label": "Urgency, as marked",
+     "label": "Urgency",
      "group": "Referral",
      "box": [
       106,
@@ -6605,7 +6605,7 @@
      "tier": 2,
      "contested": false,
      "planted": [],
-     "label": "Urgency, as marked",
+     "label": "Urgency",
      "group": "Referral",
      "box": [
       106,
@@ -6837,7 +6837,7 @@
      "tier": 2,
      "contested": false,
      "planted": [],
-     "label": "Urgency, as marked",
+     "label": "Urgency",
      "group": "Referral",
      "box": [
       106,
@@ -7069,7 +7069,7 @@
      "tier": 2,
      "contested": false,
      "planted": [],
-     "label": "Urgency, as marked",
+     "label": "Urgency",
      "group": "Referral",
      "box": [
       106,

@@ -45,6 +45,7 @@ def desk():
     boxes = json.loads((HERE / "data" / "boxes.json").read_text())
     boxes.update(json.loads((HERE / "data" / "test-set" / "boxes-test.json").read_text()))
     labels = {f["id"]: f["label"] for f in FIELDS}
+    labels["urgency"] = "Urgency"   # the page's plain name; rules/fields.json keeps "Urgency, as marked"
     groups = {f["id"]: f["group"] for f in FIELDS}
     order = [f["id"] for f in FIELDS]
     logs = json.loads((HERE / "data" / "drawlog.json").read_text())

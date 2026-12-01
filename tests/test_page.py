@@ -91,25 +91,26 @@ class FirstScreen(unittest.TestCase):
         """The work area's first screen (top bar, headline, the line under it, the panel and the steps; not the
         sidebar), rebuilt from the same data and templates as site/app.js, is at most 150 words."""
         h, c, T = DESK["headline"], DESK["closest"], DESK["T"]
-        lines = ["Referral intake · testing an agent", f"{h['no_person']} of 30 referrals went through with no person.",
-                 "One of them carried a wrong field." if h["with_slip"] == 1 else "No wrong field went through.",
-                 f"{DESK['model']} rated how sure it was of each field, out of 100, on 30 made-up referrals. Fields under the bar of {T} went to a person; the answer key stands in for that person."]
+        lines = ["Referral intake", f"{h['no_person']} of 30 referrals got no human check.",
+                 "One of them had a wrong field." if h["with_slip"] == 1 else "No referral had a wrong field.",
+                 f"{DESK['model']} read 30 made-up referrals, filling 12 fields each and rating how sure it was of each, out of 100. Fields under the bar of {T} went to a person (in this test, the answer key)."]
         through = c["outcome"] == "slip"
-        lines += ["Went through wrong" if through else "The closest call", c["label"], str(c["read"]), "✦ Read by the agent",
+        lines += ["Wrong, not caught" if through else "The closest call", c["label"], str(c["read"]), "Read by the agent",
                   f"Rated {c['rating']}, over the bar." if through else f"Rated {c['rating']}, under the bar of {T}, so it went to a person.",
-                  "The X sits between two boxes; the answer key says unclear." if c["key"] == "unclear" else f"The answer key has {c['key']}."]
+                  "The X sits between two boxes. The answer key says unclear." if c["key"] == "unclear" else f"The answer key has {c['key']}."]
         origin = [x for x in DESK["bar"]["rests_on"] if x["field"] == c["field"]]
         if origin:
-            lines.append(f"The bar came from warm-up referrals, whose one miss was this kind of mark, rated {origin[0]['rating']}.")
+            lines.append(f"The bar was set to catch the warm-up round's one miss: this kind of mark, rated {origin[0]['rating']}.")
         higher = [t for t in DESK["thresholds"] if t["T"] > c["max_rating"]]
         if through and higher:
-            lines.append(f"A bar of {higher[0]['T']} catches it in all six reads of the page; {higher[0]['no_person']} of 30 still go through.")
-        lines += [f"Open referral {c['id'][1:]}", "Steps", "Rules: 12 fields, written first.", "Answer key checked by another model.",
-                  f"Bar: {T}, set by rule.", "One change, tested on new referrals.", DESK["change"]["sentence"]]
+            lines.append(f"A bar of {higher[0]['T']} catches it every time (six reads), and {higher[0]['no_person']} of 30 still get no check.")
+        lines += [f"Open referral {c['id'][1:]}", "Steps", "Rules: 12 fields, written first.",
+                  f"Answer key checked by another company's model: {DESK['audit']['scored_agree']} of {DESK['audit']['scored_of']} matched.",
+                  f"Bar: {T}, set on warm-up referrals.", "One prompt change on new referrals.", DESK["change"]["sentence"]]
         n = len(" ".join(lines).split())
         self.assertLessEqual(n, 150, f"{n} words on the first screen")
-        for fragment in ("rated how sure it was of each field, out of 100", "the answer key stands in for that person",
-                         "set by rule.", "whose one miss was this kind of mark"):
+        for fragment in ("filling 12 fields each and rating how sure it was of each, out of 100", "(in this test, the answer key)",
+                         "set on warm-up referrals.", "this kind of mark, rated "):
             self.assertIn(fragment, APP, fragment)
 
 

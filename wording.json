@@ -140,10 +140,6 @@
    "proof": "site/app.js::function subLine"
   },
   {
-   "text": "catches it in all",
-   "proof": "tests/test_page.py::test_bar90_catches_all"
-  },
-  {
    "text": "a referral marked with no urgency always goes to a person",
    "proof": "tests/test_score.py::test_five_outcomes"
   },
@@ -178,6 +174,10 @@
   {
    "text": "nothing on those 15 called for a change at all",
    "proof": "tests/test_page.py::test_rule_pick_none"
+  },
+  {
+   "text": "catches it every time (",
+   "proof": "tests/test_page.py::test_bar90_catches_all"
   }
  ]
 }

@@ -20,8 +20,8 @@ def og_html():
     cx0, cy0 = max(0, x0 - pad_x), max(0, y0 - pad_y)
     cw, ch = (x1 - x0) + pad_x * 2, (y1 - y0) + pad_y * 2
     s = min(1.6, 460 / cw, 230 / ch)
-    second = ("One of them carried a wrong field." if h["with_slip"] == 1 else
-              f"{h['with_slip']} of them carried a wrong field." if h["with_slip"] else "No wrong field went through.")
+    second = ("One of them had a wrong field." if h["with_slip"] == 1 else
+              f"{h['with_slip']} of them had a wrong field." if h["with_slip"] else "No referral had a wrong field.")
     went = "went through" if f["outcome"] == "slip" else "went to a person"
     key = "the answer key calls it unclear" if f["key"] == "unclear" else f"the answer key has {f['key']}"
     caption = f"Read as {f['read']} and rated {f['rating']}, so it {went}; {key}."
@@ -30,7 +30,7 @@ def og_html():
  <div style="background:#F2F0EC;border-right:1px solid #E9E7E1"></div>
  <div style="padding:64px 72px 56px;display:flex;flex-direction:column">
   <div style="font-size:22px;line-height:30px;color:#6B6762">Referral intake · made-up referrals</div>
-  <div style="font-size:54px;line-height:64px;margin-top:22px;letter-spacing:-0.5px">{h['no_person']} of 30 referrals went through with no person. {second}</div>
+  <div style="font-size:54px;line-height:64px;margin-top:22px;letter-spacing:-0.5px">{h['no_person']} of 30 referrals got no human check. {second}</div>
   <div style="display:flex;align-items:center;gap:36px;margin-top:auto">
    <div style="width:{round(cw * s)}px;height:{round(ch * s)}px;background-image:url(pages/{r['id']}.png);background-size:{round(1275 * s)}px {round(1650 * s)}px;background-position:{-round(cx0 * s)}px {-round(cy0 * s)}px;border:1px solid #E9E7E1;position:relative;flex:none">
     <span style="position:absolute;left:{round((x0 - cx0 - 6) * s)}px;top:{round((y0 - cy0 - 6) * s)}px;width:{round((x1 - x0 + 12) * s)}px;height:{round((y1 - y0 + 12) * s)}px;border:2px solid #925ED6;border-radius:6px;background:rgba(146,93,213,.10)"></span>
