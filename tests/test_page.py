@@ -93,23 +93,23 @@ class FirstScreen(unittest.TestCase):
         h, c, T = DESK["headline"], DESK["closest"], DESK["T"]
         lines = ["Referral intake · testing an agent", f"{h['no_person']} of 30 referrals went through with no person.",
                  "One of them carried a wrong field." if h["with_slip"] == 1 else "No wrong field went through.",
-                 f"{DESK['model']} rated how sure it was of each field, out of 100, on 30 made-up referrals. Fields under the bar of {T} went to a person; here the answer key stands in for that person."]
+                 f"{DESK['model']} rated how sure it was of each field, out of 100, on 30 made-up referrals. Fields under the bar of {T} went to a person; the answer key stands in for that person."]
         through = c["outcome"] == "slip"
         lines += ["Went through wrong" if through else "The closest call", c["label"], str(c["read"]), "✦ Read by the agent",
                   f"Rated {c['rating']}, over the bar." if through else f"Rated {c['rating']}, under the bar of {T}, so it went to a person.",
                   "The X sits between two boxes; the answer key says unclear." if c["key"] == "unclear" else f"The answer key has {c['key']}."]
         origin = [x for x in DESK["bar"]["rests_on"] if x["field"] == c["field"]]
         if origin:
-            lines.append(f"The bar came from warm-up referrals; their only wrong field was this kind of mark, rated {origin[0]['rating']}.")
+            lines.append(f"The bar came from warm-up referrals, whose one miss was this kind of mark, rated {origin[0]['rating']}.")
         higher = [t for t in DESK["thresholds"] if t["T"] > c["max_rating"]]
         if through and higher:
-            lines.append(f"A bar of {higher[0]['T']} catches it in all six reads, with {higher[0]['no_person']} of 30 still going through.")
+            lines.append(f"A bar of {higher[0]['T']} catches it in all six reads of the page; {higher[0]['no_person']} of 30 still go through.")
         lines += [f"Open referral {c['id'][1:]}", "Steps", "Rules: 12 fields, written first.", "Answer key checked by another model.",
                   f"Bar: {T}, set by rule.", "One change, tested on new referrals.", DESK["change"]["sentence"]]
         n = len(" ".join(lines).split())
         self.assertLessEqual(n, 150, f"{n} words on the first screen")
-        for fragment in ("rated how sure it was of each field, out of 100", "here the answer key stands in for that person",
-                         "set by rule.", "their only wrong field was this kind of mark"):
+        for fragment in ("rated how sure it was of each field, out of 100", "the answer key stands in for that person",
+                         "set by rule.", "whose one miss was this kind of mark"):
             self.assertIn(fragment, APP, fragment)
 
 

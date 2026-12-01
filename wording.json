@@ -64,10 +64,6 @@
  ],
  "allow": [
   {
-   "text": "their only wrong field was this kind of mark",
-   "proof": "tests/test_page.py::test_bar_origin"
-  },
-  {
    "text": "reads every page without the answers before the agent reads that half",
    "proof": "tests/test_page.py::test_keys_locked_before_reads"
   },

@@ -94,9 +94,9 @@
     var lines = [through ? "Rated " + f.rating + ", over the bar." :
       "Rated " + f.rating + ", under the bar of " + D.T + ", so it went to a person.", esc(keyLine(f, r))];
     var origin = D.bar.rests_on.filter(function (x) { return x.field === f.field; })[0];
-    if (origin) lines.push("The bar came from warm-up referrals; their only wrong field was this kind of mark, rated " + origin.rating + ".");
+    if (origin) lines.push("The bar came from warm-up referrals, whose one miss was this kind of mark, rated " + origin.rating + ".");
     var higher = D.thresholds.filter(function (t) { return t.T > c.max_rating; })[0];
-    if (through && higher) lines.push("A bar of " + higher.T + " catches it in all " + words(c.reads) + " reads, with " + higher.no_person + " of 30 still going through.");
+    if (through && higher) lines.push("A bar of " + higher.T + " catches it in all " + words(c.reads) + " reads of the page; " + higher.no_person + " of 30 still go through.");
     if (!through && lower) lines.push("At a bar of " + lower + ", it would have gone through wrong.");
     var cp = f.box ? crop(r, f, cropW()) : null;
     return "<h2>" + (through ? "Went through wrong" : "The closest call") + '</h2><div class="panel"><div class="label" style="margin-bottom:8px">' + esc(f.label) + "</div>" +
@@ -125,7 +125,7 @@
     var full = b.no_person_share >= 0.95 ? " That left no room for a rise of 5 points." : "";
     var surer = ch.surer.length ? " Its ratings on the wrong fields moved both ways: " + ch.surer.map(function (s) {
       return "referral " + s.id.slice(1) + "'s " + s.label + " " + s.way + " from " + s.before + " to " + s.after + (s.trial ? " in the trial" : "");
-    }).join(", ") + "." : "";
+    }).join(", ") + ". Reads this few can't tell that apart from run-to-run change." : "";
     return '<section class="change" id="change"><h2>One change, tested on 15 new referrals made after it was frozen</h2>' +
       '<p class="body what">Two sentences told the agent to rate a clear handwritten insurance ID like a typed one, and below 90 when a character could be read two ways.</p>' +
       "<table><thead><tr><th>Average of " + ch.reads_each + " reads of each referral</th><th>Before</th><th>After</th></tr></thead><tbody>" +
@@ -134,7 +134,7 @@
       "<tr><td>Wrong fields that went through</td><td class=num>" + num(b.slips) + "</td><td class=num>" + num(a.slips) + "</td></tr>" +
       "<tr><td>Insurance IDs read right but sent to a person</td><td class=num>" + num(avg(ch.target_needless[0])) + "</td><td class=num>" + num(avg(ch.target_needless[1])) + "</td></tr>" +
       "</tbody></table>" +
-      '<p class="note">Its goal, set before the first run, was 5 points more fields with no person and no more wrong fields going through. ' +
+      '<p class="note">Its goal, set in advance, was 5 points more fields with no person and no more wrong fields going through. ' +
       moved + (wrongMore ? ", and more wrong fields went through." : ".") + full + surer + "</p></section>";
   }
 
@@ -172,7 +172,7 @@
       "<h1>" + h.no_person + " of 30 referrals went through with no person. " +
       (h.with_slip === 1 ? "One of them carried a wrong field." : h.with_slip ? cap(words(h.with_slip)) + " of them carried a wrong field." : "No wrong field went through.") + "</h1>" +
       '<p class="body">' + esc(D.model) + " rated how sure it was of each field, out of 100, on 30 made-up referrals. Fields under the bar of " + D.T +
-      " went to a person; here the answer key stands in for that person.</p>" +
+      " went to a person; the answer key stands in for that person.</p>" +
       '<div class="grid2"><section class="hero">' + closest() + '</section><section class="steps">' + steps() + "</section></div>" +
       changeTable() + refsSection() +
       '<p class="foot">A model from another company read the 30 pages without the answers and matched the answer key on ' + D.audit.scored_agree + " of " + D.audit.scored_of + " fields.</p></div>";
