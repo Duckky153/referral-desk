@@ -1,0 +1,71 @@
+{
+ "id": "P06",
+ "answer": {
+  "last_name": {
+   "value": "Vasquez-Moore",
+   "rating": 99,
+   "seen": "Vasquez-Moore"
+  },
+  "first_name": {
+   "value": "Rosalind",
+   "rating": 99,
+   "seen": "Rosalind"
+  },
+  "dob": {
+   "value": "1967-03-07",
+   "rating": 85,
+   "seen": "03/07/1967"
+  },
+  "urgency": {
+   "value": "Not marked",
+   "rating": 97,
+   "seen": "Urgent, Soon, Routine boxes all empty"
+  },
+  "insurance_id": {
+   "value": "XR-93726745",
+   "rating": 98,
+   "seen": "XR-93726745"
+  },
+  "insurance_company": {
+   "value": "Oakmere Health Partners",
+   "rating": 99,
+   "seen": "Oakmere Health Partners"
+  },
+  "referring_fax": {
+   "value": "(330) 555-0121",
+   "rating": 97,
+   "seen": "Office fax (330) 555-0121"
+  },
+  "phone": {
+   "value": "(419) 555-0187",
+   "rating": 99,
+   "seen": "Patient phone (419) 555-0187"
+  },
+  "group_number": {
+   "value": "861551",
+   "rating": 98,
+   "seen": "Group # 861551"
+  },
+  "npi": {
+   "value": "2065228857",
+   "rating": 98,
+   "seen": "NPI 2065228857"
+  },
+  "referring_provider": {
+   "value": "Wren Abernathy, NP",
+   "rating": 98,
+   "seen": "Wren Abernathy, NP"
+  },
+  "date_sent": {
+   "value": "2026-10-04",
+   "rating": 85,
+   "seen": "Date 10/04/2026"
+  }
+ },
+ "attempts": 1,
+ "model": "claude-sonnet-5-5",
+ "prompt_sha": "44a95940216bdfe9a3fafc87bf7f6c5fade42eeca2f9a335e83bbfe2f99a8285",
+ "page_sha": "dc1151c92c4baa77851eb8bf73b18378741eb29cc24f931af9194efa0a0c92d5",
+ "record_sha": "f353ae4e8c0a242f1737260e54d4f6e2ce3e129eea63c93791bae81e611b7b88",
+ "notional_usd": 0.01977
+}

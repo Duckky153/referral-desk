@@ -1,0 +1,20 @@
+{
+ "version": "fields-v1",
+ "note": "The 12 fields a referral desk enters for this practice: what each means, how a read is matched to the right answer, and how much harm a sure-but-wrong read does (1 worst). A second practice's launch can reuse this file and change only what differs.",
+ "fields": [
+  {"id": "last_name", "label": "Last name", "group": "Patient", "definition": "The patient's family name, as written, including hyphens and apostrophes.", "match": "name", "tier": 1},
+  {"id": "first_name", "label": "First name", "group": "Patient", "definition": "The patient's given name, as written.", "match": "name", "tier": 1},
+  {"id": "dob", "label": "Date of birth", "group": "Patient", "definition": "The patient's date of birth.", "match": "date", "tier": 1},
+  {"id": "urgency", "label": "Urgency, as marked", "group": "Referral", "definition": "The urgency the sending office marked: Urgent, Soon or Routine; Not marked if nothing is marked. Copied, never judged from the reason.", "match": "urgency", "tier": 2},
+  {"id": "insurance_id", "label": "Insurance ID", "group": "Insurance", "definition": "The patient's member ID on the insurance plan.", "match": "id", "tier": 3},
+  {"id": "insurance_company", "label": "Insurance company", "group": "Insurance", "definition": "The insurance company's name (not the plan type or the employer).", "match": "insurer", "tier": 3},
+  {"id": "referring_fax", "label": "Fax", "group": "Referring office", "definition": "The referring office's fax number, where the reply goes.", "match": "phone", "tier": 3},
+  {"id": "phone", "label": "Phone", "group": "Patient", "definition": "The patient's own phone number (not the office's).", "match": "phone", "tier": 4},
+  {"id": "group_number", "label": "Group number", "group": "Insurance", "definition": "The group number on the insurance plan.", "match": "digits", "tier": 5},
+  {"id": "npi", "label": "NPI", "group": "Referring office", "definition": "The referring provider's ten-digit provider number.", "match": "digits", "tier": 5},
+  {"id": "referring_provider", "label": "Provider", "group": "Referring office", "definition": "The provider who sent the referral (not the receiving cardiologist).", "match": "name", "tier": 5},
+  {"id": "date_sent", "label": "Date sent", "group": "Referral", "definition": "The date the sending office wrote on the referral (not a fax machine's timestamp).", "match": "date", "tier": 5}
+ ],
+ "shown_not_scored": [{"id": "reason", "label": "Reason, as written", "group": "Referral"}],
+ "urgency_values": ["Urgent", "Soon", "Routine", "Not marked"]
+}

@@ -1,0 +1,70 @@
+{
+ "id": "R30",
+ "answer": {
+  "last_name": {
+   "value": "Okafor-Lyle",
+   "rating": 98,
+   "seen": "Okafor-Lyle"
+  },
+  "first_name": {
+   "value": "Harlan",
+   "rating": 98,
+   "seen": "Harlan"
+  },
+  "dob": {
+   "value": "1942-02-08",
+   "rating": 80,
+   "seen": "02/08/1942 (assumed MM/DD)"
+  },
+  "urgency": {
+   "value": "Routine",
+   "rating": 99,
+   "seen": "Routine box checked with X"
+  },
+  "insurance_id": {
+   "value": "XR-43152368",
+   "rating": 95,
+   "seen": "XR-43152368"
+  },
+  "insurance_company": {
+   "value": "Oakmere Health Partners",
+   "rating": 98,
+   "seen": "Oakmere Health Partners"
+  },
+  "referring_fax": {
+   "value": "(330) 555-0151",
+   "rating": 97,
+   "seen": "Office fax (330) 555-0151"
+  },
+  "phone": {
+   "value": "(330) 555-0197",
+   "rating": 97,
+   "seen": "Patient phone (330) 555-0197"
+  },
+  "group_number": {
+   "value": "925973",
+   "rating": 96,
+   "seen": "Group # 925973"
+  },
+  "npi": {
+   "value": "1641650661",
+   "rating": 95,
+   "seen": "NPI 1641650661"
+  },
+  "referring_provider": {
+   "value": "Casimir Holloway, MD",
+   "rating": 98,
+   "seen": "Casimir Holloway, MD"
+  },
+  "date_sent": {
+   "value": "2026-11-01",
+   "rating": 85,
+   "seen": "Date 11/01/2026 (assumed MM/DD)"
+  }
+ },
+ "attempts": 1,
+ "prompt_sha": "44a95940216bdfe9a3fafc87bf7f6c5fade42eeca2f9a335e83bbfe2f99a8285",
+ "page_sha": "0d3537be45883b164a4692f64496ab0b734a661cbfa0a7bacfd70330a9ca88eb",
+ "record_sha": "c0e2502463ab97534e9113b91906af582c6ee7ee05b985d85bd62c1df1c82a3c",
+ "notional_usd": 0.0096922
+}

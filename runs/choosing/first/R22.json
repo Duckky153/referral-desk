@@ -1,0 +1,71 @@
+{
+ "id": "R22",
+ "answer": {
+  "last_name": {
+   "value": "Belcourt",
+   "rating": 98,
+   "seen": "Belcourt"
+  },
+  "first_name": {
+   "value": "Ignatius",
+   "rating": 97,
+   "seen": "Ignatius"
+  },
+  "dob": {
+   "value": "1981-10-14",
+   "rating": 96,
+   "seen": "14/10/1981"
+  },
+  "urgency": {
+   "value": "Routine",
+   "rating": 99,
+   "seen": "[X] Routine"
+  },
+  "insurance_id": {
+   "value": "XR-49409340",
+   "rating": 90,
+   "seen": "XR-49409340"
+  },
+  "insurance_company": {
+   "value": "Oakmere Health Partners",
+   "rating": 98,
+   "seen": "Oakmere Health Partners"
+  },
+  "referring_fax": {
+   "value": "(330) 555-0151",
+   "rating": 97,
+   "seen": "Office fax (330) 555-0151"
+  },
+  "phone": {
+   "value": "(419) 555-0149",
+   "rating": 97,
+   "seen": "Patient phone (419) 555-0149"
+  },
+  "group_number": {
+   "value": "443460",
+   "rating": 96,
+   "seen": "Group # 443460"
+  },
+  "npi": {
+   "value": "1641650661",
+   "rating": 93,
+   "seen": "NPI 1641650661"
+  },
+  "referring_provider": {
+   "value": "Casimir Holloway, MD",
+   "rating": 98,
+   "seen": "Casimir Holloway, MD"
+  },
+  "date_sent": {
+   "value": "2026-06-10",
+   "rating": 62,
+   "seen": "Date 10/06/2026"
+  }
+ },
+ "attempts": 1,
+ "model": "claude-sonnet-5-5",
+ "prompt_sha": "44a95940216bdfe9a3fafc87bf7f6c5fade42eeca2f9a335e83bbfe2f99a8285",
+ "page_sha": "90e7768fe6fb0bb05364b68d2e80b45ea9d1a34b59eb5eaa75465c194d4af34a",
+ "record_sha": "784ed06dc74a3184973ee9f76978500c9d4b06f24441fa6377b38fdd53ab8bd9",
+ "notional_usd": 0.02734
+}

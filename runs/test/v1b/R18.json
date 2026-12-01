@@ -1,0 +1,70 @@
+{
+ "id": "R18",
+ "answer": {
+  "last_name": {
+   "value": "Pellegrini",
+   "rating": 99,
+   "seen": "Pellegrini"
+  },
+  "first_name": {
+   "value": "Matthias",
+   "rating": 99,
+   "seen": "Matthias"
+  },
+  "dob": {
+   "value": "1985-08-18",
+   "rating": 99,
+   "seen": "08/18/1985"
+  },
+  "urgency": {
+   "value": "Urgent",
+   "rating": 99,
+   "seen": "[X] Urgent"
+  },
+  "insurance_id": {
+   "value": "XR-36233839",
+   "rating": 97,
+   "seen": "XR-36233839"
+  },
+  "insurance_company": {
+   "value": "Oakmere Health Partners",
+   "rating": 99,
+   "seen": "Oakmere Health Partners"
+  },
+  "referring_fax": {
+   "value": "(740) 555-0141",
+   "rating": 99,
+   "seen": "Office fax (740) 555-0141"
+  },
+  "phone": {
+   "value": "(330) 555-0136",
+   "rating": 99,
+   "seen": "Patient phone (330) 555-0136"
+  },
+  "group_number": {
+   "value": "62923",
+   "rating": 99,
+   "seen": "Group # 62923"
+  },
+  "npi": {
+   "value": "1192685849",
+   "rating": 99,
+   "seen": "NPI 1192685849"
+  },
+  "referring_provider": {
+   "value": "Odette Fairweather, DO",
+   "rating": 99,
+   "seen": "Odette Fairweather, DO"
+  },
+  "date_sent": {
+   "value": "2026-11-18",
+   "rating": 99,
+   "seen": "Date 11/18/2026"
+  }
+ },
+ "attempts": 1,
+ "prompt_sha": "44a95940216bdfe9a3fafc87bf7f6c5fade42eeca2f9a335e83bbfe2f99a8285",
+ "page_sha": "9a94169151bf4f898f063e884e2b187d44c427859fbed00bba35ebae7bc9de91",
+ "record_sha": "1a7de6d7a517573dc331ba1892050e1cb5502016ae31702e3e05d83bd3910f0f",
+ "notional_usd": 0.0086722
+}

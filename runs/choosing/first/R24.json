@@ -1,0 +1,71 @@
+{
+ "id": "R24",
+ "answer": {
+  "last_name": {
+   "value": "Ravensworth",
+   "rating": 98,
+   "seen": "Ravensworth"
+  },
+  "first_name": {
+   "value": "Viggo",
+   "rating": 98,
+   "seen": "Viggo"
+  },
+  "dob": {
+   "value": "1960-06-04",
+   "rating": 95,
+   "seen": "06/04/1960"
+  },
+  "urgency": {
+   "value": "Urgent",
+   "rating": 98,
+   "seen": "X checked box next to Urgent"
+  },
+  "insurance_id": {
+   "value": "JN-23258411",
+   "rating": 88,
+   "seen": "JN-23258411"
+  },
+  "insurance_company": {
+   "value": "Tarnwick Care Plan",
+   "rating": 97,
+   "seen": "Tarnwick Care Plan"
+  },
+  "referring_fax": {
+   "value": "(330) 555-0151",
+   "rating": 97,
+   "seen": "Office fax (330) 555-0151"
+  },
+  "phone": {
+   "value": "(740) 555-0105",
+   "rating": 97,
+   "seen": "Patient phone (740) 555-0105"
+  },
+  "group_number": {
+   "value": "664274",
+   "rating": 95,
+   "seen": "Group # 664274"
+  },
+  "npi": {
+   "value": "1641650661",
+   "rating": 96,
+   "seen": "NPI 1641650661"
+  },
+  "referring_provider": {
+   "value": "Casimir Holloway, MD",
+   "rating": 98,
+   "seen": "Casimir Holloway, MD"
+  },
+  "date_sent": {
+   "value": "2026-11-18",
+   "rating": 97,
+   "seen": "Date 11/18/2026"
+  }
+ },
+ "attempts": 1,
+ "model": "claude-sonnet-5-5",
+ "prompt_sha": "44a95940216bdfe9a3fafc87bf7f6c5fade42eeca2f9a335e83bbfe2f99a8285",
+ "page_sha": "525a976a94ac4e5dad1176f4698fde73ce7e1d8f622d97effaefe8ca80dcd9fc",
+ "record_sha": "9bb602a878beefe9019d7ba5f1c4e39df66464758d5586258841dec33b285ce6",
+ "notional_usd": 0.01954
+}

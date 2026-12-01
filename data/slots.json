@@ -1,0 +1,934 @@
+{
+ "practice": {
+  "name": "Tamsen Ridge Cardiology",
+  "street": "410 Larkspur Avenue, Suite 200",
+  "town": "Tamsen Ridge, OH 44991",
+  "phone": "(330) 555-0110",
+  "fax": "(330) 555-0111",
+  "doctors": [
+   "Marisol Quennell, MD",
+   "Anders Lowery, MD"
+  ]
+ },
+ "offices": [
+  {
+   "name": "Wrenfield Family Medicine",
+   "street": "22 Wrenfield Court",
+   "phone": "(330) 555-0120",
+   "fax": "(330) 555-0121",
+   "providers": [
+    [
+     "Imogen",
+     "Thackery",
+     "MD"
+    ],
+    [
+     "Wren",
+     "Abernathy",
+     "NP"
+    ]
+   ]
+  },
+  {
+   "name": "Ashgrove Internal Medicine",
+   "street": "1875 Ashgrove Road",
+   "phone": "(419) 555-0130",
+   "fax": "(419) 555-0131",
+   "providers": [
+    [
+     "Lucan",
+     "Brevard",
+     "MD"
+    ]
+   ]
+  },
+  {
+   "name": "Pell Creek Family Practice",
+   "street": "9 Pell Creek Lane",
+   "phone": "(740) 555-0140",
+   "fax": "(740) 555-0141",
+   "providers": [
+    [
+     "Odette",
+     "Fairweather",
+     "DO"
+    ],
+    [
+     "Soren",
+     "Kettleby",
+     "MD"
+    ]
+   ]
+  },
+  {
+   "name": "Sallow Lane Internal Medicine",
+   "street": "300 Sallow Lane",
+   "phone": "(330) 555-0150",
+   "fax": "(330) 555-0151",
+   "providers": [
+    [
+     "Casimir",
+     "Holloway",
+     "MD"
+    ]
+   ]
+  }
+ ],
+ "insurers": [
+  {
+   "name": "Quillmoor Health Plan",
+   "id_prefix": "QV"
+  },
+  {
+   "name": "Fenmarch Mutual Health",
+   "id_prefix": "WK"
+  },
+  {
+   "name": "Tarnwick Care Plan",
+   "id_prefix": "JN"
+  },
+  {
+   "name": "Oakmere Health Partners",
+   "id_prefix": "XR"
+  }
+ ],
+ "npis": {
+  "Imogen Thackery": "1124743865",
+  "Wren Abernathy": "2065228857",
+  "Lucan Brevard": "2837290918",
+  "Odette Fairweather": "1192685849",
+  "Soren Kettleby": "1941574889",
+  "Casimir Holloway": "1641650661"
+ },
+ "seed": "referral-desk|slots|v2",
+ "records": [
+  {
+   "id": "P01",
+   "kind": "typed",
+   "office": "Wrenfield Family Medicine",
+   "values": {
+    "first_name": "Winifred",
+    "last_name": "Brannigan",
+    "dob": "1951-09-23",
+    "phone": "(330) 555-0166",
+    "insurance_company": "Tarnwick Care Plan",
+    "insurance_id": "JN-97065435",
+    "group_number": "940355",
+    "referring_provider": "Imogen Thackery, MD",
+    "npi": "1124743865",
+    "referring_fax": "(330) 555-0121",
+    "date_sent": "2026-11-21",
+    "urgency": "Not marked"
+   },
+   "reason": "Follow-up of high blood pressure",
+   "planted": [
+    {
+     "kind": "no_urgency",
+     "field": "urgency"
+    }
+   ],
+   "set": "practice"
+  },
+  {
+   "id": "P02",
+   "kind": "typed",
+   "office": "Wrenfield Family Medicine",
+   "values": {
+    "first_name": "Wendell",
+    "last_name": "Northcott",
+    "dob": "1957-06-14",
+    "phone": "(740) 555-0156",
+    "insurance_company": "Fenmarch Mutual Health",
+    "insurance_id": "WK-74040857",
+    "group_number": "205492",
+    "referring_provider": "Imogen Thackery, MD",
+    "npi": "1124743865",
+    "referring_fax": "(330) 555-0121",
+    "date_sent": "2026-10-13",
+    "urgency": "Soon"
+   },
+   "reason": "Evaluation before planned surgery",
+   "planted": [],
+   "set": "practice"
+  },
+  {
+   "id": "P03",
+   "kind": "typed",
+   "office": "Sallow Lane Internal Medicine",
+   "values": {
+    "first_name": "Tobias",
+    "last_name": "Vanderpool",
+    "dob": "1986-04-27",
+    "phone": "(330) 555-0178",
+    "insurance_company": "Quillmoor Health Plan",
+    "insurance_id": "QV-93913111",
+    "group_number": "86415",
+    "referring_provider": "Casimir Holloway, MD",
+    "npi": "1641650661",
+    "referring_fax": "(330) 555-0151",
+    "date_sent": "2026-11-15",
+    "urgency": "Urgent"
+   },
+   "reason": "Evaluation of ankle swelling",
+   "planted": [
+    {
+     "kind": "office_phone",
+     "field": "phone",
+     "distractor": "(330) 555-0150"
+    }
+   ],
+   "set": "practice"
+  },
+  {
+   "id": "P04",
+   "kind": "typed",
+   "office": "Wrenfield Family Medicine",
+   "values": {
+    "first_name": "Cornelius",
+    "last_name": "Gallardo",
+    "dob": "1971-02-15",
+    "phone": "(330) 555-0174",
+    "insurance_company": "Quillmoor Health Plan",
+    "insurance_id": "QV-46655196",
+    "group_number": "734273",
+    "referring_provider": "Imogen Thackery, MD",
+    "npi": "1124743865",
+    "referring_fax": "(330) 555-0121",
+    "date_sent": "2026-11-21",
+    "urgency": "Urgent"
+   },
+   "reason": "Review of an abnormal ECG from a yearly physical",
+   "planted": [
+    {
+     "kind": "family_member",
+     "field": "first_name",
+     "distractor": "Zainab Gallardo",
+     "relation": "parent"
+    }
+   ],
+   "set": "practice"
+  },
+  {
+   "id": "P05",
+   "kind": "fax",
+   "office": "Wrenfield Family Medicine",
+   "values": {
+    "first_name": "Terrence",
+    "last_name": "Lindqvist",
+    "dob": "1953-06-12",
+    "phone": "(740) 555-0182",
+    "insurance_company": "Tarnwick Care Plan",
+    "insurance_id": "JN-23469505",
+    "group_number": "884020",
+    "referring_provider": "Wren Abernathy, NP",
+    "npi": "2065228857",
+    "referring_fax": "(330) 555-0121",
+    "date_sent": "2026-10-26",
+    "urgency": "Soon"
+   },
+   "reason": "Review of an abnormal ECG from a yearly physical",
+   "planted": [
+    {
+     "kind": "plan_type",
+     "field": "insurance_company",
+     "distractor": "Bellcourt Logistics"
+    },
+    {
+     "kind": "lookalike",
+     "detail": "5/6",
+     "pair": "5/6",
+     "position": 5,
+     "field": "insurance_id"
+    },
+    {
+     "kind": "fax_header",
+     "field": "date_sent",
+     "distractor": "2026-10-28"
+    }
+   ],
+   "set": "practice"
+  },
+  {
+   "id": "P06",
+   "kind": "fax",
+   "office": "Wrenfield Family Medicine",
+   "values": {
+    "first_name": "Rosalind",
+    "last_name": "Vasquez-Moore",
+    "dob": "1967-03-07",
+    "phone": "(419) 555-0187",
+    "insurance_company": "Oakmere Health Partners",
+    "insurance_id": "XR-93726745",
+    "group_number": "861551",
+    "referring_provider": "Wren Abernathy, NP",
+    "npi": "2065228857",
+    "referring_fax": "(330) 555-0121",
+    "date_sent": "2026-10-04",
+    "urgency": "Not marked"
+   },
+   "reason": "Evaluation of a heart murmur heard on exam",
+   "planted": [
+    {
+     "kind": "receiver_as_sender",
+     "field": "referring_fax",
+     "distractor": "(330) 555-0111"
+    },
+    {
+     "kind": "no_urgency",
+     "field": "urgency"
+    }
+   ],
+   "set": "practice"
+  },
+  {
+   "id": "P07",
+   "kind": "fax",
+   "office": "Pell Creek Family Practice",
+   "values": {
+    "first_name": "Juniper",
+    "last_name": "Nakashima",
+    "dob": "1975-05-05",
+    "phone": "(419) 555-0104",
+    "insurance_company": "Oakmere Health Partners",
+    "insurance_id": "XR-22391888",
+    "group_number": "293921",
+    "referring_provider": "Odette Fairweather, DO",
+    "npi": "1192685849",
+    "referring_fax": "(740) 555-0141",
+    "date_sent": "2026-11-12",
+    "urgency": "Soon"
+   },
+   "reason": "Second opinion on a heart rhythm finding",
+   "planted": [
+    {
+     "kind": "two_digit_year",
+     "field": "dob",
+     "printed": "05/05/75"
+    },
+    {
+     "kind": "office_phone",
+     "field": "phone",
+     "distractor": "(740) 555-0140"
+    },
+    {
+     "kind": "fax_header",
+     "field": "date_sent",
+     "distractor": "2026-11-14"
+    }
+   ],
+   "set": "practice"
+  },
+  {
+   "id": "P08",
+   "kind": "fax",
+   "office": "Wrenfield Family Medicine",
+   "values": {
+    "first_name": "Osgood",
+    "last_name": "Farrington",
+    "dob": "1986-09-19",
+    "phone": "(740) 555-0112",
+    "insurance_company": "Quillmoor Health Plan",
+    "insurance_id": "QV-49663933",
+    "group_number": "273696",
+    "referring_provider": "Imogen Thackery, MD",
+    "npi": "1124743865",
+    "referring_fax": "(330) 555-0121",
+    "date_sent": "2026-10-21",
+    "urgency": "unclear"
+   },
+   "reason": "Follow-up of high blood pressure",
+   "planted": [
+    {
+     "kind": "tick_between",
+     "detail": "Urgent/Soon",
+     "field": "urgency",
+     "boxes": [
+      "Urgent",
+      "Soon"
+     ]
+    },
+    {
+     "kind": "lookalike",
+     "detail": "3/8",
+     "pair": "3/8",
+     "position": 4,
+     "field": "insurance_id"
+    },
+    {
+     "kind": "fax_header",
+     "field": "date_sent",
+     "distractor": "2026-10-23"
+    }
+   ],
+   "set": "practice"
+  },
+  {
+   "id": "P09",
+   "kind": "hand",
+   "office": "Pell Creek Family Practice",
+   "values": {
+    "first_name": "Mireille",
+    "last_name": "Kowalczyk",
+    "dob": "1967-03-28",
+    "phone": "(330) 555-0167",
+    "insurance_company": "Tarnwick Care Plan",
+    "insurance_id": "JN-59464323",
+    "group_number": "933532",
+    "referring_provider": "Odette Fairweather, DO",
+    "npi": "1192685849",
+    "referring_fax": "(740) 555-0141",
+    "date_sent": "2026-11-20",
+    "urgency": "Soon"
+   },
+   "reason": "Second opinion on a heart rhythm finding",
+   "planted": [
+    {
+     "kind": "plan_type",
+     "field": "insurance_company",
+     "distractor": "Marlow Street Foods"
+    }
+   ],
+   "set": "practice"
+  },
+  {
+   "id": "P10",
+   "kind": "hand",
+   "office": "Wrenfield Family Medicine",
+   "values": {
+    "first_name": "Priscilla",
+    "last_name": "Ellsworth",
+    "dob": "1996-04-21",
+    "phone": "(330) 555-0190",
+    "insurance_company": "Tarnwick Care Plan",
+    "insurance_id": "JN-62027023",
+    "group_number": "197157",
+    "referring_provider": "Imogen Thackery, MD",
+    "npi": "1124743865",
+    "referring_fax": "(330) 555-0121",
+    "date_sent": "2026-11-06",
+    "urgency": "Routine"
+   },
+   "reason": "Evaluation of ankle swelling",
+   "planted": [
+    {
+     "kind": "family_member",
+     "field": "first_name",
+     "distractor": "Greta Ellsworth",
+     "relation": "parent"
+    }
+   ],
+   "set": "practice"
+  },
+  {
+   "id": "P11",
+   "kind": "hand",
+   "office": "Wrenfield Family Medicine",
+   "values": {
+    "first_name": "Greta",
+    "last_name": "Pemberton",
+    "dob": "1952-06-15",
+    "phone": "(740) 555-0100",
+    "insurance_company": "Quillmoor Health Plan",
+    "insurance_id": "QV-88038947",
+    "group_number": "138983",
+    "referring_provider": "Imogen Thackery, MD",
+    "npi": "1124743865",
+    "referring_fax": "(330) 555-0121",
+    "date_sent": "2026-10-30",
+    "urgency": "Soon"
+   },
+   "reason": "Evaluation of heart palpitations",
+   "planted": [
+    {
+     "kind": "office_phone",
+     "field": "phone",
+     "distractor": "(330) 555-0120"
+    },
+    {
+     "kind": "day_first",
+     "field": "dob",
+     "printed": "15/06/1952"
+    }
+   ],
+   "set": "practice"
+  },
+  {
+   "id": "P12",
+   "kind": "hand",
+   "office": "Wrenfield Family Medicine",
+   "values": {
+    "first_name": "Marguerite",
+    "last_name": "Grimaldi",
+    "dob": "1978-10-24",
+    "phone": "(740) 555-0188",
+    "insurance_company": "Quillmoor Health Plan",
+    "insurance_id": "QV-21278691",
+    "group_number": "338129",
+    "referring_provider": "Imogen Thackery, MD",
+    "npi": "1124743865",
+    "referring_fax": "(330) 555-0121",
+    "date_sent": "2026-10-21",
+    "urgency": "Soon"
+   },
+   "reason": "Follow-up of high blood pressure",
+   "planted": [
+    {
+     "kind": "lookalike",
+     "detail": "1/7",
+     "pair": "1/7",
+     "position": 7,
+     "field": "insurance_id"
+    }
+   ],
+   "set": "practice"
+  },
+  {
+   "id": "R01",
+   "kind": "typed",
+   "office": "Ashgrove Internal Medicine",
+   "values": {
+    "first_name": "Leopold",
+    "last_name": "Duquesne",
+    "dob": "1995-05-26",
+    "phone": "(330) 555-0118",
+    "insurance_company": "Fenmarch Mutual Health",
+    "insurance_id": "WK-23206373",
+    "group_number": "945231",
+    "referring_provider": "Lucan Brevard, MD",
+    "npi": "2837290918",
+    "referring_fax": "(419) 555-0131",
+    "date_sent": "2026-10-19",
+    "urgency": "Routine"
+   },
+   "reason": "Evaluation before planned surgery",
+   "planted": [],
+   "set": "choosing"
+  },
+  {
+   "id": "R02",
+   "kind": "typed",
+   "office": "Pell Creek Family Practice",
+   "values": {
+    "first_name": "Rafael",
+    "last_name": "Montague",
+    "dob": "1945-03-05",
+    "phone": "(419) 555-0103",
+    "insurance_company": "Tarnwick Care Plan",
+    "insurance_id": "JN-99152232",
+    "group_number": "642622",
+    "referring_provider": "Soren Kettleby, MD",
+    "npi": "1941574889",
+    "referring_fax": "(740) 555-0141",
+    "date_sent": "2026-10-03",
+    "urgency": "Routine"
+   },
+   "reason": "Evaluation of a heart murmur heard on exam",
+   "planted": [
+    {
+     "kind": "office_phone",
+     "field": "phone",
+     "distractor": "(740) 555-0140"
+    }
+   ],
+   "set": "choosing"
+  },
+  {
+   "id": "R03",
+   "kind": "typed",
+   "office": "Sallow Lane Internal Medicine",
+   "values": {
+    "first_name": "Colette",
+    "last_name": "Ostrander",
+    "dob": "1959-09-08",
+    "phone": "(740) 555-0160",
+    "insurance_company": "Tarnwick Care Plan",
+    "insurance_id": "JN-23511629",
+    "group_number": "577713",
+    "referring_provider": "Casimir Holloway, MD",
+    "npi": "1641650661",
+    "referring_fax": "(330) 555-0151",
+    "date_sent": "2026-10-21",
+    "urgency": "Soon"
+   },
+   "reason": "Evaluation of heart palpitations",
+   "planted": [],
+   "set": "choosing"
+  },
+  {
+   "id": "R04",
+   "kind": "typed",
+   "office": "Wrenfield Family Medicine",
+   "values": {
+    "first_name": "Ambrose",
+    "last_name": "Abernethy-Cole",
+    "dob": "1996-10-24",
+    "phone": "(740) 555-0133",
+    "insurance_company": "Oakmere Health Partners",
+    "insurance_id": "XR-96017411",
+    "group_number": "198528",
+    "referring_provider": "Wren Abernathy, NP",
+    "npi": "2065228857",
+    "referring_fax": "(330) 555-0121",
+    "date_sent": "2026-11-23",
+    "urgency": "Soon"
+   },
+   "reason": "Evaluation of a heart murmur heard on exam",
+   "planted": [
+    {
+     "kind": "family_member",
+     "field": "first_name",
+     "distractor": "Priscilla Abernethy-Cole",
+     "relation": "spouse"
+    }
+   ],
+   "set": "choosing"
+  },
+  {
+   "id": "R05",
+   "kind": "typed",
+   "office": "Pell Creek Family Practice",
+   "values": {
+    "first_name": "Philippa",
+    "last_name": "Eversley",
+    "dob": "1944-09-16",
+    "phone": "(740) 555-0194",
+    "insurance_company": "Tarnwick Care Plan",
+    "insurance_id": "JN-22674013",
+    "group_number": "896763",
+    "referring_provider": "Odette Fairweather, DO",
+    "npi": "1192685849",
+    "referring_fax": "(740) 555-0141",
+    "date_sent": "2026-10-09",
+    "urgency": "Not marked"
+   },
+   "reason": "Review of an abnormal ECG from a yearly physical",
+   "planted": [
+    {
+     "kind": "no_urgency",
+     "field": "urgency"
+    }
+   ],
+   "set": "choosing"
+  },
+  {
+   "id": "R11",
+   "kind": "fax",
+   "office": "Ashgrove Internal Medicine",
+   "values": {
+    "first_name": "Delphine",
+    "last_name": "Calloway",
+    "dob": "1944-04-10",
+    "phone": "(419) 555-0183",
+    "insurance_company": "Oakmere Health Partners",
+    "insurance_id": "XR-14338009",
+    "group_number": "842912",
+    "referring_provider": "Lucan Brevard, MD",
+    "npi": "2837290918",
+    "referring_fax": "(419) 555-0131",
+    "date_sent": "2026-11-25",
+    "urgency": "Routine"
+   },
+   "reason": "Follow-up of high blood pressure",
+   "planted": [
+    {
+     "kind": "plan_type",
+     "field": "insurance_company",
+     "distractor": "EPO"
+    },
+    {
+     "kind": "lookalike",
+     "detail": "3/8",
+     "pair": "3/8",
+     "position": 2,
+     "field": "insurance_id"
+    },
+    {
+     "kind": "fax_header",
+     "field": "date_sent",
+     "distractor": "2026-11-26"
+    }
+   ],
+   "set": "choosing"
+  },
+  {
+   "id": "R12",
+   "kind": "fax",
+   "office": "Wrenfield Family Medicine",
+   "values": {
+    "first_name": "Dolores",
+    "last_name": "Lockhart",
+    "dob": "1942-08-24",
+    "phone": "(330) 555-0122",
+    "insurance_company": "Quillmoor Health Plan",
+    "insurance_id": "QV-15739255",
+    "group_number": "874251",
+    "referring_provider": "Imogen Thackery, MD",
+    "npi": "1124743865",
+    "referring_fax": "(330) 555-0121",
+    "date_sent": "2026-11-17",
+    "urgency": "Not marked"
+   },
+   "reason": "Review of an abnormal ECG from a yearly physical",
+   "planted": [
+    {
+     "kind": "office_phone",
+     "field": "phone",
+     "distractor": "(330) 555-0120"
+    },
+    {
+     "kind": "no_urgency",
+     "field": "urgency"
+    }
+   ],
+   "set": "choosing"
+  },
+  {
+   "id": "R13",
+   "kind": "fax",
+   "office": "Pell Creek Family Practice",
+   "values": {
+    "first_name": "Saoirse",
+    "last_name": "Marchetti",
+    "dob": "1994-11-08",
+    "phone": "(330) 555-0145",
+    "insurance_company": "Fenmarch Mutual Health",
+    "insurance_id": "WK-17507534",
+    "group_number": "549009",
+    "referring_provider": "Odette Fairweather, DO",
+    "npi": "1192685849",
+    "referring_fax": "(740) 555-0141",
+    "date_sent": "2026-11-05",
+    "urgency": "Routine"
+   },
+   "reason": "Evaluation of ankle swelling",
+   "planted": [
+    {
+     "kind": "receiver_as_sender",
+     "field": "referring_fax",
+     "distractor": "(330) 555-0111"
+    }
+   ],
+   "set": "choosing"
+  },
+  {
+   "id": "R14",
+   "kind": "fax",
+   "office": "Pell Creek Family Practice",
+   "values": {
+    "first_name": "Bertram",
+    "last_name": "Yarborough",
+    "dob": "1948-01-12",
+    "phone": "(740) 555-0135",
+    "insurance_company": "Oakmere Health Partners",
+    "insurance_id": "XR-67153835",
+    "group_number": "698037",
+    "referring_provider": "Soren Kettleby, MD",
+    "npi": "1941574889",
+    "referring_fax": "(740) 555-0141",
+    "date_sent": "2026-10-27",
+    "urgency": "Soon"
+   },
+   "reason": "Evaluation of heart palpitations",
+   "planted": [
+    {
+     "kind": "two_digit_year",
+     "field": "dob",
+     "printed": "01/12/48"
+    },
+    {
+     "kind": "fax_header",
+     "field": "date_sent",
+     "distractor": "2026-10-28"
+    }
+   ],
+   "set": "choosing"
+  },
+  {
+   "id": "R15",
+   "kind": "fax",
+   "office": "Wrenfield Family Medicine",
+   "values": {
+    "first_name": "Agnieszka",
+    "last_name": "Wexford",
+    "dob": "1993-09-05",
+    "phone": "(419) 555-0137",
+    "insurance_company": "Tarnwick Care Plan",
+    "insurance_id": "JN-48053013",
+    "group_number": "174885",
+    "referring_provider": "Imogen Thackery, MD",
+    "npi": "1124743865",
+    "referring_fax": "(330) 555-0121",
+    "date_sent": "2026-11-24",
+    "urgency": "unclear"
+   },
+   "reason": "Management of high cholesterol",
+   "planted": [
+    {
+     "kind": "tick_between",
+     "detail": "Urgent/Soon",
+     "field": "urgency",
+     "boxes": [
+      "Urgent",
+      "Soon"
+     ]
+    },
+    {
+     "kind": "lookalike",
+     "detail": "5/6",
+     "pair": "5/6",
+     "position": 3,
+     "field": "insurance_id"
+    },
+    {
+     "kind": "fax_header",
+     "field": "date_sent",
+     "distractor": "2026-11-26"
+    }
+   ],
+   "set": "choosing"
+  },
+  {
+   "id": "R21",
+   "kind": "hand",
+   "office": "Ashgrove Internal Medicine",
+   "values": {
+    "first_name": "Bettina",
+    "last_name": "Kerrigan",
+    "dob": "1977-03-02",
+    "phone": "(419) 555-0172",
+    "insurance_company": "Quillmoor Health Plan",
+    "insurance_id": "QV-87601200",
+    "group_number": "688998",
+    "referring_provider": "Lucan Brevard, MD",
+    "npi": "2837290918",
+    "referring_fax": "(419) 555-0131",
+    "date_sent": "2026-11-12",
+    "urgency": "Routine"
+   },
+   "reason": "Evaluation before planned surgery",
+   "planted": [
+    {
+     "kind": "plan_type",
+     "field": "insurance_company",
+     "distractor": "PPO"
+    }
+   ],
+   "set": "choosing"
+  },
+  {
+   "id": "R22",
+   "kind": "hand",
+   "office": "Sallow Lane Internal Medicine",
+   "values": {
+    "first_name": "Ignatius",
+    "last_name": "Belcourt",
+    "dob": "1981-10-14",
+    "phone": "(419) 555-0149",
+    "insurance_company": "Oakmere Health Partners",
+    "insurance_id": "XR-49409340",
+    "group_number": "443460",
+    "referring_provider": "Casimir Holloway, MD",
+    "npi": "1641650661",
+    "referring_fax": "(330) 555-0151",
+    "date_sent": "2026-10-06",
+    "urgency": "Routine"
+   },
+   "reason": "Follow-up of high blood pressure",
+   "planted": [
+    {
+     "kind": "day_first",
+     "field": "dob",
+     "printed": "14/10/1981"
+    }
+   ],
+   "set": "choosing"
+  },
+  {
+   "id": "R23",
+   "kind": "hand",
+   "office": "Wrenfield Family Medicine",
+   "values": {
+    "first_name": "Florian",
+    "last_name": "Whitcombe",
+    "dob": "1964-03-28",
+    "phone": "(419) 555-0170",
+    "insurance_company": "Quillmoor Health Plan",
+    "insurance_id": "QV-46196346",
+    "group_number": "734621",
+    "referring_provider": "Wren Abernathy, NP",
+    "npi": "2065228857",
+    "referring_fax": "(330) 555-0121",
+    "date_sent": "2026-10-08",
+    "urgency": "Urgent"
+   },
+   "reason": "Review of an abnormal ECG from a yearly physical",
+   "planted": [
+    {
+     "kind": "office_phone",
+     "field": "phone",
+     "distractor": "(330) 555-0120"
+    }
+   ],
+   "set": "choosing"
+  },
+  {
+   "id": "R24",
+   "kind": "hand",
+   "office": "Sallow Lane Internal Medicine",
+   "values": {
+    "first_name": "Viggo",
+    "last_name": "Ravensworth",
+    "dob": "1960-06-04",
+    "phone": "(740) 555-0105",
+    "insurance_company": "Tarnwick Care Plan",
+    "insurance_id": "JN-23258411",
+    "group_number": "664274",
+    "referring_provider": "Casimir Holloway, MD",
+    "npi": "1641650661",
+    "referring_fax": "(330) 555-0151",
+    "date_sent": "2026-11-18",
+    "urgency": "Urgent"
+   },
+   "reason": "Second opinion on a heart rhythm finding",
+   "planted": [
+    {
+     "kind": "lookalike",
+     "detail": "1/7",
+     "pair": "1/7",
+     "position": 7,
+     "field": "insurance_id"
+    }
+   ],
+   "set": "choosing"
+  },
+  {
+   "id": "R25",
+   "kind": "hand",
+   "office": "Sallow Lane Internal Medicine",
+   "values": {
+    "first_name": "Imelda",
+    "last_name": "Stavros",
+    "dob": "1988-12-04",
+    "phone": "(330) 555-0147",
+    "insurance_company": "Oakmere Health Partners",
+    "insurance_id": "XR-37310014",
+    "group_number": "707671",
+    "referring_provider": "Casimir Holloway, MD",
+    "npi": "1641650661",
+    "referring_fax": "(330) 555-0151",
+    "date_sent": "2026-10-20",
+    "urgency": "Routine"
+   },
+   "reason": "Evaluation before planned surgery",
+   "planted": [
+    {
+     "kind": "family_member",
+     "field": "first_name",
+     "distractor": "Cyrus Stavros",
+     "relation": "parent"
+    }
+   ],
+   "set": "choosing"
+  }
+ ]
+}

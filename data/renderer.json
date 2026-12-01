@@ -1,0 +1,6 @@
+{
+ "note": "The renderer the pages were drawn with. The redraw checks in tests/test_drawing.py need the same one; elsewhere they are skipped and say so.",
+ "pillow": "12.2.0",
+ "freetype": "2.14.3",
+ "numpy": "2.4.4"
+}

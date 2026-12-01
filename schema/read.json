@@ -1,0 +1,332 @@
+{
+ "type": "object",
+ "properties": {
+  "last_name": {
+   "type": "object",
+   "properties": {
+    "value": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "rating": {
+     "type": "integer",
+     "minimum": 0,
+     "maximum": 100
+    },
+    "seen": {
+     "type": "string",
+     "maxLength": 120
+    }
+   },
+   "required": [
+    "value",
+    "rating",
+    "seen"
+   ],
+   "additionalProperties": false
+  },
+  "first_name": {
+   "type": "object",
+   "properties": {
+    "value": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "rating": {
+     "type": "integer",
+     "minimum": 0,
+     "maximum": 100
+    },
+    "seen": {
+     "type": "string",
+     "maxLength": 120
+    }
+   },
+   "required": [
+    "value",
+    "rating",
+    "seen"
+   ],
+   "additionalProperties": false
+  },
+  "dob": {
+   "type": "object",
+   "properties": {
+    "value": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "rating": {
+     "type": "integer",
+     "minimum": 0,
+     "maximum": 100
+    },
+    "seen": {
+     "type": "string",
+     "maxLength": 120
+    }
+   },
+   "required": [
+    "value",
+    "rating",
+    "seen"
+   ],
+   "additionalProperties": false
+  },
+  "urgency": {
+   "type": "object",
+   "properties": {
+    "value": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "rating": {
+     "type": "integer",
+     "minimum": 0,
+     "maximum": 100
+    },
+    "seen": {
+     "type": "string",
+     "maxLength": 120
+    }
+   },
+   "required": [
+    "value",
+    "rating",
+    "seen"
+   ],
+   "additionalProperties": false
+  },
+  "insurance_id": {
+   "type": "object",
+   "properties": {
+    "value": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "rating": {
+     "type": "integer",
+     "minimum": 0,
+     "maximum": 100
+    },
+    "seen": {
+     "type": "string",
+     "maxLength": 120
+    }
+   },
+   "required": [
+    "value",
+    "rating",
+    "seen"
+   ],
+   "additionalProperties": false
+  },
+  "insurance_company": {
+   "type": "object",
+   "properties": {
+    "value": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "rating": {
+     "type": "integer",
+     "minimum": 0,
+     "maximum": 100
+    },
+    "seen": {
+     "type": "string",
+     "maxLength": 120
+    }
+   },
+   "required": [
+    "value",
+    "rating",
+    "seen"
+   ],
+   "additionalProperties": false
+  },
+  "referring_fax": {
+   "type": "object",
+   "properties": {
+    "value": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "rating": {
+     "type": "integer",
+     "minimum": 0,
+     "maximum": 100
+    },
+    "seen": {
+     "type": "string",
+     "maxLength": 120
+    }
+   },
+   "required": [
+    "value",
+    "rating",
+    "seen"
+   ],
+   "additionalProperties": false
+  },
+  "phone": {
+   "type": "object",
+   "properties": {
+    "value": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "rating": {
+     "type": "integer",
+     "minimum": 0,
+     "maximum": 100
+    },
+    "seen": {
+     "type": "string",
+     "maxLength": 120
+    }
+   },
+   "required": [
+    "value",
+    "rating",
+    "seen"
+   ],
+   "additionalProperties": false
+  },
+  "group_number": {
+   "type": "object",
+   "properties": {
+    "value": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "rating": {
+     "type": "integer",
+     "minimum": 0,
+     "maximum": 100
+    },
+    "seen": {
+     "type": "string",
+     "maxLength": 120
+    }
+   },
+   "required": [
+    "value",
+    "rating",
+    "seen"
+   ],
+   "additionalProperties": false
+  },
+  "npi": {
+   "type": "object",
+   "properties": {
+    "value": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "rating": {
+     "type": "integer",
+     "minimum": 0,
+     "maximum": 100
+    },
+    "seen": {
+     "type": "string",
+     "maxLength": 120
+    }
+   },
+   "required": [
+    "value",
+    "rating",
+    "seen"
+   ],
+   "additionalProperties": false
+  },
+  "referring_provider": {
+   "type": "object",
+   "properties": {
+    "value": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "rating": {
+     "type": "integer",
+     "minimum": 0,
+     "maximum": 100
+    },
+    "seen": {
+     "type": "string",
+     "maxLength": 120
+    }
+   },
+   "required": [
+    "value",
+    "rating",
+    "seen"
+   ],
+   "additionalProperties": false
+  },
+  "date_sent": {
+   "type": "object",
+   "properties": {
+    "value": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "rating": {
+     "type": "integer",
+     "minimum": 0,
+     "maximum": 100
+    },
+    "seen": {
+     "type": "string",
+     "maxLength": 120
+    }
+   },
+   "required": [
+    "value",
+    "rating",
+    "seen"
+   ],
+   "additionalProperties": false
+  }
+ },
+ "required": [
+  "last_name",
+  "first_name",
+  "dob",
+  "urgency",
+  "insurance_id",
+  "insurance_company",
+  "referring_fax",
+  "phone",
+  "group_number",
+  "npi",
+  "referring_provider",
+  "date_sent"
+ ],
+ "additionalProperties": false
+}

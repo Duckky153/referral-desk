@@ -1,0 +1,71 @@
+{
+ "id": "R02",
+ "answer": {
+  "last_name": {
+   "value": "Montague",
+   "rating": 99,
+   "seen": "Patient: Rafael Montague"
+  },
+  "first_name": {
+   "value": "Rafael",
+   "rating": 99,
+   "seen": "Patient: Rafael Montague"
+  },
+  "dob": {
+   "value": "1945-03-05",
+   "rating": 99,
+   "seen": "Date of birth: March 5, 1945"
+  },
+  "urgency": {
+   "value": "Routine",
+   "rating": 99,
+   "seen": "Urgency: Routine."
+  },
+  "insurance_id": {
+   "value": "JN-99152232",
+   "rating": 99,
+   "seen": "Member ID: JN-99152232"
+  },
+  "insurance_company": {
+   "value": "Tarnwick Care Plan",
+   "rating": 97,
+   "seen": "Insurance: Tarnwick Care Plan"
+  },
+  "referring_fax": {
+   "value": "(740) 555-0141",
+   "rating": 99,
+   "seen": "Phone (740) 555-0140 Fax (740) 555-0141"
+  },
+  "phone": {
+   "value": "(419) 555-0103",
+   "rating": 99,
+   "seen": "Patient phone: (419) 555-0103"
+  },
+  "group_number": {
+   "value": "642622",
+   "rating": 99,
+   "seen": "Group: 642622"
+  },
+  "npi": {
+   "value": "1941574889",
+   "rating": 99,
+   "seen": "NPI 1941574889"
+  },
+  "referring_provider": {
+   "value": "Soren Kettleby, MD",
+   "rating": 99,
+   "seen": "Soren Kettleby, MD / Pell Creek Family Practice"
+  },
+  "date_sent": {
+   "value": "2026-10-03",
+   "rating": 99,
+   "seen": "October 3, 2026"
+  }
+ },
+ "attempts": 1,
+ "model": "claude-sonnet-5-5",
+ "prompt_sha": "405b81c3be4908173033bea9e1346201717807ffbd3930b367e08a6fc798327d",
+ "page_sha": "0704b9a9ccb4a7d12a82dcce046183c3e70d4f92b38e5b4526077e50aa08333e",
+ "record_sha": "63080bfb5813a31b0615603d54b1c0a1957d4aced3e086b38471ed0d7775d49e",
+ "notional_usd": 0.0200072
+}

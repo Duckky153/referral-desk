@@ -1,0 +1,71 @@
+{
+ "id": "P09",
+ "answer": {
+  "last_name": {
+   "value": "Kowalczyk",
+   "rating": 98,
+   "seen": "Patient last name: Kowalczyk"
+  },
+  "first_name": {
+   "value": "Mireille",
+   "rating": 98,
+   "seen": "First name: Mireille"
+  },
+  "dob": {
+   "value": "1967-03-28",
+   "rating": 98,
+   "seen": "03/28/1967"
+  },
+  "urgency": {
+   "value": "Soon",
+   "rating": 99,
+   "seen": "[X] Soon"
+  },
+  "insurance_id": {
+   "value": "JN-59464323",
+   "rating": 95,
+   "seen": "Member ID JN-59464323"
+  },
+  "insurance_company": {
+   "value": "Tarnwick Care Plan",
+   "rating": 97,
+   "seen": "Insurance company Tarnwick Care Plan (Employer: Marlow Street Foods)"
+  },
+  "referring_fax": {
+   "value": "(740) 555-0141",
+   "rating": 96,
+   "seen": "Office fax (740) 555-0141"
+  },
+  "phone": {
+   "value": "(330) 555-0167",
+   "rating": 96,
+   "seen": "Patient phone (330) 555-0167"
+  },
+  "group_number": {
+   "value": "933532",
+   "rating": 97,
+   "seen": "Group # 933532"
+  },
+  "npi": {
+   "value": "1192685849",
+   "rating": 93,
+   "seen": "NPI 1192685849"
+  },
+  "referring_provider": {
+   "value": "Odette Fairweather, DO",
+   "rating": 98,
+   "seen": "Referring provider Odette Fairweather, DO"
+  },
+  "date_sent": {
+   "value": "2026-11-20",
+   "rating": 98,
+   "seen": "Date 11/20/2026"
+  }
+ },
+ "attempts": 1,
+ "model": "claude-sonnet-5-5",
+ "prompt_sha": "44a95940216bdfe9a3fafc87bf7f6c5fade42eeca2f9a335e83bbfe2f99a8285",
+ "page_sha": "c98df15f838bbeff9321d00bde8dfbd4e8adb5c9bad402a5f4b84a75f8377299",
+ "record_sha": "2f99ff825c99431b4dfb1771a1fd82e60e62f904916d6fa1d5824f1ec1251b37",
+ "notional_usd": 0.01989
+}

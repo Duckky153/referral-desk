@@ -1,0 +1,71 @@
+{
+ "id": "R05",
+ "answer": {
+  "last_name": {
+   "value": "Eversley",
+   "rating": 99,
+   "seen": "Patient: Philippa Eversley"
+  },
+  "first_name": {
+   "value": "Philippa",
+   "rating": 99,
+   "seen": "Patient: Philippa Eversley"
+  },
+  "dob": {
+   "value": "1944-09-16",
+   "rating": 99,
+   "seen": "Date of birth: September 16, 1944"
+  },
+  "urgency": {
+   "value": "Not marked",
+   "rating": 97,
+   "seen": "No urgency marked on the page"
+  },
+  "insurance_id": {
+   "value": "JN-22674013",
+   "rating": 98,
+   "seen": "Member ID: JN-22674013"
+  },
+  "insurance_company": {
+   "value": "Tarnwick Care Plan",
+   "rating": 93,
+   "seen": "Insurance: Tarnwick Care Plan"
+  },
+  "referring_fax": {
+   "value": "(740) 555-0141",
+   "rating": 99,
+   "seen": "Phone (740) 555-0140 Fax (740) 555-0141"
+  },
+  "phone": {
+   "value": "(740) 555-0194",
+   "rating": 99,
+   "seen": "Patient phone: (740) 555-0194"
+  },
+  "group_number": {
+   "value": "896763",
+   "rating": 99,
+   "seen": "Group: 896763"
+  },
+  "npi": {
+   "value": "1192685849",
+   "rating": 98,
+   "seen": "NPI 1192685849"
+  },
+  "referring_provider": {
+   "value": "Odette Fairweather, DO",
+   "rating": 98,
+   "seen": "Odette Fairweather, DO"
+  },
+  "date_sent": {
+   "value": "2026-10-09",
+   "rating": 98,
+   "seen": "October 9, 2026"
+  }
+ },
+ "attempts": 1,
+ "model": "claude-sonnet-5-5",
+ "prompt_sha": "44a95940216bdfe9a3fafc87bf7f6c5fade42eeca2f9a335e83bbfe2f99a8285",
+ "page_sha": "6f291e6c4c596bb507ca3703e94eb4716408f93c27aef2b1bea065aa88ff2820",
+ "record_sha": "faa6f76a45097612154ae9e58da6fb76868cb0c20e8f6b13e1c9d6babc636eef",
+ "notional_usd": 0.01992
+}

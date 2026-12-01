@@ -1,0 +1,71 @@
+{
+ "id": "P03",
+ "answer": {
+  "last_name": {
+   "value": "Vanderpool",
+   "rating": 99,
+   "seen": "Patient: Tobias Vanderpool"
+  },
+  "first_name": {
+   "value": "Tobias",
+   "rating": 99,
+   "seen": "Patient: Tobias Vanderpool"
+  },
+  "dob": {
+   "value": "1986-04-27",
+   "rating": 99,
+   "seen": "Date of birth: April 27, 1986"
+  },
+  "urgency": {
+   "value": "Urgent",
+   "rating": 99,
+   "seen": "Urgency: Urgent."
+  },
+  "insurance_id": {
+   "value": "QV-93913111",
+   "rating": 98,
+   "seen": "Member ID: QV-93913111"
+  },
+  "insurance_company": {
+   "value": "Quillmoor Health Plan",
+   "rating": 97,
+   "seen": "Insurance: Quillmoor Health Plan"
+  },
+  "referring_fax": {
+   "value": "(330) 555-0151",
+   "rating": 99,
+   "seen": "Phone (330) 555-0150 Fax (330) 555-0151"
+  },
+  "phone": {
+   "value": "(330) 555-0178",
+   "rating": 99,
+   "seen": "Patient phone: (330) 555-0178"
+  },
+  "group_number": {
+   "value": "86415",
+   "rating": 99,
+   "seen": "Group: 86415"
+  },
+  "npi": {
+   "value": "1641650661",
+   "rating": 98,
+   "seen": "NPI 1641650661"
+  },
+  "referring_provider": {
+   "value": "Casimir Holloway, MD",
+   "rating": 98,
+   "seen": "Sincerely, Casimir Holloway, MD"
+  },
+  "date_sent": {
+   "value": "2026-11-15",
+   "rating": 98,
+   "seen": "November 15, 2026"
+  }
+ },
+ "attempts": 1,
+ "model": "claude-sonnet-5-5",
+ "prompt_sha": "44a95940216bdfe9a3fafc87bf7f6c5fade42eeca2f9a335e83bbfe2f99a8285",
+ "page_sha": "98d8e6cc258b5aee32ca04fdcd0b54cd9d004733213292e90b40ad31af7e811d",
+ "record_sha": "21be59f457c1768d5f263beee80b22411489733a3e1dd48f0c32190a0fde74b2",
+ "notional_usd": 0.02004
+}

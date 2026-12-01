@@ -1,0 +1,7372 @@
+{
+ "practice": "Tamsen Ridge Cardiology",
+ "model": "Claude Sonnet 5.5",
+ "model_id": "claude-sonnet-5-5",
+ "T": 70,
+ "bar": {
+  "rests_on": [
+   {
+    "id": "P08",
+    "field": "urgency",
+    "bar_without_it": 60,
+    "label": "Urgency, as marked",
+    "rating": 68
+   }
+  ],
+  "T_with_contested_counted": 70
+ },
+ "headline": {
+  "referrals": 30,
+  "no_person": 24,
+  "with_slip": 1,
+  "fields": 355,
+  "right": 348,
+  "slip": 1,
+  "needless": 0,
+  "caught": 2,
+  "rule": 4
+ },
+ "headline_counted": {
+  "no_person": 24,
+  "with_slip": 1,
+  "slip": 1
+ },
+ "by_kind": {
+  "typed": {
+   "no_person": 8,
+   "of": 10
+  },
+  "fax": {
+   "no_person": 7,
+   "of": 10
+  },
+  "hand": {
+   "no_person": 9,
+   "of": 10
+  }
+ },
+ "slips": [
+  {
+   "id": "R20",
+   "field": "urgency",
+   "key": "unclear",
+   "read": "Urgent",
+   "rating": 75,
+   "outcome": "slip",
+   "tier": 2,
+   "contested": false,
+   "planted": [
+    "tick_between"
+   ],
+   "cause": "a tick drawn between two boxes",
+   "label": "Urgency, as marked"
+  }
+ ],
+ "wrong": [
+  {
+   "id": "R20",
+   "field": "urgency",
+   "key": "unclear",
+   "read": "Urgent",
+   "rating": 75,
+   "outcome": "slip",
+   "tier": 2,
+   "contested": false,
+   "planted": [
+    "tick_between"
+   ],
+   "cause": "a tick drawn between two boxes",
+   "label": "Urgency, as marked",
+   "cause_words": "The X sits between two boxes; the answer key says unclear."
+  },
+  {
+   "id": "R22",
+   "field": "date_sent",
+   "key": "2026-10-06",
+   "read": "2026-06-10",
+   "rating": 62,
+   "outcome": "caught",
+   "tier": 5,
+   "contested": false,
+   "planted": [],
+   "cause": "day and month swapped",
+   "label": "Date sent",
+   "cause_words": "Day and month swapped."
+  },
+  {
+   "id": "R15",
+   "field": "urgency",
+   "key": "unclear",
+   "read": "Urgent",
+   "rating": 55,
+   "outcome": "caught",
+   "tier": 2,
+   "contested": false,
+   "planted": [
+    "tick_between"
+   ],
+   "cause": "a tick drawn between two boxes",
+   "label": "Urgency, as marked",
+   "cause_words": "The X sits between two boxes; the answer key says unclear."
+  }
+ ],
+ "closest": {
+  "id": "R20",
+  "field": "urgency",
+  "key": "unclear",
+  "read": "Urgent",
+  "rating": 75,
+  "outcome": "slip",
+  "tier": 2,
+  "contested": false,
+  "planted": [
+   "tick_between"
+  ],
+  "cause": "a tick drawn between two boxes",
+  "label": "Urgency, as marked",
+  "cause_words": "The X sits between two boxes; the answer key says unclear.",
+  "max_rating": 80,
+  "reads": 6
+ },
+ "referrals": [
+  {
+   "id": "R01",
+   "n": 1,
+   "kind": "typed",
+   "kind_words": "Typed letter",
+   "set": "choosing",
+   "office": "Ashgrove Internal Medicine",
+   "reason": "Evaluation before planned surgery",
+   "no_person": true,
+   "sent": 0,
+   "slips": 0,
+   "fields": [
+    {
+     "field": "last_name",
+     "key": "Duquesne",
+     "read": "Duquesne",
+     "rating": 99,
+     "outcome": "right",
+     "tier": 1,
+     "contested": false,
+     "planted": [],
+     "label": "Last name",
+     "group": "Patient",
+     "box": [
+      502,
+      535,
+      614,
+      554
+     ]
+    },
+    {
+     "field": "first_name",
+     "key": "Leopold",
+     "read": "Leopold",
+     "rating": 99,
+     "outcome": "right",
+     "tier": 1,
+     "contested": false,
+     "planted": [],
+     "label": "First name",
+     "group": "Patient",
+     "box": [
+      390,
+      534,
+      488,
+      554
+     ]
+    },
+    {
+     "field": "dob",
+     "key": "1995-05-26",
+     "read": "1995-05-26",
+     "rating": 99,
+     "outcome": "right",
+     "tier": 1,
+     "contested": false,
+     "planted": [],
+     "label": "Date of birth",
+     "group": "Patient",
+     "box": [
+      390,
+      575,
+      558,
+      594
+     ]
+    },
+    {
+     "field": "phone",
+     "key": "(330) 555-0118",
+     "read": "(330) 555-0118",
+     "rating": 99,
+     "outcome": "right",
+     "tier": 4,
+     "contested": false,
+     "planted": [],
+     "label": "Phone",
+     "group": "Patient",
+     "box": [
+      390,
+      612,
+      586,
+      634
+     ]
+    },
+    {
+     "field": "insurance_id",
+     "key": "WK-23206373",
+     "read": "WK-23206373",
+     "rating": 98,
+     "outcome": "right",
+     "tier": 3,
+     "contested": false,
+     "planted": [],
+     "label": "Insurance ID",
+     "group": "Insurance",
+     "box": [
+      389,
+      695,
+      544,
+      709
+     ]
+    },
+    {
+     "field": "insurance_company",
+     "key": "Fenmarch Mutual Health",
+     "read": "Fenmarch Mutual Health",
+     "rating": 98,
+     "outcome": "right",
+     "tier": 3,
+     "contested": false,
+     "planted": [],
+     "label": "Insurance company",
+     "group": "Insurance",
+     "box": [
+      390,
+      654,
+      698,
+      669
+     ]
+    },
+    {
+     "field": "group_number",
+     "key": "945231",
+     "read": "945231",
+     "rating": 99,
+     "outcome": "right",
+     "tier": 5,
+     "contested": false,
+     "planted": [],
+     "label": "Group number",
+     "group": "Insurance",
+     "box": [
+      390,
+      735,
+      474,
+      749
+     ]
+    },
+    {
+     "field": "referring_fax",
+     "key": "(419) 555-0131",
+     "read": "(419) 555-0131",
+     "rating": 99,
+     "outcome": "right",
+     "tier": 3,
+     "contested": false,
+     "planted": [],
+     "label": "Fax",
+     "group": "Referring office",
+     "box": [
+      358,
+      198,
+      493,
+      219
+     ]
+    },
+    {
+     "field": "npi",
+     "key": "2837290918",
+     "read": "2837290918",
+     "rating": 98,
+     "outcome": "right",
+     "tier": 5,
+     "contested": false,
+     "planted": [],
+     "label": "NPI",
+     "group": "Referring office",
+     "box": [
+      151,
+      1071,
+      261,
+      1088
+     ]
+    },
+    {
+     "field": "referring_provider",
+     "key": "Lucan Brevard, MD",
+     "read": "Lucan Brevard, MD",
+     "rating": 98,
+     "outcome": "right",
+     "tier": 5,
+     "contested": false,
+     "planted": [],
+     "label": "Provider",
+     "group": "Referring office",
+     "box": [
+      110,
+      1035,
+      298,
+      1057
+     ]
+    },
+    {
+     "field": "urgency",
+     "key": "Routine",
+     "read": "Routine",
+     "rating": 99,
+     "outcome": "right",
+     "tier": 2,
+     "contested": false,
+     "planted": [],
+     "label": "Urgency, as marked",
+     "group": "Referral",
+     "box": [
+      110,
+      891,
+      290,
+      913
+     ]
+    },
+    {
+     "field": "date_sent",
+     "key": "2026-10-19",
+     "read": "2026-10-19",
+     "rating": 99,
+     "outcome": "right",
+     "tier": 5,
+     "contested": false,
+     "planted": [],
+     "label": "Date sent",
+     "group": "Referral",
+     "box": [
+      110,
+      277,
+      270,
+      299
+     ]
+    }
+   ]
+  },
+  {
+   "id": "R02",
+   "n": 2,
+   "kind": "typed",
+   "kind_words": "Typed letter",
+   "set": "choosing",
+   "office": "Pell Creek Family Practice",
+   "reason": "Evaluation of a heart murmur heard on exam",
+   "no_person": true,
+   "sent": 0,
+   "slips": 0,
+   "fields": [
+    {
+     "field": "last_name",
+     "key": "Montague",
+     "read": "Montague",
+     "rating": 99,
+     "outcome": "right",
+     "tier": 1,
+     "contested": false,
+     "planted": [],
+     "label": "Last name",
+     "group": "Patient",
+     "box": [
+      488,
+      535,
+      600,
+      554
+     ]
+    },
+    {
+     "field": "first_name",
+     "key": "Rafael",
+     "read": "Rafael",
+     "rating": 99,
+     "outcome": "right",
+     "tier": 1,
+     "contested": false,
+     "planted": [],
+     "label": "First name",
+     "group": "Patient",
+     "box": [
+      390,
+      534,
+      474,
+      549
+     ]
+    },
+    {
+     "field": "dob",
+     "key": "1945-03-05",
+     "read": "1945-03-05",
+     "rating": 99,
+     "outcome": "right",
+     "tier": 1,
+     "contested": false,
+     "planted": [],
+     "label": "Date of birth",
+     "group": "Patient",
+     "box": [
+      390,
+      574,
+      572,
+      592
+     ]
+    },
+    {
+     "field": "phone",
+     "key": "(419) 555-0103",
+     "read": "(419) 555-0103",
+     "rating": 99,
+     "outcome": "right",
+     "tier": 4,
+     "contested": false,
+     "planted": [
+      "office_phone"
+     ],
+     "label": "Phone",
+     "group": "Patient",
+     "box": [
+      390,
+      652,
+      586,
+      674
+     ]
+    },
+    {
+     "field": "insurance_id",
+     "key": "JN-99152232",
+     "read": "JN-99152232",
+     "rating": 98,
+     "outcome": "right",
+     "tier": 3,
+     "contested": false,
+     "planted": [],
+     "label": "Insurance ID",
+     "group": "Insurance",
+     "box": [
+      390,
+      735,
+      544,
+      749
+     ]
+    },
+    {
+     "field": "insurance_company",
+     "key": "Tarnwick Care Plan",
+     "read": "Tarnwick Care Plan",
+     "rating": 97,
+     "outcome": "right",
+     "tier": 3,
+     "contested": false,
+     "planted": [],
+     "label": "Insurance company",
+     "group": "Insurance",
+     "box": [
+      390,
+      693,
+      642,
+      709
+     ]
+    },
+    {
+     "field": "group_number",
+     "key": "642622",
+     "read": "642622",
+     "rating": 98,
+     "outcome": "right",
+     "tier": 5,
+     "contested": false,
+     "planted": [],
+     "label": "Group number",
+     "group": "Insurance",
+     "box": [
+      390,
+      775,
+      474,
+      789
+     ]
+    },
+    {
+     "field": "referring_fax",
+     "key": "(740) 555-0141",
+     "read": "(740) 555-0141",
+     "rating": 99,
+     "outcome": "right",
+     "tier": 3,
+     "contested": false,
+     "planted": [],
+     "label": "Fax",
+     "group": "Referring office",
+     "box": [
+      358,
+      198,
+      493,
+      219
+     ]
+    },
+    {
+     "field": "npi",
+     "key": "1941574889",
+     "read": "1941574889",
+     "rating": 98,
+     "outcome": "right",
+     "tier": 5,
+     "contested": false,
+     "planted": [],
+     "label": "NPI",
+     "group": "Referring office",
+     "box": [
+      151,
+      1111,
+      261,
+      1128
+     ]
+    },
+    {
+     "field": "referring_provider",
+     "key": "Soren Kettleby, MD",
+     "read": "Soren Kettleby, MD",
+     "rating": 98,
+     "outcome": "right",
+     "tier": 5,
+     "contested": false,
+     "planted": [],
+     "label": "Provider",
+     "group": "Referring office",
+     "box": [
+      110,
+      1075,
+      299,
+      1099
+     ]
+    },
+    {
+     "field": "urgency",
+     "key": "Routine",
+     "read": "Routine",
+     "rating": 99,
+     "outcome": "right",
+     "tier": 2,
+     "contested": false,
+     "planted": [],
+     "label": "Urgency, as marked",
+     "group": "Referral",
+     "box": [
+      110,
+      931,
+      290,
+      953
+     ]
+    },
+    {
+     "field": "date_sent",
+     "key": "2026-10-03",
+     "read": "2026-10-03",
+     "rating": 99,
+     "outcome": "right",
+     "tier": 5,
+     "contested": false,
+     "planted": [],
+     "label": "Date sent",
+     "group": "Referral",
+     "box": [
+      110,
+      277,
+      259,
+      299
+     ]
+    }
+   ]
+  },
+  {
+   "id": "R03",
+   "n": 3,
+   "kind": "typed",
+   "kind_words": "Typed letter",
+   "set": "choosing",
+   "office": "Sallow Lane Internal Medicine",
+   "reason": "Evaluation of heart palpitations",
+   "no_person": true,
+   "sent": 0,
+   "slips": 0,
+   "fields": [
+    {
+     "field": "last_name",
+     "key": "Ostrander",
+     "read": "Ostrander",
+     "rating": 99,
+     "outcome": "right",
+     "tier": 1,
+     "contested": false,
+     "planted": [],
+     "label": "Last name",
+     "group": "Patient",
+     "box": [
+      502,
+      534,
+      628,
+      549
+     ]
+    },
+    {
+     "field": "first_name",
+     "key": "Colette",
+     "read": "Colette",
+     "rating": 99,
+     "outcome": "right",
+     "tier": 1,
+     "contested": false,
+     "planted": [],
+     "label": "First name",
+     "group": "Patient",
+     "box": [
+      390,
+      534,
+      488,
+      549
+     ]
+    },
+    {
+     "field": "dob",
+     "key": "1959-09-08",
+     "read": "1959-09-08",
+     "rating": 99,
+     "outcome": "right",
+     "tier": 1,
+     "contested": false,
+     "planted": [],
+     "label": "Date of birth",
+     "group": "Patient",
+     "box": [
+      390,
+      574,
+      628,
+      594
+     ]
+    },
+    {
+     "field": "phone",
+     "key": "(740) 555-0160",
+     "read": "(740) 555-0160",
+     "rating": 99,
+     "outcome": "right",
+     "tier": 4,
+     "contested": false,
+     "planted": [],
+     "label": "Phone",
+     "group": "Patient",
+     "box": [
+      390,
+      612,
+      586,
+      634
+     ]
+    },
+    {
+     "field": "insurance_id",
+     "key": "JN-23511629",
+     "read": "JN-23511629",
+     "rating": 98,
+     "outcome": "right",
+     "tier": 3,
+     "contested": false,
+     "planted": [],
+     "label": "Insurance ID",
+     "group": "Insurance",
+     "box": [
+      390,
+      695,
+      544,
+      709
+     ]
+    },
+    {
+     "field": "insurance_company",
+     "key": "Tarnwick Care Plan",
+     "read": "Tarnwick Care Plan",
+     "rating": 93,
+     "outcome": "right",
+     "tier": 3,
+     "contested": false,
+     "planted": [],
+     "label": "Insurance company",
+     "group": "Insurance",
+     "box": [
+      390,
+      653,
+      642,
+      669
+     ]
+    },
+    {
+     "field": "group_number",
+     "key": "577713",
+     "read": "577713",
+     "rating": 99,
+     "outcome": "right",
+     "tier": 5,
+     "contested": false,
+     "planted": [],
+     "label": "Group number",
+     "group": "Insurance",
+     "box": [
+      390,
+      735,
+      474,
+      749
+     ]
+    },
+    {
+     "field": "referring_fax",
+     "key": "(330) 555-0151",
+     "read": "(330) 555-0151",
+     "rating": 99,
+     "outcome": "right",
+     "tier": 3,
+     "contested": false,
+     "planted": [],
+     "label": "Fax",
+     "group": "Referring office",
+     "box": [
+      358,
+      198,
+      493,
+      219
+     ]
+    },
+    {
+     "field": "npi",
+     "key": "1641650661",
+     "read": "1641650661",
+     "rating": 98,
+     "outcome": "right",
+     "tier": 5,
+     "contested": false,
+     "planted": [],
+     "label": "NPI",
+     "group": "Referring office",
+     "box": [
+      151,
+      1070,
+      261,
+      1087
+     ]
+    },
+    {
+     "field": "referring_provider",
+     "key": "Casimir Holloway, MD",
+     "read": "Casimir Holloway, MD",
+     "rating": 98,
+     "outcome": "right",
+     "tier": 5,
+     "contested": false,
+     "planted": [],
+     "label": "Provider",
+     "group": "Referring office",
+     "box": [
+      110,
+      1035,
+      332,
+      1059
+     ]
+    },
+    {
+     "field": "urgency",
+     "key": "Soon",
+     "read": "Soon",
+     "rating": 99,
+     "outcome": "right",
+     "tier": 2,
+     "contested": false,
+     "planted": [],
+     "label": "Urgency, as marked",
+     "group": "Referral",
+     "box": [
+      110,
+      891,
+      260,
+      913
+     ]
+    },
+    {
+     "field": "date_sent",
+     "key": "2026-10-21",
+     "read": "2026-10-21",
+     "rating": 99,
+     "outcome": "right",
+     "tier": 5,
+     "contested": false,
+     "planted": [],
+     "label": "Date sent",
+     "group": "Referral",
+     "box": [
+      110,
+      277,
+      270,
+      299
+     ]
+    }
+   ]
+  },
+  {
+   "id": "R04",
+   "n": 4,
+   "kind": "typed",
+   "kind_words": "Typed letter",
+   "set": "choosing",
+   "office": "Wrenfield Family Medicine",
+   "reason": "Evaluation of a heart murmur heard on exam",
+   "no_person": true,
+   "sent": 0,
+   "slips": 0,
+   "fields": [
+    {
+     "field": "last_name",
+     "key": "Abernethy-Cole",
+     "read": "Abernethy-Cole",
+     "rating": 99,
+     "outcome": "right",
+     "tier": 1,
+     "contested": false,
+     "planted": [],
+     "label": "Last name",
+     "group": "Patient",
+     "box": [
+      502,
+      534,
+      698,
+      554
+     ]
+    },
+    {
+     "field": "first_name",
+     "key": "Ambrose",
+     "read": "Ambrose",
+     "rating": 99,
+     "outcome": "right",
+     "tier": 1,
+     "contested": false,
+     "planted": [
+      "family_member"
+     ],
+     "label": "First name",
+     "group": "Patient",
+     "box": [
+      390,
+      534,
+      488,
+      549
+     ]
+    },
+    {
+     "field": "dob",
+     "key": "1996-10-24",
+     "read": "1996-10-24",
+     "rating": 99,
+     "outcome": "right",
+     "tier": 1,
+     "contested": false,
+     "planted": [],
+     "label": "Date of birth",
+     "group": "Patient",
+     "box": [
+      390,
+      574,
+      614,
+      592
+     ]
+    },
+    {
+     "field": "phone",
+     "key": "(740) 555-0133",
+     "read": "(740) 555-0133",
+     "rating": 99,
+     "outcome": "right",
+     "tier": 4,
+     "contested": false,
+     "planted": [],
+     "label": "Phone",
+     "group": "Patient",
+     "box": [
+      390,
+      612,
+      586,
+      634
+     ]
+    },
+    {
+     "field": "insurance_id",
+     "key": "XR-96017411",
+     "read": "XR-96017411",
+     "rating": 98,
+     "outcome": "right",
+     "tier": 3,
+     "contested": false,
+     "planted": [],
+     "label": "Insurance ID",
+     "group": "Insurance",
+     "box": [
+      390,
+      695,
+      544,
+      709
+     ]
+    },
+    {
+     "field": "insurance_company",
+     "key": "Oakmere Health Partners",
+     "read": "Oakmere Health Partners",
+     "rating": 99,
+     "outcome": "right",
+     "tier": 3,
+     "contested": false,
+     "planted": [],
+     "label": "Insurance company",
+     "group": "Insurance",
+     "box": [
+      390,
+      654,
+      712,
+      669
+     ]
+    },
+    {
+     "field": "group_number",
+     "key": "198528",
+     "read": "198528",
+     "rating": 99,
+     "outcome": "right",
+     "tier": 5,
+     "contested": false,
+     "planted": [],
+     "label": "Group number",
+     "group": "Insurance",
+     "box": [
+      390,
+      735,
+      474,
+      749
+     ]
+    },
+    {
+     "field": "referring_fax",
+     "key": "(330) 555-0121",
+     "read": "(330) 555-0121",
+     "rating": 99,
+     "outcome": "right",
+     "tier": 3,
+     "contested": false,
+     "planted": [],
+     "label": "Fax",
+     "group": "Referring office",
+     "box": [
+      358,
+      198,
+      493,
+      219
+     ]
+    },
+    {
+     "field": "npi",
+     "key": "2065228857",
+     "read": "2065228857",
+     "rating": 97,
+     "outcome": "right",
+     "tier": 5,
+     "contested": false,
+     "planted": [],
+     "label": "NPI",
+     "group": "Referring office",
+     "box": [
+      151,
+      1110,
+      261,
+      1127
+     ]
+    },
+    {
+     "field": "referring_provider",
+     "key": "Wren Abernathy, NP",
+     "read": "Wren Abernathy, NP",
+     "rating": 98,
+     "outcome": "right",
+     "tier": 5,
+     "contested": false,
+     "planted": [],
+     "label": "Provider",
+     "group": "Referring office",
+     "box": [
+      110,
+      1075,
+      314,
+      1099
+     ]
+    },
+    {
+     "field": "urgency",
+     "key": "Soon",
+     "read": "Soon",
+     "rating": 99,
+     "outcome": "right",
+     "tier": 2,
+     "contested": false,
+     "planted": [],
+     "label": "Urgency, as marked",
+     "group": "Referral",
+     "box": [
+      110,
+      931,
+      260,
+      953
+     ]
+    },
+    {
+     "field": "date_sent",
+     "key": "2026-11-23",
+     "read": "2026-11-23",
+     "rating": 99,
+     "outcome": "right",
+     "tier": 5,
+     "contested": false,
+     "planted": [],
+     "label": "Date sent",
+     "group": "Referral",
+     "box": [
+      110,
+      277,
+      297,
+      299
+     ]
+    }
+   ]
+  },
+  {
+   "id": "R05",
+   "n": 5,
+   "kind": "typed",
+   "kind_words": "Typed letter",
+   "set": "choosing",
+   "office": "Pell Creek Family Practice",
+   "reason": "Review of an abnormal ECG from a yearly physical",
+   "no_person": false,
+   "sent": 1,
+   "slips": 0,
+   "fields": [
+    {
+     "field": "last_name",
+     "key": "Eversley",
+     "read": "Eversley",
+     "rating": 99,
+     "outcome": "right",
+     "tier": 1,
+     "contested": false,
+     "planted": [],
+     "label": "Last name",
+     "group": "Patient",
+     "box": [
+      516,
+      534,
+      628,
+      554
+     ]
+    },
+    {
+     "field": "first_name",
+     "key": "Philippa",
+     "read": "Philippa",
+     "rating": 99,
+     "outcome": "right",
+     "tier": 1,
+     "contested": false,
+     "planted": [],
+     "label": "First name",
+     "group": "Patient",
+     "box": [
+      390,
+      533,
+      502,
+      554
+     ]
+    },
+    {
+     "field": "dob",
+     "key": "1944-09-16",
+     "read": "1944-09-16",
+     "rating": 99,
+     "outcome": "right",
+     "tier": 1,
+     "contested": false,
+     "planted": [],
+     "label": "Date of birth",
+     "group": "Patient",
+     "box": [
+      390,
+      574,
+      642,
+      594
+     ]
+    },
+    {
+     "field": "phone",
+     "key": "(740) 555-0194",
+     "read": "(740) 555-0194",
+     "rating": 99,
+     "outcome": "right",
+     "tier": 4,
+     "contested": false,
+     "planted": [],
+     "label": "Phone",
+     "group": "Patient",
+     "box": [
+      390,
+      612,
+      586,
+      634
+     ]
+    },
+    {
+     "field": "insurance_id",
+     "key": "JN-22674013",
+     "read": "JN-22674013",
+     "rating": 98,
+     "outcome": "right",
+     "tier": 3,
+     "contested": false,
+     "planted": [],
+     "label": "Insurance ID",
+     "group": "Insurance",
+     "box": [
+      390,
+      695,
+      544,
+      709
+     ]
+    },
+    {
+     "field": "insurance_company",
+     "key": "Tarnwick Care Plan",
+     "read": "Tarnwick Care Plan",
+     "rating": 93,
+     "outcome": "right",
+     "tier": 3,
+     "contested": false,
+     "planted": [],
+     "label": "Insurance company",
+     "group": "Insurance",
+     "box": [
+      390,
+      653,
+      642,
+      669
+     ]
+    },
+    {
+     "field": "group_number",
+     "key": "896763",
+     "read": "896763",
+     "rating": 99,
+     "outcome": "right",
+     "tier": 5,
+     "contested": false,
+     "planted": [],
+     "label": "Group number",
+     "group": "Insurance",
+     "box": [
+      390,
+      735,
+      474,
+      749
+     ]
+    },
+    {
+     "field": "referring_fax",
+     "key": "(740) 555-0141",
+     "read": "(740) 555-0141",
+     "rating": 99,
+     "outcome": "right",
+     "tier": 3,
+     "contested": false,
+     "planted": [],
+     "label": "Fax",
+     "group": "Referring office",
+     "box": [
+      358,
+      198,
+      493,
+      219
+     ]
+    },
+    {
+     "field": "npi",
+     "key": "1192685849",
+     "read": "1192685849",
+     "rating": 98,
+     "outcome": "right",
+     "tier": 5,
+     "contested": false,
+     "planted": [],
+     "label": "NPI",
+     "group": "Referring office",
+     "box": [
+      151,
+      1020,
+      261,
+      1038
+     ]
+    },
+    {
+     "field": "referring_provider",
+     "key": "Odette Fairweather, DO",
+     "read": "Odette Fairweather, DO",
+     "rating": 98,
+     "outcome": "right",
+     "tier": 5,
+     "contested": false,
+     "planted": [],
+     "label": "Provider",
+     "group": "Referring office",
+     "box": [
+      110,
+      985,
+      339,
+      1007
+     ]
+    },
+    {
+     "field": "urgency",
+     "key": "Not marked",
+     "read": "Not marked",
+     "rating": 97,
+     "outcome": "rule",
+     "tier": 2,
+     "contested": false,
+     "planted": [
+      "no_urgency"
+     ],
+     "label": "Urgency, as marked",
+     "group": "Referral",
+     "box": null
+    },
+    {
+     "field": "date_sent",
+     "key": "2026-10-09",
+     "read": "2026-10-09",
+     "rating": 98,
+     "outcome": "right",
+     "tier": 5,
+     "contested": false,
+     "planted": [],
+     "label": "Date sent",
+     "group": "Referral",
+     "box": [
+      110,
+      277,
+      259,
+      299
+     ]
+    }
+   ]
+  },
+  {
+   "id": "R06",
+   "n": 6,
+   "kind": "typed",
+   "kind_words": "Typed letter",
+   "set": "test",
+   "office": "Pell Creek Family Practice",
+   "reason": "Evaluation of a heart murmur heard on exam",
+   "no_person": true,
+   "sent": 0,
+   "slips": 0,
+   "fields": [
+    {
+     "field": "last_name",
+     "key": "Delacroix",
+     "read": "Delacroix",
+     "rating": 99,
+     "outcome": "right",
+     "tier": 1,
+     "contested": false,
+     "planted": [],
+     "label": "Last name",
+     "group": "Patient",
+     "box": [
+      488,
+      533,
+      614,
+      549
+     ]
+    },
+    {
+     "field": "first_name",
+     "key": "Annika",
+     "read": "Annika",
+     "rating": 99,
+     "outcome": "right",
+     "tier": 1,
+     "contested": false,
+     "planted": [],
+     "label": "First name",
+     "group": "Patient",
+     "box": [
+      390,
+      533,
+      474,
+      549
+     ]
+    },
+    {
+     "field": "dob",
+     "key": "1972-01-30",
+     "read": "1972-01-30",
+     "rating": 99,
+     "outcome": "right",
+     "tier": 1,
+     "contested": false,
+     "planted": [],
+     "label": "Date of birth",
+     "group": "Patient",
+     "box": [
+      390,
+      575,
+      614,
+      594
+     ]
+    },
+    {
+     "field": "phone",
+     "key": "(419) 555-0125",
+     "read": "(419) 555-0125",
+     "rating": 99,
+     "outcome": "right",
+     "tier": 4,
+     "contested": false,
+     "planted": [],
+     "label": "Phone",
+     "group": "Patient",
+     "box": [
+      390,
+      612,
+      586,
+      634
+     ]
+    },
+    {
+     "field": "insurance_id",
+     "key": "XR-63091940",
+     "read": "XR-63091940",
+     "rating": 98,
+     "outcome": "right",
+     "tier": 3,
+     "contested": false,
+     "planted": [],
+     "label": "Insurance ID",
+     "group": "Insurance",
+     "box": [
+      390,
+      695,
+      544,
+      709
+     ]
+    },
+    {
+     "field": "insurance_company",
+     "key": "Oakmere Health Partners",
+     "read": "Oakmere Health Partners",
+     "rating": 99,
+     "outcome": "right",
+     "tier": 3,
+     "contested": false,
+     "planted": [],
+     "label": "Insurance company",
+     "group": "Insurance",
+     "box": [
+      390,
+      654,
+      712,
+      669
+     ]
+    },
+    {
+     "field": "group_number",
+     "key": "697182",
+     "read": "697182",
+     "rating": 99,
+     "outcome": "right",
+     "tier": 5,
+     "contested": false,
+     "planted": [],
+     "label": "Group number",
+     "group": "Insurance",
+     "box": [
+      390,
+      735,
+      474,
+      749
+     ]
+    },
+    {
+     "field": "referring_fax",
+     "key": "(740) 555-0141",
+     "read": "(740) 555-0141",
+     "rating": 99,
+     "outcome": "right",
+     "tier": 3,
+     "contested": false,
+     "planted": [],
+     "label": "Fax",
+     "group": "Referring office",
+     "box": [
+      358,
+      198,
+      493,
+      219
+     ]
+    },
+    {
+     "field": "npi",
+     "key": "1192685849",
+     "read": "1192685849",
+     "rating": 98,
+     "outcome": "right",
+     "tier": 5,
+     "contested": false,
+     "planted": [],
+     "label": "NPI",
+     "group": "Referring office",
+     "box": [
+      151,
+      1070,
+      261,
+      1088
+     ]
+    },
+    {
+     "field": "referring_provider",
+     "key": "Odette Fairweather, DO",
+     "read": "Odette Fairweather, DO",
+     "rating": 98,
+     "outcome": "right",
+     "tier": 5,
+     "contested": false,
+     "planted": [],
+     "label": "Provider",
+     "group": "Referring office",
+     "box": [
+      110,
+      1035,
+      339,
+      1057
+     ]
+    },
+    {
+     "field": "urgency",
+     "key": "Routine",
+     "read": "Routine",
+     "rating": 99,
+     "outcome": "right",
+     "tier": 2,
+     "contested": false,
+     "planted": [],
+     "label": "Urgency, as marked",
+     "group": "Referral",
+     "box": [
+      110,
+      891,
+      290,
+      913
+     ]
+    },
+    {
+     "field": "date_sent",
+     "key": "2026-10-03",
+     "read": "2026-10-03",
+     "rating": 99,
+     "outcome": "right",
+     "tier": 5,
+     "contested": false,
+     "planted": [],
+     "label": "Date sent",
+     "group": "Referral",
+     "box": [
+      110,
+      277,
+      259,
+      299
+     ]
+    }
+   ]
+  },
+  {
+   "id": "R07",
+   "n": 7,
+   "kind": "typed",
+   "kind_words": "Typed letter",
+   "set": "test",
+   "office": "Pell Creek Family Practice",
+   "reason": "Management of high cholesterol",
+   "no_person": false,
+   "sent": 1,
+   "slips": 0,
+   "fields": [
+    {
+     "field": "last_name",
+     "key": "Brightman",
+     "read": "Brightman",
+     "rating": 99,
+     "outcome": "right",
+     "tier": 1,
+     "contested": false,
+     "planted": [],
+     "label": "Last name",
+     "group": "Patient",
+     "box": [
+      488,
+      533,
+      614,
+      554
+     ]
+    },
+    {
+     "field": "first_name",
+     "key": "Yvette",
+     "read": "Yvette",
+     "rating": 99,
+     "outcome": "right",
+     "tier": 1,
+     "contested": false,
+     "planted": [],
+     "label": "First name",
+     "group": "Patient",
+     "box": [
+      390,
+      535,
+      474,
+      549
+     ]
+    },
+    {
+     "field": "dob",
+     "key": "1956-09-10",
+     "read": "1956-09-10",
+     "rating": 99,
+     "outcome": "right",
+     "tier": 1,
+     "contested": false,
+     "planted": [],
+     "label": "Date of birth",
+     "group": "Patient",
+     "box": [
+      390,
+      574,
+      642,
+      594
+     ]
+    },
+    {
+     "field": "phone",
+     "key": "(419) 555-0123",
+     "read": "(419) 555-0123",
+     "rating": 99,
+     "outcome": "right",
+     "tier": 4,
+     "contested": false,
+     "planted": [],
+     "label": "Phone",
+     "group": "Patient",
+     "box": [
+      390,
+      612,
+      586,
+      634
+     ]
+    },
+    {
+     "field": "insurance_id",
+     "key": "XR-47886865",
+     "read": "XR-47886865",
+     "rating": 98,
+     "outcome": "right",
+     "tier": 3,
+     "contested": false,
+     "planted": [],
+     "label": "Insurance ID",
+     "group": "Insurance",
+     "box": [
+      390,
+      695,
+      544,
+      709
+     ]
+    },
+    {
+     "field": "insurance_company",
+     "key": "Oakmere Health Partners",
+     "read": "Oakmere Health Partners",
+     "rating": 99,
+     "outcome": "right",
+     "tier": 3,
+     "contested": false,
+     "planted": [],
+     "label": "Insurance company",
+     "group": "Insurance",
+     "box": [
+      390,
+      654,
+      712,
+      669
+     ]
+    },
+    {
+     "field": "group_number",
+     "key": "640473",
+     "read": "640473",
+     "rating": 99,
+     "outcome": "right",
+     "tier": 5,
+     "contested": false,
+     "planted": [],
+     "label": "Group number",
+     "group": "Insurance",
+     "box": [
+      390,
+      735,
+      474,
+      749
+     ]
+    },
+    {
+     "field": "referring_fax",
+     "key": "(740) 555-0141",
+     "read": "(740) 555-0141",
+     "rating": 99,
+     "outcome": "right",
+     "tier": 3,
+     "contested": false,
+     "planted": [],
+     "label": "Fax",
+     "group": "Referring office",
+     "box": [
+      358,
+      198,
+      493,
+      219
+     ]
+    },
+    {
+     "field": "npi",
+     "key": "1192685849",
+     "read": "1192685849",
+     "rating": 98,
+     "outcome": "right",
+     "tier": 5,
+     "contested": false,
+     "planted": [],
+     "label": "NPI",
+     "group": "Referring office",
+     "box": [
+      151,
+      1020,
+      261,
+      1038
+     ]
+    },
+    {
+     "field": "referring_provider",
+     "key": "Odette Fairweather, DO",
+     "read": "Odette Fairweather, DO",
+     "rating": 98,
+     "outcome": "right",
+     "tier": 5,
+     "contested": false,
+     "planted": [],
+     "label": "Provider",
+     "group": "Referring office",
+     "box": [
+      110,
+      985,
+      339,
+      1007
+     ]
+    },
+    {
+     "field": "urgency",
+     "key": "Not marked",
+     "read": "Not marked",
+     "rating": 97,
+     "outcome": "rule",
+     "tier": 2,
+     "contested": false,
+     "planted": [
+      "no_urgency"
+     ],
+     "label": "Urgency, as marked",
+     "group": "Referral",
+     "box": null
+    },
+    {
+     "field": "date_sent",
+     "key": "2026-11-25",
+     "read": "2026-11-25",
+     "rating": 98,
+     "outcome": "right",
+     "tier": 5,
+     "contested": false,
+     "planted": [],
+     "label": "Date sent",
+     "group": "Referral",
+     "box": [
+      110,
+      277,
+      297,
+      299
+     ]
+    }
+   ]
+  },
+  {
+   "id": "R08",
+   "n": 8,
+   "kind": "typed",
+   "kind_words": "Typed letter",
+   "set": "test",
+   "office": "Sallow Lane Internal Medicine",
+   "reason": "Evaluation of ankle swelling",
+   "no_person": true,
+   "sent": 0,
+   "slips": 0,
+   "fields": [
+    {
+     "field": "last_name",
+     "key": "Halvorsen",
+     "read": "Halvorsen",
+     "rating": 99,
+     "outcome": "right",
+     "tier": 1,
+     "contested": false,
+     "planted": [],
+     "label": "Last name",
+     "group": "Patient",
+     "box": [
+      502,
+      534,
+      628,
+      549
+     ]
+    },
+    {
+     "field": "first_name",
+     "key": "Desmond",
+     "read": "Desmond",
+     "rating": 99,
+     "outcome": "right",
+     "tier": 1,
+     "contested": false,
+     "planted": [
+      "family_member"
+     ],
+     "label": "First name",
+     "group": "Patient",
+     "box": [
+      390,
+      534,
+      488,
+      549
+     ]
+    },
+    {
+     "field": "dob",
+     "key": "1945-03-14",
+     "read": "1945-03-14",
+     "rating": 99,
+     "outcome": "right",
+     "tier": 1,
+     "contested": false,
+     "planted": [],
+     "label": "Date of birth",
+     "group": "Patient",
+     "box": [
+      390,
+      574,
+      586,
+      592
+     ]
+    },
+    {
+     "field": "phone",
+     "key": "(330) 555-0177",
+     "read": "(330) 555-0177",
+     "rating": 99,
+     "outcome": "right",
+     "tier": 4,
+     "contested": false,
+     "planted": [],
+     "label": "Phone",
+     "group": "Patient",
+     "box": [
+      390,
+      612,
+      586,
+      634
+     ]
+    },
+    {
+     "field": "insurance_id",
+     "key": "XR-95723280",
+     "read": "XR-95723280",
+     "rating": 98,
+     "outcome": "right",
+     "tier": 3,
+     "contested": false,
+     "planted": [],
+     "label": "Insurance ID",
+     "group": "Insurance",
+     "box": [
+      390,
+      695,
+      544,
+      709
+     ]
+    },
+    {
+     "field": "insurance_company",
+     "key": "Oakmere Health Partners",
+     "read": "Oakmere Health Partners",
+     "rating": 99,
+     "outcome": "right",
+     "tier": 3,
+     "contested": false,
+     "planted": [],
+     "label": "Insurance company",
+     "group": "Insurance",
+     "box": [
+      390,
+      654,
+      712,
+      669
+     ]
+    },
+    {
+     "field": "group_number",
+     "key": "341057",
+     "read": "341057",
+     "rating": 99,
+     "outcome": "right",
+     "tier": 5,
+     "contested": false,
+     "planted": [],
+     "label": "Group number",
+     "group": "Insurance",
+     "box": [
+      390,
+      735,
+      474,
+      749
+     ]
+    },
+    {
+     "field": "referring_fax",
+     "key": "(330) 555-0151",
+     "read": "(330) 555-0151",
+     "rating": 99,
+     "outcome": "right",
+     "tier": 3,
+     "contested": false,
+     "planted": [],
+     "label": "Fax",
+     "group": "Referring office",
+     "box": [
+      358,
+      198,
+      493,
+      219
+     ]
+    },
+    {
+     "field": "npi",
+     "key": "1641650661",
+     "read": "1641650661",
+     "rating": 96,
+     "outcome": "right",
+     "tier": 5,
+     "contested": false,
+     "planted": [],
+     "label": "NPI",
+     "group": "Referring office",
+     "box": [
+      151,
+      1110,
+      261,
+      1127
+     ]
+    },
+    {
+     "field": "referring_provider",
+     "key": "Casimir Holloway, MD",
+     "read": "Casimir Holloway, MD",
+     "rating": 98,
+     "outcome": "right",
+     "tier": 5,
+     "contested": false,
+     "planted": [],
+     "label": "Provider",
+     "group": "Referring office",
+     "box": [
+      110,
+      1075,
+      332,
+      1099
+     ]
+    },
+    {
+     "field": "urgency",
+     "key": "Routine",
+     "read": "Routine",
+     "rating": 99,
+     "outcome": "right",
+     "tier": 2,
+     "contested": false,
+     "planted": [],
+     "label": "Urgency, as marked",
+     "group": "Referral",
+     "box": [
+      110,
+      931,
+      290,
+      953
+     ]
+    },
+    {
+     "field": "date_sent",
+     "key": "2026-11-18",
+     "read": "2026-11-18",
+     "rating": 99,
+     "outcome": "right",
+     "tier": 5,
+     "contested": false,
+     "planted": [],
+     "label": "Date sent",
+     "group": "Referral",
+     "box": [
+      110,
+      277,
+      297,
+      299
+     ]
+    }
+   ]
+  },
+  {
+   "id": "R09",
+   "n": 9,
+   "kind": "typed",
+   "kind_words": "Typed letter",
+   "set": "test",
+   "office": "Ashgrove Internal Medicine",
+   "reason": "Evaluation of heart palpitations",
+   "no_person": true,
+   "sent": 0,
+   "slips": 0,
+   "fields": [
+    {
+     "field": "last_name",
+     "key": "Ingersoll",
+     "read": "Ingersoll",
+     "rating": 99,
+     "outcome": "right",
+     "tier": 1,
+     "contested": false,
+     "planted": [],
+     "label": "Last name",
+     "group": "Patient",
+     "box": [
+      488,
+      534,
+      614,
+      554
+     ]
+    },
+    {
+     "field": "first_name",
+     "key": "Gideon",
+     "read": "Gideon",
+     "rating": 99,
+     "outcome": "right",
+     "tier": 1,
+     "contested": false,
+     "planted": [],
+     "label": "First name",
+     "group": "Patient",
+     "box": [
+      390,
+      533,
+      474,
+      549
+     ]
+    },
+    {
+     "field": "dob",
+     "key": "1980-10-26",
+     "read": "1980-10-26",
+     "rating": 99,
+     "outcome": "right",
+     "tier": 1,
+     "contested": false,
+     "planted": [],
+     "label": "Date of birth",
+     "group": "Patient",
+     "box": [
+      390,
+      574,
+      614,
+      592
+     ]
+    },
+    {
+     "field": "phone",
+     "key": "(740) 555-0176",
+     "read": "(740) 555-0176",
+     "rating": 99,
+     "outcome": "right",
+     "tier": 4,
+     "contested": false,
+     "planted": [],
+     "label": "Phone",
+     "group": "Patient",
+     "box": [
+      390,
+      612,
+      586,
+      634
+     ]
+    },
+    {
+     "field": "insurance_id",
+     "key": "WK-61215702",
+     "read": "WK-61215702",
+     "rating": 98,
+     "outcome": "right",
+     "tier": 3,
+     "contested": false,
+     "planted": [],
+     "label": "Insurance ID",
+     "group": "Insurance",
+     "box": [
+      389,
+      695,
+      544,
+      709
+     ]
+    },
+    {
+     "field": "insurance_company",
+     "key": "Fenmarch Mutual Health",
+     "read": "Fenmarch Mutual Health",
+     "rating": 99,
+     "outcome": "right",
+     "tier": 3,
+     "contested": false,
+     "planted": [],
+     "label": "Insurance company",
+     "group": "Insurance",
+     "box": [
+      390,
+      654,
+      698,
+      669
+     ]
+    },
+    {
+     "field": "group_number",
+     "key": "332459",
+     "read": "332459",
+     "rating": 99,
+     "outcome": "right",
+     "tier": 5,
+     "contested": false,
+     "planted": [],
+     "label": "Group number",
+     "group": "Insurance",
+     "box": [
+      390,
+      735,
+      474,
+      749
+     ]
+    },
+    {
+     "field": "referring_fax",
+     "key": "(419) 555-0131",
+     "read": "(419) 555-0131",
+     "rating": 99,
+     "outcome": "right",
+     "tier": 3,
+     "contested": false,
+     "planted": [],
+     "label": "Fax",
+     "group": "Referring office",
+     "box": [
+      358,
+      198,
+      493,
+      219
+     ]
+    },
+    {
+     "field": "npi",
+     "key": "2837290918",
+     "read": "2837290918",
+     "rating": 98,
+     "outcome": "right",
+     "tier": 5,
+     "contested": false,
+     "planted": [],
+     "label": "NPI",
+     "group": "Referring office",
+     "box": [
+      151,
+      1071,
+      261,
+      1088
+     ]
+    },
+    {
+     "field": "referring_provider",
+     "key": "Lucan Brevard, MD",
+     "read": "Lucan Brevard, MD",
+     "rating": 98,
+     "outcome": "right",
+     "tier": 5,
+     "contested": false,
+     "planted": [],
+     "label": "Provider",
+     "group": "Referring office",
+     "box": [
+      110,
+      1035,
+      298,
+      1057
+     ]
+    },
+    {
+     "field": "urgency",
+     "key": "Routine",
+     "read": "Routine",
+     "rating": 99,
+     "outcome": "right",
+     "tier": 2,
+     "contested": false,
+     "planted": [],
+     "label": "Urgency, as marked",
+     "group": "Referral",
+     "box": [
+      110,
+      891,
+      290,
+      913
+     ]
+    },
+    {
+     "field": "date_sent",
+     "key": "2026-11-13",
+     "read": "2026-11-13",
+     "rating": 99,
+     "outcome": "right",
+     "tier": 5,
+     "contested": false,
+     "planted": [],
+     "label": "Date sent",
+     "group": "Referral",
+     "box": [
+      110,
+      277,
+      297,
+      299
+     ]
+    }
+   ]
+  },
+  {
+   "id": "R10",
+   "n": 10,
+   "kind": "typed",
+   "kind_words": "Typed letter",
+   "set": "test",
+   "office": "Pell Creek Family Practice",
+   "reason": "Follow-up after a stress test",
+   "no_person": true,
+   "sent": 0,
+   "slips": 0,
+   "fields": [
+    {
+     "field": "last_name",
+     "key": "Corrigan",
+     "read": "Corrigan",
+     "rating": 99,
+     "outcome": "right",
+     "tier": 1,
+     "contested": false,
+     "planted": [],
+     "label": "Last name",
+     "group": "Patient",
+     "box": [
+      502,
+      533,
+      614,
+      554
+     ]
+    },
+    {
+     "field": "first_name",
+     "key": "Ezekiel",
+     "read": "Ezekiel",
+     "rating": 99,
+     "outcome": "right",
+     "tier": 1,
+     "contested": false,
+     "planted": [],
+     "label": "First name",
+     "group": "Patient",
+     "box": [
+      390,
+      533,
+      488,
+      549
+     ]
+    },
+    {
+     "field": "dob",
+     "key": "1955-04-02",
+     "read": "1955-04-02",
+     "rating": 99,
+     "outcome": "right",
+     "tier": 1,
+     "contested": false,
+     "planted": [],
+     "label": "Date of birth",
+     "group": "Patient",
+     "box": [
+      390,
+      573,
+      572,
+      594
+     ]
+    },
+    {
+     "field": "phone",
+     "key": "(330) 555-0186",
+     "read": "(330) 555-0186",
+     "rating": 99,
+     "outcome": "right",
+     "tier": 4,
+     "contested": false,
+     "planted": [
+      "office_phone"
+     ],
+     "label": "Phone",
+     "group": "Patient",
+     "box": [
+      390,
+      652,
+      586,
+      674
+     ]
+    },
+    {
+     "field": "insurance_id",
+     "key": "XR-24349243",
+     "read": "XR-24349243",
+     "rating": 98,
+     "outcome": "right",
+     "tier": 3,
+     "contested": false,
+     "planted": [],
+     "label": "Insurance ID",
+     "group": "Insurance",
+     "box": [
+      390,
+      735,
+      544,
+      749
+     ]
+    },
+    {
+     "field": "insurance_company",
+     "key": "Oakmere Health Partners",
+     "read": "Oakmere Health Partners",
+     "rating": 99,
+     "outcome": "right",
+     "tier": 3,
+     "contested": false,
+     "planted": [],
+     "label": "Insurance company",
+     "group": "Insurance",
+     "box": [
+      390,
+      694,
+      712,
+      709
+     ]
+    },
+    {
+     "field": "group_number",
+     "key": "130306",
+     "read": "130306",
+     "rating": 99,
+     "outcome": "right",
+     "tier": 5,
+     "contested": false,
+     "planted": [],
+     "label": "Group number",
+     "group": "Insurance",
+     "box": [
+      390,
+      775,
+      474,
+      789
+     ]
+    },
+    {
+     "field": "referring_fax",
+     "key": "(740) 555-0141",
+     "read": "(740) 555-0141",
+     "rating": 99,
+     "outcome": "right",
+     "tier": 3,
+     "contested": false,
+     "planted": [],
+     "label": "Fax",
+     "group": "Referring office",
+     "box": [
+      358,
+      198,
+      493,
+      219
+     ]
+    },
+    {
+     "field": "npi",
+     "key": "1192685849",
+     "read": "1192685849",
+     "rating": 98,
+     "outcome": "right",
+     "tier": 5,
+     "contested": false,
+     "planted": [],
+     "label": "NPI",
+     "group": "Referring office",
+     "box": [
+      151,
+      1110,
+      261,
+      1128
+     ]
+    },
+    {
+     "field": "referring_provider",
+     "key": "Odette Fairweather, DO",
+     "read": "Odette Fairweather, DO",
+     "rating": 98,
+     "outcome": "right",
+     "tier": 5,
+     "contested": false,
+     "planted": [],
+     "label": "Provider",
+     "group": "Referring office",
+     "box": [
+      110,
+      1075,
+      339,
+      1097
+     ]
+    },
+    {
+     "field": "urgency",
+     "key": "Urgent",
+     "read": "Urgent",
+     "rating": 99,
+     "outcome": "right",
+     "tier": 2,
+     "contested": false,
+     "planted": [],
+     "label": "Urgency, as marked",
+     "group": "Referral",
+     "box": [
+      110,
+      931,
+      280,
+      953
+     ]
+    },
+    {
+     "field": "date_sent",
+     "key": "2026-10-08",
+     "read": "2026-10-08",
+     "rating": 99,
+     "outcome": "right",
+     "tier": 5,
+     "contested": false,
+     "planted": [],
+     "label": "Date sent",
+     "group": "Referral",
+     "box": [
+      110,
+      277,
+      259,
+      299
+     ]
+    }
+   ]
+  },
+  {
+   "id": "R11",
+   "n": 11,
+   "kind": "fax",
+   "kind_words": "Fax-like form",
+   "set": "choosing",
+   "office": "Ashgrove Internal Medicine",
+   "reason": "Follow-up of high blood pressure",
+   "no_person": true,
+   "sent": 0,
+   "slips": 0,
+   "fields": [
+    {
+     "field": "last_name",
+     "key": "Calloway",
+     "read": "Calloway",
+     "rating": 99,
+     "outcome": "right",
+     "tier": 1,
+     "contested": false,
+     "planted": [],
+     "label": "Last name",
+     "group": "Patient",
+     "box": [
+      108,
+      497,
+      236,
+      521
+     ]
+    },
+    {
+     "field": "first_name",
+     "key": "Delphine",
+     "read": "Delphine",
+     "rating": 99,
+     "outcome": "right",
+     "tier": 1,
+     "contested": false,
+     "planted": [],
+     "label": "First name",
+     "group": "Patient",
+     "box": [
+      473,
+      502,
+      601,
+      526
+     ]
+    },
+    {
+     "field": "dob",
+     "key": "1944-04-10",
+     "read": "1944-04-10",
+     "rating": 97,
+     "outcome": "right",
+     "tier": 1,
+     "contested": false,
+     "planted": [],
+     "label": "Date of birth",
+     "group": "Patient",
+     "box": [
+      838,
+      506,
+      998,
+      531
+     ]
+    },
+    {
+     "field": "phone",
+     "key": "(419) 555-0183",
+     "read": "(419) 555-0183",
+     "rating": 99,
+     "outcome": "right",
+     "tier": 4,
+     "contested": false,
+     "planted": [],
+     "label": "Phone",
+     "group": "Patient",
+     "box": [
+      107,
+      592,
+      331,
+      618
+     ]
+    },
+    {
+     "field": "insurance_id",
+     "key": "XR-14338009",
+     "read": "XR-14338009",
+     "rating": 95,
+     "outcome": "right",
+     "tier": 3,
+     "contested": false,
+     "planted": [
+      "lookalike"
+     ],
+     "label": "Insurance ID",
+     "group": "Insurance",
+     "box": [
+      598,
+      698,
+      774,
+      715
+     ]
+    },
+    {
+     "field": "insurance_company",
+     "key": "Oakmere Health Partners",
+     "read": "Oakmere Health Partners",
+     "rating": 99,
+     "outcome": "right",
+     "tier": 3,
+     "contested": false,
+     "planted": [
+      "plan_type"
+     ],
+     "label": "Insurance company",
+     "group": "Insurance",
+     "box": [
+      106,
+      689,
+      474,
+      711
+     ]
+    },
+    {
+     "field": "group_number",
+     "key": "842912",
+     "read": "842912",
+     "rating": 99,
+     "outcome": "right",
+     "tier": 5,
+     "contested": false,
+     "planted": [],
+     "label": "Group number",
+     "group": "Insurance",
+     "box": [
+      958,
+      702,
+      1055,
+      718
+     ]
+    },
+    {
+     "field": "referring_fax",
+     "key": "(419) 555-0131",
+     "read": "(419) 555-0131",
+     "rating": 99,
+     "outcome": "right",
+     "tier": 3,
+     "contested": false,
+     "planted": [],
+     "label": "Fax",
+     "group": "Referring office",
+     "box": [
+      956,
+      875,
+      1152,
+      900
+     ]
+    },
+    {
+     "field": "npi",
+     "key": "2837290918",
+     "read": "2837290918",
+     "rating": 98,
+     "outcome": "right",
+     "tier": 5,
+     "contested": false,
+     "planted": [],
+     "label": "NPI",
+     "group": "Referring office",
+     "box": [
+      595,
+      874,
+      755,
+      890
+     ]
+    },
+    {
+     "field": "referring_provider",
+     "key": "Lucan Brevard, MD",
+     "read": "Lucan Brevard, MD",
+     "rating": 99,
+     "outcome": "right",
+     "tier": 5,
+     "contested": false,
+     "planted": [],
+     "label": "Provider",
+     "group": "Referring office",
+     "box": [
+      103,
+      865,
+      375,
+      890
+     ]
+    },
+    {
+     "field": "urgency",
+     "key": "Routine",
+     "read": "Routine",
+     "rating": 99,
+     "outcome": "right",
+     "tier": 2,
+     "contested": false,
+     "planted": [],
+     "label": "Urgency, as marked",
+     "group": "Referral",
+     "box": [
+      102,
+      1061,
+      266,
+      1180
+     ]
+    },
+    {
+     "field": "date_sent",
+     "key": "2026-11-25",
+     "read": "2026-11-25",
+     "rating": 99,
+     "outcome": "right",
+     "tier": 5,
+     "contested": false,
+     "planted": [
+      "fax_header"
+     ],
+     "label": "Date sent",
+     "group": "Referral",
+     "box": [
+      830,
+      1086,
+      991,
+      1111
+     ]
+    }
+   ]
+  },
+  {
+   "id": "R12",
+   "n": 12,
+   "kind": "fax",
+   "kind_words": "Fax-like form",
+   "set": "choosing",
+   "office": "Wrenfield Family Medicine",
+   "reason": "Review of an abnormal ECG from a yearly physical",
+   "no_person": false,
+   "sent": 1,
+   "slips": 0,
+   "fields": [
+    {
+     "field": "last_name",
+     "key": "Lockhart",
+     "read": "Lockhart",
+     "rating": 99,
+     "outcome": "right",
+     "tier": 1,
+     "contested": false,
+     "planted": [],
+     "label": "Last name",
+     "group": "Patient",
+     "box": [
+      105,
+      503,
+      233,
+      520
+     ]
+    },
+    {
+     "field": "first_name",
+     "key": "Dolores",
+     "read": "Dolores",
+     "rating": 99,
+     "outcome": "right",
+     "tier": 1,
+     "contested": false,
+     "planted": [],
+     "label": "First name",
+     "group": "Patient",
+     "box": [
+      470,
+      504,
+      582,
+      521
+     ]
+    },
+    {
+     "field": "dob",
+     "key": "1942-08-24",
+     "read": "1942-08-24",
+     "rating": 99,
+     "outcome": "right",
+     "tier": 1,
+     "contested": false,
+     "planted": [],
+     "label": "Date of birth",
+     "group": "Patient",
+     "box": [
+      835,
+      503,
+      995,
+      527
+     ]
+    },
+    {
+     "field": "phone",
+     "key": "(330) 555-0122",
+     "read": "(330) 555-0122",
+     "rating": 99,
+     "outcome": "right",
+     "tier": 4,
+     "contested": false,
+     "planted": [
+      "office_phone"
+     ],
+     "label": "Phone",
+     "group": "Patient",
+     "box": [
+      469,
+      599,
+      694,
+      622
+     ]
+    },
+    {
+     "field": "insurance_id",
+     "key": "QV-15739255",
+     "read": "QV-15739255",
+     "rating": 98,
+     "outcome": "right",
+     "tier": 3,
+     "contested": false,
+     "planted": [],
+     "label": "Insurance ID",
+     "group": "Insurance",
+     "box": [
+      596,
+      698,
+      772,
+      717
+     ]
+    },
+    {
+     "field": "insurance_company",
+     "key": "Quillmoor Health Plan",
+     "read": "Quillmoor Health Plan",
+     "rating": 99,
+     "outcome": "right",
+     "tier": 3,
+     "contested": false,
+     "planted": [],
+     "label": "Insurance company",
+     "group": "Insurance",
+     "box": [
+      104,
+      695,
+      440,
+      717
+     ]
+    },
+    {
+     "field": "group_number",
+     "key": "874251",
+     "read": "874251",
+     "rating": 99,
+     "outcome": "right",
+     "tier": 5,
+     "contested": false,
+     "planted": [],
+     "label": "Group number",
+     "group": "Insurance",
+     "box": [
+      957,
+      699,
+      1053,
+      714
+     ]
+    },
+    {
+     "field": "referring_fax",
+     "key": "(330) 555-0121",
+     "read": "(330) 555-0121",
+     "rating": 99,
+     "outcome": "right",
+     "tier": 3,
+     "contested": false,
+     "planted": [],
+     "label": "Fax",
+     "group": "Referring office",
+     "box": [
+      957,
+      872,
+      1153,
+      894
+     ]
+    },
+    {
+     "field": "npi",
+     "key": "1124743865",
+     "read": "1124743865",
+     "rating": 98,
+     "outcome": "right",
+     "tier": 5,
+     "contested": false,
+     "planted": [],
+     "label": "NPI",
+     "group": "Referring office",
+     "box": [
+      596,
+      874,
+      756,
+      889
+     ]
+    },
+    {
+     "field": "referring_provider",
+     "key": "Imogen Thackery, MD",
+     "read": "Imogen Thackery, MD",
+     "rating": 98,
+     "outcome": "right",
+     "tier": 5,
+     "contested": false,
+     "planted": [],
+     "label": "Provider",
+     "group": "Referring office",
+     "box": [
+      104,
+      871,
+      408,
+      894
+     ]
+    },
+    {
+     "field": "urgency",
+     "key": "Not marked",
+     "read": "Not marked",
+     "rating": 97,
+     "outcome": "rule",
+     "tier": 2,
+     "contested": false,
+     "planted": [
+      "no_urgency"
+     ],
+     "label": "Urgency, as marked",
+     "group": "Referral",
+     "box": [
+      105,
+      1067,
+      269,
+      1185
+     ]
+    },
+    {
+     "field": "date_sent",
+     "key": "2026-11-17",
+     "read": "2026-11-17",
+     "rating": 99,
+     "outcome": "right",
+     "tier": 5,
+     "contested": false,
+     "planted": [],
+     "label": "Date sent",
+     "group": "Referral",
+     "box": [
+      833,
+      1083,
+      994,
+      1107
+     ]
+    }
+   ]
+  },
+  {
+   "id": "R13",
+   "n": 13,
+   "kind": "fax",
+   "kind_words": "Fax-like form",
+   "set": "choosing",
+   "office": "Pell Creek Family Practice",
+   "reason": "Evaluation of ankle swelling",
+   "no_person": true,
+   "sent": 0,
+   "slips": 0,
+   "fields": [
+    {
+     "field": "last_name",
+     "key": "Marchetti",
+     "read": "Marchetti",
+     "rating": 99,
+     "outcome": "right",
+     "tier": 1,
+     "contested": false,
+     "planted": [],
+     "label": "Last name",
+     "group": "Patient",
+     "box": [
+      104,
+      503,
+      248,
+      521
+     ]
+    },
+    {
+     "field": "first_name",
+     "key": "Saoirse",
+     "read": "Saoirse",
+     "rating": 99,
+     "outcome": "right",
+     "tier": 1,
+     "contested": false,
+     "planted": [],
+     "label": "First name",
+     "group": "Patient",
+     "box": [
+      469,
+      504,
+      581,
+      521
+     ]
+    },
+    {
+     "field": "dob",
+     "key": "1994-11-08",
+     "read": "1994-11-08",
+     "rating": 93,
+     "outcome": "right",
+     "tier": 1,
+     "contested": false,
+     "planted": [],
+     "label": "Date of birth",
+     "group": "Patient",
+     "box": [
+      834,
+      503,
+      994,
+      526
+     ]
+    },
+    {
+     "field": "phone",
+     "key": "(330) 555-0145",
+     "read": "(330) 555-0145",
+     "rating": 99,
+     "outcome": "right",
+     "tier": 4,
+     "contested": false,
+     "planted": [],
+     "label": "Phone",
+     "group": "Patient",
+     "box": [
+      104,
+      598,
+      328,
+      622
+     ]
+    },
+    {
+     "field": "insurance_id",
+     "key": "WK-17507534",
+     "read": "WK-17507534",
+     "rating": 98,
+     "outcome": "right",
+     "tier": 3,
+     "contested": false,
+     "planted": [],
+     "label": "Insurance ID",
+     "group": "Insurance",
+     "box": [
+      595,
+      698,
+      772,
+      713
+     ]
+    },
+    {
+     "field": "insurance_company",
+     "key": "Fenmarch Mutual Health",
+     "read": "Fenmarch Mutual Health",
+     "rating": 99,
+     "outcome": "right",
+     "tier": 3,
+     "contested": false,
+     "planted": [],
+     "label": "Insurance company",
+     "group": "Insurance",
+     "box": [
+      104,
+      695,
+      456,
+      713
+     ]
+    },
+    {
+     "field": "group_number",
+     "key": "549009",
+     "read": "549009",
+     "rating": 98,
+     "outcome": "right",
+     "tier": 5,
+     "contested": false,
+     "planted": [],
+     "label": "Group number",
+     "group": "Insurance",
+     "box": [
+      957,
+      698,
+      1053,
+      713
+     ]
+    },
+    {
+     "field": "referring_fax",
+     "key": "(740) 555-0141",
+     "read": "(740) 555-0141",
+     "rating": 97,
+     "outcome": "right",
+     "tier": 3,
+     "contested": false,
+     "planted": [
+      "receiver_as_sender"
+     ],
+     "label": "Fax",
+     "group": "Referring office",
+     "box": [
+      957,
+      871,
+      1153,
+      894
+     ]
+    },
+    {
+     "field": "npi",
+     "key": "1192685849",
+     "read": "1192685849",
+     "rating": 98,
+     "outcome": "right",
+     "tier": 5,
+     "contested": false,
+     "planted": [],
+     "label": "NPI",
+     "group": "Referring office",
+     "box": [
+      596,
+      874,
+      756,
+      889
+     ]
+    },
+    {
+     "field": "referring_provider",
+     "key": "Odette Fairweather, DO",
+     "read": "Odette Fairweather, DO",
+     "rating": 98,
+     "outcome": "right",
+     "tier": 5,
+     "contested": false,
+     "planted": [],
+     "label": "Provider",
+     "group": "Referring office",
+     "box": [
+      104,
+      871,
+      456,
+      893
+     ]
+    },
+    {
+     "field": "urgency",
+     "key": "Routine",
+     "read": "Routine",
+     "rating": 99,
+     "outcome": "right",
+     "tier": 2,
+     "contested": false,
+     "planted": [],
+     "label": "Urgency, as marked",
+     "group": "Referral",
+     "box": [
+      106,
+      1067,
+      270,
+      1186
+     ]
+    },
+    {
+     "field": "date_sent",
+     "key": "2026-11-05",
+     "read": "2026-11-05",
+     "rating": 96,
+     "outcome": "right",
+     "tier": 5,
+     "contested": false,
+     "planted": [],
+     "label": "Date sent",
+     "group": "Referral",
+     "box": [
+      834,
+      1083,
+      994,
+      1106
+     ]
+    }
+   ]
+  },
+  {
+   "id": "R14",
+   "n": 14,
+   "kind": "fax",
+   "kind_words": "Fax-like form",
+   "set": "choosing",
+   "office": "Pell Creek Family Practice",
+   "reason": "Evaluation of heart palpitations",
+   "no_person": true,
+   "sent": 0,
+   "slips": 0,
+   "fields": [
+    {
+     "field": "last_name",
+     "key": "Yarborough",
+     "read": "Yarborough",
+     "rating": 99,
+     "outcome": "right",
+     "tier": 1,
+     "contested": false,
+     "planted": [],
+     "label": "Last name",
+     "group": "Patient",
+     "box": [
+      105,
+      503,
+      265,
+      525
+     ]
+    },
+    {
+     "field": "first_name",
+     "key": "Bertram",
+     "read": "Bertram",
+     "rating": 99,
+     "outcome": "right",
+     "tier": 1,
+     "contested": false,
+     "planted": [],
+     "label": "First name",
+     "group": "Patient",
+     "box": [
+      470,
+      506,
+      582,
+      521
+     ]
+    },
+    {
+     "field": "dob",
+     "key": "1948-01-12",
+     "read": "1948-01-12",
+     "rating": 72,
+     "outcome": "right",
+     "tier": 1,
+     "contested": false,
+     "planted": [
+      "two_digit_year"
+     ],
+     "label": "Date of birth",
+     "group": "Patient",
+     "box": [
+      835,
+      503,
+      963,
+      527
+     ]
+    },
+    {
+     "field": "phone",
+     "key": "(740) 555-0135",
+     "read": "(740) 555-0135",
+     "rating": 99,
+     "outcome": "right",
+     "tier": 4,
+     "contested": false,
+     "planted": [],
+     "label": "Phone",
+     "group": "Patient",
+     "box": [
+      104,
+      598,
+      328,
+      621
+     ]
+    },
+    {
+     "field": "insurance_id",
+     "key": "XR-67153835",
+     "read": "XR-67153835",
+     "rating": 98,
+     "outcome": "right",
+     "tier": 3,
+     "contested": false,
+     "planted": [],
+     "label": "Insurance ID",
+     "group": "Insurance",
+     "box": [
+      596,
+      698,
+      772,
+      713
+     ]
+    },
+    {
+     "field": "insurance_company",
+     "key": "Oakmere Health Partners",
+     "read": "Oakmere Health Partners",
+     "rating": 99,
+     "outcome": "right",
+     "tier": 3,
+     "contested": false,
+     "planted": [],
+     "label": "Insurance company",
+     "group": "Insurance",
+     "box": [
+      104,
+      695,
+      472,
+      713
+     ]
+    },
+    {
+     "field": "group_number",
+     "key": "698037",
+     "read": "698037",
+     "rating": 99,
+     "outcome": "right",
+     "tier": 5,
+     "contested": false,
+     "planted": [],
+     "label": "Group number",
+     "group": "Insurance",
+     "box": [
+      957,
+      699,
+      1053,
+      714
+     ]
+    },
+    {
+     "field": "referring_fax",
+     "key": "(740) 555-0141",
+     "read": "(740) 555-0141",
+     "rating": 99,
+     "outcome": "right",
+     "tier": 3,
+     "contested": false,
+     "planted": [],
+     "label": "Fax",
+     "group": "Referring office",
+     "box": [
+      957,
+      872,
+      1153,
+      894
+     ]
+    },
+    {
+     "field": "npi",
+     "key": "1941574889",
+     "read": "1941574889",
+     "rating": 98,
+     "outcome": "right",
+     "tier": 5,
+     "contested": false,
+     "planted": [],
+     "label": "NPI",
+     "group": "Referring office",
+     "box": [
+      596,
+      874,
+      756,
+      889
+     ]
+    },
+    {
+     "field": "referring_provider",
+     "key": "Soren Kettleby, MD",
+     "read": "Soren Kettleby, MD",
+     "rating": 99,
+     "outcome": "right",
+     "tier": 5,
+     "contested": false,
+     "planted": [],
+     "label": "Provider",
+     "group": "Referring office",
+     "box": [
+      104,
+      871,
+      392,
+      894
+     ]
+    },
+    {
+     "field": "urgency",
+     "key": "Soon",
+     "read": "Soon",
+     "rating": 99,
+     "outcome": "right",
+     "tier": 2,
+     "contested": false,
+     "planted": [],
+     "label": "Urgency, as marked",
+     "group": "Referral",
+     "box": [
+      106,
+      1067,
+      270,
+      1185
+     ]
+    },
+    {
+     "field": "date_sent",
+     "key": "2026-10-27",
+     "read": "2026-10-27",
+     "rating": 98,
+     "outcome": "right",
+     "tier": 5,
+     "contested": false,
+     "planted": [
+      "fax_header"
+     ],
+     "label": "Date sent",
+     "group": "Referral",
+     "box": [
+      834,
+      1083,
+      994,
+      1107
+     ]
+    }
+   ]
+  },
+  {
+   "id": "R15",
+   "n": 15,
+   "kind": "fax",
+   "kind_words": "Fax-like form",
+   "set": "choosing",
+   "office": "Wrenfield Family Medicine",
+   "reason": "Management of high cholesterol",
+   "no_person": false,
+   "sent": 1,
+   "slips": 0,
+   "fields": [
+    {
+     "field": "last_name",
+     "key": "Wexford",
+     "read": "Wexford",
+     "rating": 99,
+     "outcome": "right",
+     "tier": 1,
+     "contested": false,
+     "planted": [],
+     "label": "Last name",
+     "group": "Patient",
+     "box": [
+      103,
+      504,
+      216,
+      521
+     ]
+    },
+    {
+     "field": "first_name",
+     "key": "Agnieszka",
+     "read": "Agnieszka",
+     "rating": 99,
+     "outcome": "right",
+     "tier": 1,
+     "contested": false,
+     "planted": [],
+     "label": "First name",
+     "group": "Patient",
+     "box": [
+      469,
+      504,
+      613,
+      526
+     ]
+    },
+    {
+     "field": "dob",
+     "key": "1993-09-05",
+     "read": "1993-09-05",
+     "rating": 88,
+     "outcome": "right",
+     "tier": 1,
+     "contested": false,
+     "planted": [],
+     "label": "Date of birth",
+     "group": "Patient",
+     "box": [
+      834,
+      503,
+      994,
+      526
+     ]
+    },
+    {
+     "field": "phone",
+     "key": "(419) 555-0137",
+     "read": "(419) 555-0137",
+     "rating": 99,
+     "outcome": "right",
+     "tier": 4,
+     "contested": false,
+     "planted": [],
+     "label": "Phone",
+     "group": "Patient",
+     "box": [
+      104,
+      599,
+      328,
+      622
+     ]
+    },
+    {
+     "field": "insurance_id",
+     "key": "JN-48053013",
+     "read": "JN-48053013",
+     "rating": 97,
+     "outcome": "right",
+     "tier": 3,
+     "contested": false,
+     "planted": [
+      "lookalike"
+     ],
+     "label": "Insurance ID",
+     "group": "Insurance",
+     "box": [
+      596,
+      698,
+      772,
+      713
+     ]
+    },
+    {
+     "field": "insurance_company",
+     "key": "Tarnwick Care Plan",
+     "read": "Tarnwick Care Plan",
+     "rating": 98,
+     "outcome": "right",
+     "tier": 3,
+     "contested": false,
+     "planted": [],
+     "label": "Insurance company",
+     "group": "Insurance",
+     "box": [
+      104,
+      696,
+      392,
+      713
+     ]
+    },
+    {
+     "field": "group_number",
+     "key": "174885",
+     "read": "174885",
+     "rating": 98,
+     "outcome": "right",
+     "tier": 5,
+     "contested": false,
+     "planted": [],
+     "label": "Group number",
+     "group": "Insurance",
+     "box": [
+      957,
+      698,
+      1053,
+      713
+     ]
+    },
+    {
+     "field": "referring_fax",
+     "key": "(330) 555-0121",
+     "read": "(330) 555-0121",
+     "rating": 99,
+     "outcome": "right",
+     "tier": 3,
+     "contested": false,
+     "planted": [],
+     "label": "Fax",
+     "group": "Referring office",
+     "box": [
+      957,
+      871,
+      1153,
+      893
+     ]
+    },
+    {
+     "field": "npi",
+     "key": "1124743865",
+     "read": "1124743865",
+     "rating": 98,
+     "outcome": "right",
+     "tier": 5,
+     "contested": false,
+     "planted": [],
+     "label": "NPI",
+     "group": "Referring office",
+     "box": [
+      596,
+      874,
+      756,
+      889
+     ]
+    },
+    {
+     "field": "referring_provider",
+     "key": "Imogen Thackery, MD",
+     "read": "Imogen Thackery, MD",
+     "rating": 98,
+     "outcome": "right",
+     "tier": 5,
+     "contested": false,
+     "planted": [],
+     "label": "Provider",
+     "group": "Referring office",
+     "box": [
+      104,
+      872,
+      408,
+      894
+     ]
+    },
+    {
+     "field": "urgency",
+     "key": "unclear",
+     "read": "Urgent",
+     "rating": 55,
+     "outcome": "caught",
+     "tier": 2,
+     "contested": false,
+     "planted": [
+      "tick_between"
+     ],
+     "cause": "a tick drawn between two boxes",
+     "label": "Urgency, as marked",
+     "group": "Referral",
+     "box": [
+      106,
+      1068,
+      270,
+      1186
+     ]
+    },
+    {
+     "field": "date_sent",
+     "key": "2026-11-24",
+     "read": "2026-11-24",
+     "rating": 97,
+     "outcome": "right",
+     "tier": 5,
+     "contested": false,
+     "planted": [
+      "fax_header"
+     ],
+     "label": "Date sent",
+     "group": "Referral",
+     "box": [
+      834,
+      1083,
+      994,
+      1106
+     ]
+    }
+   ]
+  },
+  {
+   "id": "R16",
+   "n": 16,
+   "kind": "fax",
+   "kind_words": "Fax-like form",
+   "set": "test",
+   "office": "Sallow Lane Internal Medicine",
+   "reason": "Evaluation of heart palpitations",
+   "no_person": true,
+   "sent": 0,
+   "slips": 0,
+   "fields": [
+    {
+     "field": "last_name",
+     "key": "Jablonski",
+     "read": "Jablonski",
+     "rating": 99,
+     "outcome": "right",
+     "tier": 1,
+     "contested": false,
+     "planted": [],
+     "label": "Last name",
+     "group": "Patient",
+     "box": [
+      108,
+      498,
+      252,
+      516
+     ]
+    },
+    {
+     "field": "first_name",
+     "key": "Francine",
+     "read": "Francine",
+     "rating": 99,
+     "outcome": "right",
+     "tier": 1,
+     "contested": false,
+     "planted": [],
+     "label": "First name",
+     "group": "Patient",
+     "box": [
+      473,
+      502,
+      601,
+      520
+     ]
+    },
+    {
+     "field": "dob",
+     "key": "1946-03-31",
+     "read": "1946-03-31",
+     "rating": 88,
+     "outcome": "right",
+     "tier": 1,
+     "contested": false,
+     "planted": [
+      "two_digit_year"
+     ],
+     "label": "Date of birth",
+     "group": "Patient",
+     "box": [
+      838,
+      505,
+      966,
+      530
+     ]
+    },
+    {
+     "field": "phone",
+     "key": "(740) 555-0171",
+     "read": "(740) 555-0171",
+     "rating": 99,
+     "outcome": "right",
+     "tier": 4,
+     "contested": false,
+     "planted": [],
+     "label": "Phone",
+     "group": "Patient",
+     "box": [
+      106,
+      593,
+      331,
+      618
+     ]
+    },
+    {
+     "field": "insurance_id",
+     "key": "XR-25453922",
+     "read": "XR-25453922",
+     "rating": 98,
+     "outcome": "right",
+     "tier": 3,
+     "contested": false,
+     "planted": [],
+     "label": "Insurance ID",
+     "group": "Insurance",
+     "box": [
+      597,
+      698,
+      774,
+      715
+     ]
+    },
+    {
+     "field": "insurance_company",
+     "key": "Oakmere Health Partners",
+     "read": "Oakmere Health Partners",
+     "rating": 99,
+     "outcome": "right",
+     "tier": 3,
+     "contested": false,
+     "planted": [],
+     "label": "Insurance company",
+     "group": "Insurance",
+     "box": [
+      105,
+      690,
+      474,
+      711
+     ]
+    },
+    {
+     "field": "group_number",
+     "key": "179186",
+     "read": "179186",
+     "rating": 99,
+     "outcome": "right",
+     "tier": 5,
+     "contested": false,
+     "planted": [],
+     "label": "Group number",
+     "group": "Insurance",
+     "box": [
+      958,
+      702,
+      1054,
+      718
+     ]
+    },
+    {
+     "field": "referring_fax",
+     "key": "(330) 555-0151",
+     "read": "(330) 555-0151",
+     "rating": 99,
+     "outcome": "right",
+     "tier": 3,
+     "contested": false,
+     "planted": [],
+     "label": "Fax",
+     "group": "Referring office",
+     "box": [
+      956,
+      875,
+      1152,
+      899
+     ]
+    },
+    {
+     "field": "npi",
+     "key": "1641650661",
+     "read": "1641650661",
+     "rating": 98,
+     "outcome": "right",
+     "tier": 5,
+     "contested": false,
+     "planted": [],
+     "label": "NPI",
+     "group": "Referring office",
+     "box": [
+      595,
+      874,
+      755,
+      890
+     ]
+    },
+    {
+     "field": "referring_provider",
+     "key": "Casimir Holloway, MD",
+     "read": "Casimir Holloway, MD",
+     "rating": 99,
+     "outcome": "right",
+     "tier": 5,
+     "contested": false,
+     "planted": [],
+     "label": "Provider",
+     "group": "Referring office",
+     "box": [
+      103,
+      866,
+      424,
+      891
+     ]
+    },
+    {
+     "field": "urgency",
+     "key": "Routine",
+     "read": "Routine",
+     "rating": 99,
+     "outcome": "right",
+     "tier": 2,
+     "contested": false,
+     "planted": [],
+     "label": "Urgency, as marked",
+     "group": "Referral",
+     "box": [
+      103,
+      1062,
+      267,
+      1180
+     ]
+    },
+    {
+     "field": "date_sent",
+     "key": "2026-10-05",
+     "read": "2026-10-05",
+     "rating": 98,
+     "outcome": "right",
+     "tier": 5,
+     "contested": false,
+     "planted": [
+      "fax_header"
+     ],
+     "label": "Date sent",
+     "group": "Referral",
+     "box": [
+      831,
+      1085,
+      991,
+      1110
+     ]
+    }
+   ]
+  },
+  {
+   "id": "R17",
+   "n": 17,
+   "kind": "fax",
+   "kind_words": "Fax-like form",
+   "set": "test",
+   "office": "Ashgrove Internal Medicine",
+   "reason": "Follow-up after a stress test",
+   "no_person": false,
+   "sent": 1,
+   "slips": 0,
+   "fields": [
+    {
+     "field": "last_name",
+     "key": "Sorensen",
+     "read": "Sorensen",
+     "rating": 99,
+     "outcome": "right",
+     "tier": 1,
+     "contested": false,
+     "planted": [],
+     "label": "Last name",
+     "group": "Patient",
+     "box": [
+      101,
+      510,
+      229,
+      527
+     ]
+    },
+    {
+     "field": "first_name",
+     "key": "Ishaan",
+     "read": "Ishaan",
+     "rating": 99,
+     "outcome": "right",
+     "tier": 1,
+     "contested": false,
+     "planted": [],
+     "label": "First name",
+     "group": "Patient",
+     "box": [
+      466,
+      505,
+      562,
+      523
+     ]
+    },
+    {
+     "field": "dob",
+     "key": "1956-02-06",
+     "read": "1956-02-06",
+     "rating": 80,
+     "outcome": "right",
+     "tier": 1,
+     "contested": false,
+     "planted": [],
+     "label": "Date of birth",
+     "group": "Patient",
+     "box": [
+      830,
+      499,
+      991,
+      524
+     ]
+    },
+    {
+     "field": "phone",
+     "key": "(419) 555-0169",
+     "read": "(419) 555-0169",
+     "rating": 98,
+     "outcome": "right",
+     "tier": 4,
+     "contested": false,
+     "planted": [],
+     "label": "Phone",
+     "group": "Patient",
+     "box": [
+      102,
+      602,
+      326,
+      628
+     ]
+    },
+    {
+     "field": "insurance_id",
+     "key": "QV-43063805",
+     "read": "QV-43063805",
+     "rating": 98,
+     "outcome": "right",
+     "tier": 3,
+     "contested": false,
+     "planted": [],
+     "label": "Insurance ID",
+     "group": "Insurance",
+     "box": [
+      595,
+      697,
+      771,
+      718
+     ]
+    },
+    {
+     "field": "insurance_company",
+     "key": "Quillmoor Health Plan",
+     "read": "Quillmoor Health Plan",
+     "rating": 98,
+     "outcome": "right",
+     "tier": 3,
+     "contested": false,
+     "planted": [],
+     "label": "Insurance company",
+     "group": "Insurance",
+     "box": [
+      103,
+      698,
+      439,
+      723
+     ]
+    },
+    {
+     "field": "group_number",
+     "key": "811727",
+     "read": "811727",
+     "rating": 98,
+     "outcome": "right",
+     "tier": 5,
+     "contested": false,
+     "planted": [],
+     "label": "Group number",
+     "group": "Insurance",
+     "box": [
+      956,
+      694,
+      1052,
+      710
+     ]
+    },
+    {
+     "field": "referring_fax",
+     "key": "(419) 555-0131",
+     "read": "(419) 555-0131",
+     "rating": 85,
+     "outcome": "right",
+     "tier": 3,
+     "contested": false,
+     "planted": [
+      "receiver_as_sender"
+     ],
+     "label": "Fax",
+     "group": "Referring office",
+     "box": [
+      958,
+      865,
+      1154,
+      890
+     ]
+    },
+    {
+     "field": "npi",
+     "key": "2837290918",
+     "read": "2837290918",
+     "rating": 98,
+     "outcome": "right",
+     "tier": 5,
+     "contested": false,
+     "planted": [],
+     "label": "NPI",
+     "group": "Referring office",
+     "box": [
+      596,
+      873,
+      757,
+      889
+     ]
+    },
+    {
+     "field": "referring_provider",
+     "key": "Lucan Brevard, MD",
+     "read": "Lucan Brevard, MD",
+     "rating": 98,
+     "outcome": "right",
+     "tier": 5,
+     "contested": false,
+     "planted": [],
+     "label": "Provider",
+     "group": "Referring office",
+     "box": [
+      104,
+      875,
+      377,
+      899
+     ]
+    },
+    {
+     "field": "urgency",
+     "key": "Not marked",
+     "read": "Not marked",
+     "rating": 97,
+     "outcome": "rule",
+     "tier": 2,
+     "contested": false,
+     "planted": [
+      "no_urgency"
+     ],
+     "label": "Urgency, as marked",
+     "group": "Referral",
+     "box": [
+      109,
+      1073,
+      273,
+      1192
+     ]
+    },
+    {
+     "field": "date_sent",
+     "key": "2026-11-07",
+     "read": "2026-11-07",
+     "rating": 90,
+     "outcome": "right",
+     "tier": 5,
+     "contested": false,
+     "planted": [],
+     "label": "Date sent",
+     "group": "Referral",
+     "box": [
+      837,
+      1079,
+      997,
+      1104
+     ]
+    }
+   ]
+  },
+  {
+   "id": "R18",
+   "n": 18,
+   "kind": "fax",
+   "kind_words": "Fax-like form",
+   "set": "test",
+   "office": "Pell Creek Family Practice",
+   "reason": "Evaluation of heart palpitations",
+   "no_person": true,
+   "sent": 0,
+   "slips": 0,
+   "fields": [
+    {
+     "field": "last_name",
+     "key": "Pellegrini",
+     "read": "Pellegrini",
+     "rating": 99,
+     "outcome": "right",
+     "tier": 1,
+     "contested": false,
+     "planted": [],
+     "label": "Last name",
+     "group": "Patient",
+     "box": [
+      106,
+      501,
+      266,
+      524
+     ]
+    },
+    {
+     "field": "first_name",
+     "key": "Matthias",
+     "read": "Matthias",
+     "rating": 99,
+     "outcome": "right",
+     "tier": 1,
+     "contested": false,
+     "planted": [],
+     "label": "First name",
+     "group": "Patient",
+     "box": [
+      471,
+      503,
+      599,
+      521
+     ]
+    },
+    {
+     "field": "dob",
+     "key": "1985-08-18",
+     "read": "1985-08-18",
+     "rating": 99,
+     "outcome": "right",
+     "tier": 1,
+     "contested": false,
+     "planted": [],
+     "label": "Date of birth",
+     "group": "Patient",
+     "box": [
+      836,
+      504,
+      996,
+      528
+     ]
+    },
+    {
+     "field": "phone",
+     "key": "(330) 555-0136",
+     "read": "(330) 555-0136",
+     "rating": 99,
+     "outcome": "right",
+     "tier": 4,
+     "contested": false,
+     "planted": [
+      "office_phone"
+     ],
+     "label": "Phone",
+     "group": "Patient",
+     "box": [
+      470,
+      598,
+      694,
+      622
+     ]
+    },
+    {
+     "field": "insurance_id",
+     "key": "XR-36233839",
+     "read": "XR-36233839",
+     "rating": 96,
+     "outcome": "right",
+     "tier": 3,
+     "contested": false,
+     "planted": [
+      "lookalike"
+     ],
+     "label": "Insurance ID",
+     "group": "Insurance",
+     "box": [
+      597,
+      698,
+      773,
+      714
+     ]
+    },
+    {
+     "field": "insurance_company",
+     "key": "Oakmere Health Partners",
+     "read": "Oakmere Health Partners",
+     "rating": 99,
+     "outcome": "right",
+     "tier": 3,
+     "contested": false,
+     "planted": [],
+     "label": "Insurance company",
+     "group": "Insurance",
+     "box": [
+      105,
+      693,
+      473,
+      712
+     ]
+    },
+    {
+     "field": "group_number",
+     "key": "62923",
+     "read": "62923",
+     "rating": 99,
+     "outcome": "right",
+     "tier": 5,
+     "contested": false,
+     "planted": [],
+     "label": "Group number",
+     "group": "Insurance",
+     "box": [
+      958,
+      700,
+      1038,
+      716
+     ]
+    },
+    {
+     "field": "referring_fax",
+     "key": "(740) 555-0141",
+     "read": "(740) 555-0141",
+     "rating": 99,
+     "outcome": "right",
+     "tier": 3,
+     "contested": false,
+     "planted": [],
+     "label": "Fax",
+     "group": "Referring office",
+     "box": [
+      957,
+      873,
+      1153,
+      896
+     ]
+    },
+    {
+     "field": "npi",
+     "key": "1192685849",
+     "read": "1192685849",
+     "rating": 98,
+     "outcome": "right",
+     "tier": 5,
+     "contested": false,
+     "planted": [],
+     "label": "NPI",
+     "group": "Referring office",
+     "box": [
+      596,
+      874,
+      756,
+      890
+     ]
+    },
+    {
+     "field": "referring_provider",
+     "key": "Odette Fairweather, DO",
+     "read": "Odette Fairweather, DO",
+     "rating": 99,
+     "outcome": "right",
+     "tier": 5,
+     "contested": false,
+     "planted": [],
+     "label": "Provider",
+     "group": "Referring office",
+     "box": [
+      104,
+      869,
+      456,
+      892
+     ]
+    },
+    {
+     "field": "urgency",
+     "key": "Urgent",
+     "read": "Urgent",
+     "rating": 99,
+     "outcome": "right",
+     "tier": 2,
+     "contested": false,
+     "planted": [],
+     "label": "Urgency, as marked",
+     "group": "Referral",
+     "box": [
+      104,
+      1065,
+      268,
+      1183
+     ]
+    },
+    {
+     "field": "date_sent",
+     "key": "2026-11-18",
+     "read": "2026-11-18",
+     "rating": 99,
+     "outcome": "right",
+     "tier": 5,
+     "contested": false,
+     "planted": [],
+     "label": "Date sent",
+     "group": "Referral",
+     "box": [
+      832,
+      1084,
+      992,
+      1108
+     ]
+    }
+   ]
+  },
+  {
+   "id": "R19",
+   "n": 19,
+   "kind": "fax",
+   "kind_words": "Fax-like form",
+   "set": "test",
+   "office": "Wrenfield Family Medicine",
+   "reason": "Evaluation of heart palpitations",
+   "no_person": true,
+   "sent": 0,
+   "slips": 0,
+   "fields": [
+    {
+     "field": "last_name",
+     "key": "Fitzwater",
+     "read": "Fitzwater",
+     "rating": 99,
+     "outcome": "right",
+     "tier": 1,
+     "contested": false,
+     "planted": [],
+     "label": "Last name",
+     "group": "Patient",
+     "box": [
+      108,
+      497,
+      252,
+      516
+     ]
+    },
+    {
+     "field": "first_name",
+     "key": "Odalys",
+     "read": "Odalys",
+     "rating": 99,
+     "outcome": "right",
+     "tier": 1,
+     "contested": false,
+     "planted": [],
+     "label": "First name",
+     "group": "Patient",
+     "box": [
+      473,
+      502,
+      569,
+      525
+     ]
+    },
+    {
+     "field": "dob",
+     "key": "1966-12-03",
+     "read": "1966-12-03",
+     "rating": 93,
+     "outcome": "right",
+     "tier": 1,
+     "contested": false,
+     "planted": [],
+     "label": "Date of birth",
+     "group": "Patient",
+     "box": [
+      838,
+      505,
+      998,
+      530
+     ]
+    },
+    {
+     "field": "phone",
+     "key": "(740) 555-0108",
+     "read": "(740) 555-0108",
+     "rating": 99,
+     "outcome": "right",
+     "tier": 4,
+     "contested": false,
+     "planted": [],
+     "label": "Phone",
+     "group": "Patient",
+     "box": [
+      106,
+      592,
+      331,
+      618
+     ]
+    },
+    {
+     "field": "insurance_id",
+     "key": "XR-79282254",
+     "read": "XR-79282254",
+     "rating": 98,
+     "outcome": "right",
+     "tier": 3,
+     "contested": false,
+     "planted": [
+      "lookalike"
+     ],
+     "label": "Insurance ID",
+     "group": "Insurance",
+     "box": [
+      597,
+      698,
+      774,
+      715
+     ]
+    },
+    {
+     "field": "insurance_company",
+     "key": "Oakmere Health Partners",
+     "read": "Oakmere Health Partners",
+     "rating": 99,
+     "outcome": "right",
+     "tier": 3,
+     "contested": false,
+     "planted": [
+      "plan_type"
+     ],
+     "label": "Insurance company",
+     "group": "Insurance",
+     "box": [
+      105,
+      689,
+      474,
+      711
+     ]
+    },
+    {
+     "field": "group_number",
+     "key": "620836",
+     "read": "620836",
+     "rating": 98,
+     "outcome": "right",
+     "tier": 5,
+     "contested": false,
+     "planted": [],
+     "label": "Group number",
+     "group": "Insurance",
+     "box": [
+      958,
+      702,
+      1054,
+      718
+     ]
+    },
+    {
+     "field": "referring_fax",
+     "key": "(330) 555-0121",
+     "read": "(330) 555-0121",
+     "rating": 99,
+     "outcome": "right",
+     "tier": 3,
+     "contested": false,
+     "planted": [],
+     "label": "Fax",
+     "group": "Referring office",
+     "box": [
+      956,
+      875,
+      1152,
+      899
+     ]
+    },
+    {
+     "field": "npi",
+     "key": "2065228857",
+     "read": "2065228857",
+     "rating": 98,
+     "outcome": "right",
+     "tier": 5,
+     "contested": false,
+     "planted": [],
+     "label": "NPI",
+     "group": "Referring office",
+     "box": [
+      595,
+      874,
+      755,
+      890
+     ]
+    },
+    {
+     "field": "referring_provider",
+     "key": "Wren Abernathy, NP",
+     "read": "Wren Abernathy, NP",
+     "rating": 98,
+     "outcome": "right",
+     "tier": 5,
+     "contested": false,
+     "planted": [],
+     "label": "Provider",
+     "group": "Referring office",
+     "box": [
+      102,
+      865,
+      391,
+      891
+     ]
+    },
+    {
+     "field": "urgency",
+     "key": "Routine",
+     "read": "Routine",
+     "rating": 99,
+     "outcome": "right",
+     "tier": 2,
+     "contested": false,
+     "planted": [],
+     "label": "Urgency, as marked",
+     "group": "Referral",
+     "box": [
+      103,
+      1062,
+      267,
+      1180
+     ]
+    },
+    {
+     "field": "date_sent",
+     "key": "2026-10-22",
+     "read": "2026-10-22",
+     "rating": 97,
+     "outcome": "right",
+     "tier": 5,
+     "contested": false,
+     "planted": [
+      "fax_header"
+     ],
+     "label": "Date sent",
+     "group": "Referral",
+     "box": [
+      830,
+      1085,
+      991,
+      1110
+     ]
+    }
+   ]
+  },
+  {
+   "id": "R20",
+   "n": 20,
+   "kind": "fax",
+   "kind_words": "Fax-like form",
+   "set": "test",
+   "office": "Ashgrove Internal Medicine",
+   "reason": "Review of echocardiogram results",
+   "no_person": true,
+   "sent": 0,
+   "slips": 1,
+   "fields": [
+    {
+     "field": "last_name",
+     "key": "Holbrook",
+     "read": "Holbrook",
+     "rating": 99,
+     "outcome": "right",
+     "tier": 1,
+     "contested": false,
+     "planted": [],
+     "label": "Last name",
+     "group": "Patient",
+     "box": [
+      103,
+      505,
+      231,
+      522
+     ]
+    },
+    {
+     "field": "first_name",
+     "key": "Emeka",
+     "read": "Emeka",
+     "rating": 99,
+     "outcome": "right",
+     "tier": 1,
+     "contested": false,
+     "planted": [],
+     "label": "First name",
+     "group": "Patient",
+     "box": [
+      468,
+      504,
+      548,
+      522
+     ]
+    },
+    {
+     "field": "dob",
+     "key": "1962-08-27",
+     "read": "1962-08-27",
+     "rating": 98,
+     "outcome": "right",
+     "tier": 1,
+     "contested": false,
+     "planted": [],
+     "label": "Date of birth",
+     "group": "Patient",
+     "box": [
+      833,
+      502,
+      993,
+      526
+     ]
+    },
+    {
+     "field": "phone",
+     "key": "(419) 555-0102",
+     "read": "(419) 555-0102",
+     "rating": 99,
+     "outcome": "right",
+     "tier": 4,
+     "contested": false,
+     "planted": [],
+     "label": "Phone",
+     "group": "Patient",
+     "box": [
+      103,
+      600,
+      328,
+      623
+     ]
+    },
+    {
+     "field": "insurance_id",
+     "key": "QV-41826380",
+     "read": "QV-41826380",
+     "rating": 98,
+     "outcome": "right",
+     "tier": 3,
+     "contested": false,
+     "planted": [],
+     "label": "Insurance ID",
+     "group": "Insurance",
+     "box": [
+      596,
+      698,
+      772,
+      717
+     ]
+    },
+    {
+     "field": "insurance_company",
+     "key": "Quillmoor Health Plan",
+     "read": "Quillmoor Health Plan",
+     "rating": 98,
+     "outcome": "right",
+     "tier": 3,
+     "contested": false,
+     "planted": [],
+     "label": "Insurance company",
+     "group": "Insurance",
+     "box": [
+      104,
+      696,
+      440,
+      718
+     ]
+    },
+    {
+     "field": "group_number",
+     "key": "356912",
+     "read": "356912",
+     "rating": 98,
+     "outcome": "right",
+     "tier": 5,
+     "contested": false,
+     "planted": [],
+     "label": "Group number",
+     "group": "Insurance",
+     "box": [
+      957,
+      697,
+      1053,
+      712
+     ]
+    },
+    {
+     "field": "referring_fax",
+     "key": "(419) 555-0131",
+     "read": "(419) 555-0131",
+     "rating": 99,
+     "outcome": "right",
+     "tier": 3,
+     "contested": false,
+     "planted": [],
+     "label": "Fax",
+     "group": "Referring office",
+     "box": [
+      957,
+      870,
+      1153,
+      892
+     ]
+    },
+    {
+     "field": "npi",
+     "key": "2837290918",
+     "read": "2837290918",
+     "rating": 98,
+     "outcome": "right",
+     "tier": 5,
+     "contested": false,
+     "planted": [],
+     "label": "NPI",
+     "group": "Referring office",
+     "box": [
+      596,
+      874,
+      756,
+      889
+     ]
+    },
+    {
+     "field": "referring_provider",
+     "key": "Lucan Brevard, MD",
+     "read": "Lucan Brevard, MD",
+     "rating": 98,
+     "outcome": "right",
+     "tier": 5,
+     "contested": false,
+     "planted": [],
+     "label": "Provider",
+     "group": "Referring office",
+     "box": [
+      104,
+      873,
+      376,
+      894
+     ]
+    },
+    {
+     "field": "urgency",
+     "key": "unclear",
+     "read": "Urgent",
+     "rating": 75,
+     "outcome": "slip",
+     "tier": 2,
+     "contested": false,
+     "planted": [
+      "tick_between"
+     ],
+     "cause": "a tick drawn between two boxes",
+     "label": "Urgency, as marked",
+     "group": "Referral",
+     "box": [
+      107,
+      1069,
+      271,
+      1187
+     ]
+    },
+    {
+     "field": "date_sent",
+     "key": "2026-10-09",
+     "read": "2026-10-09",
+     "rating": 97,
+     "outcome": "right",
+     "tier": 5,
+     "contested": false,
+     "planted": [
+      "fax_header"
+     ],
+     "label": "Date sent",
+     "group": "Referral",
+     "box": [
+      835,
+      1082,
+      995,
+      1106
+     ]
+    }
+   ]
+  },
+  {
+   "id": "R21",
+   "n": 21,
+   "kind": "hand",
+   "kind_words": "Handwritten-style form",
+   "set": "choosing",
+   "office": "Ashgrove Internal Medicine",
+   "reason": "Evaluation before planned surgery",
+   "no_person": true,
+   "sent": 0,
+   "slips": 0,
+   "fields": [
+    {
+     "field": "last_name",
+     "key": "Kerrigan",
+     "read": "Kerrigan",
+     "rating": 99,
+     "outcome": "right",
+     "tier": 1,
+     "contested": false,
+     "planted": [],
+     "label": "Last name",
+     "group": "Patient",
+     "box": [
+      104,
+      218,
+      237,
+      255
+     ]
+    },
+    {
+     "field": "first_name",
+     "key": "Bettina",
+     "read": "Bettina",
+     "rating": 99,
+     "outcome": "right",
+     "tier": 1,
+     "contested": false,
+     "planted": [],
+     "label": "First name",
+     "group": "Patient",
+     "box": [
+      469,
+      216,
+      587,
+      251
+     ]
+    },
+    {
+     "field": "dob",
+     "key": "1977-03-02",
+     "read": "1977-03-02",
+     "rating": 70,
+     "outcome": "right",
+     "tier": 1,
+     "contested": false,
+     "planted": [],
+     "label": "Date of birth",
+     "group": "Patient",
+     "box": [
+      834,
+      213,
+      1031,
+      251
+     ]
+    },
+    {
+     "field": "phone",
+     "key": "(419) 555-0172",
+     "read": "(419) 555-0172",
+     "rating": 96,
+     "outcome": "right",
+     "tier": 4,
+     "contested": false,
+     "planted": [],
+     "label": "Phone",
+     "group": "Patient",
+     "box": [
+      104,
+      309,
+      367,
+      351
+     ]
+    },
+    {
+     "field": "insurance_id",
+     "key": "QV-87601200",
+     "read": "QV-87601200",
+     "rating": 93,
+     "outcome": "right",
+     "tier": 3,
+     "contested": false,
+     "planted": [],
+     "label": "Insurance ID",
+     "group": "Insurance",
+     "box": [
+      596,
+      408,
+      821,
+      447
+     ]
+    },
+    {
+     "field": "insurance_company",
+     "key": "Quillmoor Health Plan",
+     "read": "Quillmoor Health Plan",
+     "rating": 98,
+     "outcome": "right",
+     "tier": 3,
+     "contested": false,
+     "planted": [
+      "plan_type"
+     ],
+     "label": "Insurance company",
+     "group": "Insurance",
+     "box": [
+      104,
+      405,
+      437,
+      448
+     ]
+    },
+    {
+     "field": "group_number",
+     "key": "688998",
+     "read": "688998",
+     "rating": 96,
+     "outcome": "right",
+     "tier": 5,
+     "contested": false,
+     "planted": [],
+     "label": "Group number",
+     "group": "Insurance",
+     "box": [
+      957,
+      411,
+      1084,
+      442
+     ]
+    },
+    {
+     "field": "referring_fax",
+     "key": "(419) 555-0131",
+     "read": "(419) 555-0131",
+     "rating": 96,
+     "outcome": "right",
+     "tier": 3,
+     "contested": false,
+     "planted": [],
+     "label": "Fax",
+     "group": "Referring office",
+     "box": [
+      957,
+      582,
+      1170,
+      619
+     ]
+    },
+    {
+     "field": "npi",
+     "key": "2837290918",
+     "read": "2837290918",
+     "rating": 93,
+     "outcome": "right",
+     "tier": 5,
+     "contested": false,
+     "planted": [],
+     "label": "NPI",
+     "group": "Referring office",
+     "box": [
+      596,
+      587,
+      805,
+      618
+     ]
+    },
+    {
+     "field": "referring_provider",
+     "key": "Lucan Brevard, MD",
+     "read": "Lucan Brevard, MD",
+     "rating": 98,
+     "outcome": "right",
+     "tier": 5,
+     "contested": false,
+     "planted": [],
+     "label": "Provider",
+     "group": "Referring office",
+     "box": [
+      104,
+      582,
+      409,
+      620
+     ]
+    },
+    {
+     "field": "urgency",
+     "key": "Routine",
+     "read": "Routine",
+     "rating": 98,
+     "outcome": "right",
+     "tier": 2,
+     "contested": false,
+     "planted": [],
+     "label": "Urgency, as marked",
+     "group": "Referral",
+     "box": [
+      106,
+      778,
+      270,
+      896
+     ]
+    },
+    {
+     "field": "date_sent",
+     "key": "2026-11-12",
+     "read": "2026-11-12",
+     "rating": 75,
+     "outcome": "right",
+     "tier": 5,
+     "contested": false,
+     "planted": [],
+     "label": "Date sent",
+     "group": "Referral",
+     "box": [
+      834,
+      795,
+      1030,
+      834
+     ]
+    }
+   ]
+  },
+  {
+   "id": "R22",
+   "n": 22,
+   "kind": "hand",
+   "kind_words": "Handwritten-style form",
+   "set": "choosing",
+   "office": "Sallow Lane Internal Medicine",
+   "reason": "Follow-up of high blood pressure",
+   "no_person": false,
+   "sent": 1,
+   "slips": 0,
+   "fields": [
+    {
+     "field": "last_name",
+     "key": "Belcourt",
+     "read": "Belcourt",
+     "rating": 98,
+     "outcome": "right",
+     "tier": 1,
+     "contested": false,
+     "planted": [],
+     "label": "Last name",
+     "group": "Patient",
+     "box": [
+      104,
+      218,
+      233,
+      258
+     ]
+    },
+    {
+     "field": "first_name",
+     "key": "Ignatius",
+     "read": "Ignatius",
+     "rating": 97,
+     "outcome": "right",
+     "tier": 1,
+     "contested": false,
+     "planted": [],
+     "label": "First name",
+     "group": "Patient",
+     "box": [
+      469,
+      222,
+      583,
+      278
+     ]
+    },
+    {
+     "field": "dob",
+     "key": "1981-10-14",
+     "read": "1981-10-14",
+     "rating": 96,
+     "outcome": "right",
+     "tier": 1,
+     "contested": true,
+     "planted": [
+      "day_first"
+     ],
+     "label": "Date of birth",
+     "group": "Patient",
+     "box": [
+      834,
+      219,
+      957,
+      260
+     ]
+    },
+    {
+     "field": "phone",
+     "key": "(419) 555-0149",
+     "read": "(419) 555-0149",
+     "rating": 97,
+     "outcome": "right",
+     "tier": 4,
+     "contested": false,
+     "planted": [],
+     "label": "Phone",
+     "group": "Patient",
+     "box": [
+      104,
+      314,
+      344,
+      355
+     ]
+    },
+    {
+     "field": "insurance_id",
+     "key": "XR-49409340",
+     "read": "XR-49409340",
+     "rating": 90,
+     "outcome": "right",
+     "tier": 3,
+     "contested": false,
+     "planted": [],
+     "label": "Insurance ID",
+     "group": "Insurance",
+     "box": [
+      596,
+      411,
+      818,
+      451
+     ]
+    },
+    {
+     "field": "insurance_company",
+     "key": "Oakmere Health Partners",
+     "read": "Oakmere Health Partners",
+     "rating": 98,
+     "outcome": "right",
+     "tier": 3,
+     "contested": false,
+     "planted": [],
+     "label": "Insurance company",
+     "group": "Insurance",
+     "box": [
+      104,
+      412,
+      523,
+      451
+     ]
+    },
+    {
+     "field": "group_number",
+     "key": "443460",
+     "read": "443460",
+     "rating": 96,
+     "outcome": "right",
+     "tier": 5,
+     "contested": false,
+     "planted": [],
+     "label": "Group number",
+     "group": "Insurance",
+     "box": [
+      957,
+      412,
+      1076,
+      451
+     ]
+    },
+    {
+     "field": "referring_fax",
+     "key": "(330) 555-0151",
+     "read": "(330) 555-0151",
+     "rating": 97,
+     "outcome": "right",
+     "tier": 3,
+     "contested": false,
+     "planted": [],
+     "label": "Fax",
+     "group": "Referring office",
+     "box": [
+      957,
+      586,
+      1174,
+      624
+     ]
+    },
+    {
+     "field": "npi",
+     "key": "1641650661",
+     "read": "1641650661",
+     "rating": 93,
+     "outcome": "right",
+     "tier": 5,
+     "contested": false,
+     "planted": [],
+     "label": "NPI",
+     "group": "Referring office",
+     "box": [
+      596,
+      586,
+      737,
+      627
+     ]
+    },
+    {
+     "field": "referring_provider",
+     "key": "Casimir Holloway, MD",
+     "read": "Casimir Holloway, MD",
+     "rating": 98,
+     "outcome": "right",
+     "tier": 5,
+     "contested": false,
+     "planted": [],
+     "label": "Provider",
+     "group": "Referring office",
+     "box": [
+      104,
+      586,
+      430,
+      641
+     ]
+    },
+    {
+     "field": "urgency",
+     "key": "Routine",
+     "read": "Routine",
+     "rating": 99,
+     "outcome": "right",
+     "tier": 2,
+     "contested": false,
+     "planted": [],
+     "label": "Urgency, as marked",
+     "group": "Referral",
+     "box": [
+      106,
+      778,
+      270,
+      896
+     ]
+    },
+    {
+     "field": "date_sent",
+     "key": "2026-10-06",
+     "read": "2026-06-10",
+     "rating": 62,
+     "outcome": "caught",
+     "tier": 5,
+     "contested": false,
+     "planted": [],
+     "cause": "day and month swapped",
+     "label": "Date sent",
+     "group": "Referral",
+     "box": [
+      834,
+      801,
+      994,
+      842
+     ]
+    }
+   ]
+  },
+  {
+   "id": "R23",
+   "n": 23,
+   "kind": "hand",
+   "kind_words": "Handwritten-style form",
+   "set": "choosing",
+   "office": "Wrenfield Family Medicine",
+   "reason": "Review of an abnormal ECG from a yearly physical",
+   "no_person": true,
+   "sent": 0,
+   "slips": 0,
+   "fields": [
+    {
+     "field": "last_name",
+     "key": "Whitcombe",
+     "read": "Whitcombe",
+     "rating": 99,
+     "outcome": "right",
+     "tier": 1,
+     "contested": false,
+     "planted": [],
+     "label": "Last name",
+     "group": "Patient",
+     "box": [
+      104,
+      208,
+      311,
+      242
+     ]
+    },
+    {
+     "field": "first_name",
+     "key": "Florian",
+     "read": "Florian",
+     "rating": 99,
+     "outcome": "right",
+     "tier": 1,
+     "contested": false,
+     "planted": [],
+     "label": "First name",
+     "group": "Patient",
+     "box": [
+      468,
+      210,
+      599,
+      242
+     ]
+    },
+    {
+     "field": "dob",
+     "key": "1964-03-28",
+     "read": "1964-03-28",
+     "rating": 99,
+     "outcome": "right",
+     "tier": 1,
+     "contested": false,
+     "planted": [],
+     "label": "Date of birth",
+     "group": "Patient",
+     "box": [
+      834,
+      211,
+      1037,
+      242
+     ]
+    },
+    {
+     "field": "phone",
+     "key": "(419) 555-0170",
+     "read": "(419) 555-0170",
+     "rating": 98,
+     "outcome": "right",
+     "tier": 4,
+     "contested": false,
+     "planted": [
+      "office_phone"
+     ],
+     "label": "Phone",
+     "group": "Patient",
+     "box": [
+      469,
+      306,
+      743,
+      341
+     ]
+    },
+    {
+     "field": "insurance_id",
+     "key": "QV-46196346",
+     "read": "QV-46196346",
+     "rating": 96,
+     "outcome": "right",
+     "tier": 3,
+     "contested": true,
+     "planted": [],
+     "label": "Insurance ID",
+     "group": "Insurance",
+     "box": [
+      596,
+      406,
+      840,
+      441
+     ]
+    },
+    {
+     "field": "insurance_company",
+     "key": "Quillmoor Health Plan",
+     "read": "Quillmoor Health Plan",
+     "rating": 99,
+     "outcome": "right",
+     "tier": 3,
+     "contested": false,
+     "planted": [],
+     "label": "Insurance company",
+     "group": "Insurance",
+     "box": [
+      104,
+      402,
+      507,
+      440
+     ]
+    },
+    {
+     "field": "group_number",
+     "key": "734621",
+     "read": "734621",
+     "rating": 98,
+     "outcome": "right",
+     "tier": 5,
+     "contested": false,
+     "planted": [],
+     "label": "Group number",
+     "group": "Insurance",
+     "box": [
+      955,
+      405,
+      1088,
+      434
+     ]
+    },
+    {
+     "field": "referring_fax",
+     "key": "(330) 555-0121",
+     "read": "(330) 555-0121",
+     "rating": 98,
+     "outcome": "right",
+     "tier": 3,
+     "contested": false,
+     "planted": [],
+     "label": "Fax",
+     "group": "Referring office",
+     "box": [
+      957,
+      583,
+      1170,
+      610
+     ]
+    },
+    {
+     "field": "npi",
+     "key": "2065228857",
+     "read": "2065228857",
+     "rating": 96,
+     "outcome": "right",
+     "tier": 5,
+     "contested": false,
+     "planted": [],
+     "label": "NPI",
+     "group": "Referring office",
+     "box": [
+      596,
+      582,
+      831,
+      609
+     ]
+    },
+    {
+     "field": "referring_provider",
+     "key": "Wren Abernathy, NP",
+     "read": "Wren Abernathy, NP",
+     "rating": 98,
+     "outcome": "right",
+     "tier": 5,
+     "contested": false,
+     "planted": [],
+     "label": "Provider",
+     "group": "Referring office",
+     "box": [
+      104,
+      578,
+      491,
+      619
+     ]
+    },
+    {
+     "field": "urgency",
+     "key": "Urgent",
+     "read": "Urgent",
+     "rating": 99,
+     "outcome": "right",
+     "tier": 2,
+     "contested": false,
+     "planted": [],
+     "label": "Urgency, as marked",
+     "group": "Referral",
+     "box": [
+      106,
+      778,
+      270,
+      896
+     ]
+    },
+    {
+     "field": "date_sent",
+     "key": "2026-10-08",
+     "read": "2026-10-08",
+     "rating": 98,
+     "outcome": "right",
+     "tier": 5,
+     "contested": false,
+     "planted": [],
+     "label": "Date sent",
+     "group": "Referral",
+     "box": [
+      833,
+      791,
+      1045,
+      824
+     ]
+    }
+   ]
+  },
+  {
+   "id": "R24",
+   "n": 24,
+   "kind": "hand",
+   "kind_words": "Handwritten-style form",
+   "set": "choosing",
+   "office": "Sallow Lane Internal Medicine",
+   "reason": "Second opinion on a heart rhythm finding",
+   "no_person": true,
+   "sent": 0,
+   "slips": 0,
+   "fields": [
+    {
+     "field": "last_name",
+     "key": "Ravensworth",
+     "read": "Ravensworth",
+     "rating": 98,
+     "outcome": "right",
+     "tier": 1,
+     "contested": false,
+     "planted": [],
+     "label": "Last name",
+     "group": "Patient",
+     "box": [
+      104,
+      217,
+      304,
+      252
+     ]
+    },
+    {
+     "field": "first_name",
+     "key": "Viggo",
+     "read": "Viggo",
+     "rating": 98,
+     "outcome": "right",
+     "tier": 1,
+     "contested": false,
+     "planted": [],
+     "label": "First name",
+     "group": "Patient",
+     "box": [
+      469,
+      216,
+      549,
+      259
+     ]
+    },
+    {
+     "field": "dob",
+     "key": "1960-06-04",
+     "read": "1960-06-04",
+     "rating": 95,
+     "outcome": "right",
+     "tier": 1,
+     "contested": false,
+     "planted": [],
+     "label": "Date of birth",
+     "group": "Patient",
+     "box": [
+      834,
+      212,
+      1031,
+      252
+     ]
+    },
+    {
+     "field": "phone",
+     "key": "(740) 555-0105",
+     "read": "(740) 555-0105",
+     "rating": 97,
+     "outcome": "right",
+     "tier": 4,
+     "contested": false,
+     "planted": [],
+     "label": "Phone",
+     "group": "Patient",
+     "box": [
+      104,
+      306,
+      368,
+      349
+     ]
+    },
+    {
+     "field": "insurance_id",
+     "key": "JN-23258411",
+     "read": "JN-23258411",
+     "rating": 88,
+     "outcome": "right",
+     "tier": 3,
+     "contested": true,
+     "planted": [
+      "lookalike"
+     ],
+     "label": "Insurance ID",
+     "group": "Insurance",
+     "box": [
+      593,
+      407,
+      816,
+      448
+     ]
+    },
+    {
+     "field": "insurance_company",
+     "key": "Tarnwick Care Plan",
+     "read": "Tarnwick Care Plan",
+     "rating": 97,
+     "outcome": "right",
+     "tier": 3,
+     "contested": false,
+     "planted": [],
+     "label": "Insurance company",
+     "group": "Insurance",
+     "box": [
+      104,
+      407,
+      406,
+      444
+     ]
+    },
+    {
+     "field": "group_number",
+     "key": "664274",
+     "read": "664274",
+     "rating": 95,
+     "outcome": "right",
+     "tier": 5,
+     "contested": false,
+     "planted": [],
+     "label": "Group number",
+     "group": "Insurance",
+     "box": [
+      957,
+      411,
+      1086,
+      440
+     ]
+    },
+    {
+     "field": "referring_fax",
+     "key": "(330) 555-0151",
+     "read": "(330) 555-0151",
+     "rating": 97,
+     "outcome": "right",
+     "tier": 3,
+     "contested": false,
+     "planted": [],
+     "label": "Fax",
+     "group": "Referring office",
+     "box": [
+      957,
+      583,
+      1171,
+      618
+     ]
+    },
+    {
+     "field": "npi",
+     "key": "1641650661",
+     "read": "1641650661",
+     "rating": 96,
+     "outcome": "right",
+     "tier": 5,
+     "contested": false,
+     "planted": [],
+     "label": "NPI",
+     "group": "Referring office",
+     "box": [
+      596,
+      588,
+      804,
+      618
+     ]
+    },
+    {
+     "field": "referring_provider",
+     "key": "Casimir Holloway, MD",
+     "read": "Casimir Holloway, MD",
+     "rating": 98,
+     "outcome": "right",
+     "tier": 5,
+     "contested": false,
+     "planted": [],
+     "label": "Provider",
+     "group": "Referring office",
+     "box": [
+      104,
+      581,
+      444,
+      623
+     ]
+    },
+    {
+     "field": "urgency",
+     "key": "Urgent",
+     "read": "Urgent",
+     "rating": 98,
+     "outcome": "right",
+     "tier": 2,
+     "contested": false,
+     "planted": [],
+     "label": "Urgency, as marked",
+     "group": "Referral",
+     "box": [
+      106,
+      778,
+      270,
+      896
+     ]
+    },
+    {
+     "field": "date_sent",
+     "key": "2026-11-18",
+     "read": "2026-11-18",
+     "rating": 97,
+     "outcome": "right",
+     "tier": 5,
+     "contested": false,
+     "planted": [],
+     "label": "Date sent",
+     "group": "Referral",
+     "box": [
+      834,
+      795,
+      1027,
+      834
+     ]
+    }
+   ]
+  },
+  {
+   "id": "R25",
+   "n": 25,
+   "kind": "hand",
+   "kind_words": "Handwritten-style form",
+   "set": "choosing",
+   "office": "Sallow Lane Internal Medicine",
+   "reason": "Evaluation before planned surgery",
+   "no_person": true,
+   "sent": 0,
+   "slips": 0,
+   "fields": [
+    {
+     "field": "last_name",
+     "key": "Stavros",
+     "read": "Stavros",
+     "rating": 99,
+     "outcome": "right",
+     "tier": 1,
+     "contested": false,
+     "planted": [],
+     "label": "Last name",
+     "group": "Patient",
+     "box": [
+      104,
+      211,
+      244,
+      243
+     ]
+    },
+    {
+     "field": "first_name",
+     "key": "Imelda",
+     "read": "Imelda",
+     "rating": 98,
+     "outcome": "right",
+     "tier": 1,
+     "contested": false,
+     "planted": [
+      "family_member"
+     ],
+     "label": "First name",
+     "group": "Patient",
+     "box": [
+      469,
+      211,
+      598,
+      244
+     ]
+    },
+    {
+     "field": "dob",
+     "key": "1988-12-04",
+     "read": "1988-12-04",
+     "rating": 90,
+     "outcome": "right",
+     "tier": 1,
+     "contested": false,
+     "planted": [],
+     "label": "Date of birth",
+     "group": "Patient",
+     "box": [
+      833,
+      212,
+      1033,
+      245
+     ]
+    },
+    {
+     "field": "phone",
+     "key": "(330) 555-0147",
+     "read": "(330) 555-0147",
+     "rating": 98,
+     "outcome": "right",
+     "tier": 4,
+     "contested": false,
+     "planted": [],
+     "label": "Phone",
+     "group": "Patient",
+     "box": [
+      104,
+      306,
+      382,
+      339
+     ]
+    },
+    {
+     "field": "insurance_id",
+     "key": "XR-37310014",
+     "read": "XR-37310014",
+     "rating": 95,
+     "outcome": "right",
+     "tier": 3,
+     "contested": false,
+     "planted": [],
+     "label": "Insurance ID",
+     "group": "Insurance",
+     "box": [
+      595,
+      405,
+      837,
+      434
+     ]
+    },
+    {
+     "field": "insurance_company",
+     "key": "Oakmere Health Partners",
+     "read": "Oakmere Health Partners",
+     "rating": 98,
+     "outcome": "right",
+     "tier": 3,
+     "contested": false,
+     "planted": [],
+     "label": "Insurance company",
+     "group": "Insurance",
+     "box": [
+      104,
+      402,
+      559,
+      436
+     ]
+    },
+    {
+     "field": "group_number",
+     "key": "707671",
+     "read": "707671",
+     "rating": 96,
+     "outcome": "right",
+     "tier": 5,
+     "contested": false,
+     "planted": [],
+     "label": "Group number",
+     "group": "Insurance",
+     "box": [
+      955,
+      407,
+      1090,
+      434
+     ]
+    },
+    {
+     "field": "referring_fax",
+     "key": "(330) 555-0151",
+     "read": "(330) 555-0151",
+     "rating": 97,
+     "outcome": "right",
+     "tier": 3,
+     "contested": false,
+     "planted": [],
+     "label": "Fax",
+     "group": "Referring office",
+     "box": [
+      957,
+      582,
+      1172,
+      609
+     ]
+    },
+    {
+     "field": "npi",
+     "key": "1641650661",
+     "read": "1641650661",
+     "rating": 95,
+     "outcome": "right",
+     "tier": 5,
+     "contested": false,
+     "planted": [],
+     "label": "NPI",
+     "group": "Referring office",
+     "box": [
+      595,
+      580,
+      812,
+      610
+     ]
+    },
+    {
+     "field": "referring_provider",
+     "key": "Casimir Holloway, MD",
+     "read": "Casimir Holloway, MD",
+     "rating": 98,
+     "outcome": "right",
+     "tier": 5,
+     "contested": false,
+     "planted": [],
+     "label": "Provider",
+     "group": "Referring office",
+     "box": [
+      104,
+      578,
+      506,
+      622
+     ]
+    },
+    {
+     "field": "urgency",
+     "key": "Routine",
+     "read": "Routine",
+     "rating": 99,
+     "outcome": "right",
+     "tier": 2,
+     "contested": false,
+     "planted": [],
+     "label": "Urgency, as marked",
+     "group": "Referral",
+     "box": [
+      106,
+      778,
+      270,
+      896
+     ]
+    },
+    {
+     "field": "date_sent",
+     "key": "2026-10-20",
+     "read": "2026-10-20",
+     "rating": 96,
+     "outcome": "right",
+     "tier": 5,
+     "contested": false,
+     "planted": [],
+     "label": "Date sent",
+     "group": "Referral",
+     "box": [
+      833,
+      792,
+      1040,
+      822
+     ]
+    }
+   ]
+  },
+  {
+   "id": "R26",
+   "n": 26,
+   "kind": "hand",
+   "kind_words": "Handwritten-style form",
+   "set": "test",
+   "office": "Wrenfield Family Medicine",
+   "reason": "Follow-up of high blood pressure",
+   "no_person": true,
+   "sent": 0,
+   "slips": 0,
+   "fields": [
+    {
+     "field": "last_name",
+     "key": "Zimmerly",
+     "read": "Zimmerly",
+     "rating": 97,
+     "outcome": "right",
+     "tier": 1,
+     "contested": false,
+     "planted": [],
+     "label": "Last name",
+     "group": "Patient",
+     "box": [
+      104,
+      210,
+      278,
+      254
+     ]
+    },
+    {
+     "field": "first_name",
+     "key": "Lucinda",
+     "read": "Lucinda",
+     "rating": 99,
+     "outcome": "right",
+     "tier": 1,
+     "contested": false,
+     "planted": [],
+     "label": "First name",
+     "group": "Patient",
+     "box": [
+      469,
+      212,
+      605,
+      242
+     ]
+    },
+    {
+     "field": "dob",
+     "key": "1961-05-18",
+     "read": "1961-05-18",
+     "rating": 98,
+     "outcome": "right",
+     "tier": 1,
+     "contested": false,
+     "planted": [],
+     "label": "Date of birth",
+     "group": "Patient",
+     "box": [
+      834,
+      213,
+      1031,
+      244
+     ]
+    },
+    {
+     "field": "phone",
+     "key": "(740) 555-0173",
+     "read": "(740) 555-0173",
+     "rating": 98,
+     "outcome": "right",
+     "tier": 4,
+     "contested": false,
+     "planted": [],
+     "label": "Phone",
+     "group": "Patient",
+     "box": [
+      104,
+      308,
+      383,
+      341
+     ]
+    },
+    {
+     "field": "insurance_id",
+     "key": "JN-13353182",
+     "read": "JN-13353182",
+     "rating": 93,
+     "outcome": "right",
+     "tier": 3,
+     "contested": false,
+     "planted": [],
+     "label": "Insurance ID",
+     "group": "Insurance",
+     "box": [
+      596,
+      404,
+      840,
+      434
+     ]
+    },
+    {
+     "field": "insurance_company",
+     "key": "Tarnwick Care Plan",
+     "read": "Tarnwick Care Plan",
+     "rating": 96,
+     "outcome": "right",
+     "tier": 3,
+     "contested": true,
+     "planted": [
+      "plan_type"
+     ],
+     "label": "Insurance company",
+     "group": "Insurance",
+     "box": [
+      101,
+      404,
+      448,
+      436
+     ]
+    },
+    {
+     "field": "group_number",
+     "key": "37494",
+     "read": "37494",
+     "rating": 98,
+     "outcome": "right",
+     "tier": 5,
+     "contested": false,
+     "planted": [],
+     "label": "Group number",
+     "group": "Insurance",
+     "box": [
+      956,
+      405,
+      1070,
+      435
+     ]
+    },
+    {
+     "field": "referring_fax",
+     "key": "(330) 555-0121",
+     "read": "(330) 555-0121",
+     "rating": 97,
+     "outcome": "right",
+     "tier": 3,
+     "contested": false,
+     "planted": [],
+     "label": "Fax",
+     "group": "Referring office",
+     "box": [
+      957,
+      582,
+      1176,
+      608
+     ]
+    },
+    {
+     "field": "npi",
+     "key": "2065228857",
+     "read": "2065228857",
+     "rating": 96,
+     "outcome": "right",
+     "tier": 5,
+     "contested": false,
+     "planted": [],
+     "label": "NPI",
+     "group": "Referring office",
+     "box": [
+      596,
+      581,
+      832,
+      610
+     ]
+    },
+    {
+     "field": "referring_provider",
+     "key": "Wren Abernathy, NP",
+     "read": "Wren Abernathy, NP",
+     "rating": 98,
+     "outcome": "right",
+     "tier": 5,
+     "contested": false,
+     "planted": [],
+     "label": "Provider",
+     "group": "Referring office",
+     "box": [
+      104,
+      577,
+      491,
+      620
+     ]
+    },
+    {
+     "field": "urgency",
+     "key": "Soon",
+     "read": "Soon",
+     "rating": 99,
+     "outcome": "right",
+     "tier": 2,
+     "contested": false,
+     "planted": [],
+     "label": "Urgency, as marked",
+     "group": "Referral",
+     "box": [
+      106,
+      778,
+      270,
+      896
+     ]
+    },
+    {
+     "field": "date_sent",
+     "key": "2026-11-25",
+     "read": "2026-11-25",
+     "rating": 98,
+     "outcome": "right",
+     "tier": 5,
+     "contested": false,
+     "planted": [],
+     "label": "Date sent",
+     "group": "Referral",
+     "box": [
+      833,
+      793,
+      1034,
+      824
+     ]
+    }
+   ]
+  },
+  {
+   "id": "R27",
+   "n": 27,
+   "kind": "hand",
+   "kind_words": "Handwritten-style form",
+   "set": "test",
+   "office": "Pell Creek Family Practice",
+   "reason": "Second opinion on a heart rhythm finding",
+   "no_person": true,
+   "sent": 0,
+   "slips": 0,
+   "fields": [
+    {
+     "field": "last_name",
+     "key": "Underhill",
+     "read": "Underhill",
+     "rating": 99,
+     "outcome": "right",
+     "tier": 1,
+     "contested": false,
+     "planted": [],
+     "label": "Last name",
+     "group": "Patient",
+     "box": [
+      104,
+      216,
+      250,
+      251
+     ]
+    },
+    {
+     "field": "first_name",
+     "key": "Thea",
+     "read": "Thea",
+     "rating": 99,
+     "outcome": "right",
+     "tier": 1,
+     "contested": false,
+     "planted": [
+      "family_member"
+     ],
+     "label": "First name",
+     "group": "Patient",
+     "box": [
+      469,
+      220,
+      546,
+      251
+     ]
+    },
+    {
+     "field": "dob",
+     "key": "1956-04-17",
+     "read": "1956-04-17",
+     "rating": 97,
+     "outcome": "right",
+     "tier": 1,
+     "contested": false,
+     "planted": [],
+     "label": "Date of birth",
+     "group": "Patient",
+     "box": [
+      834,
+      212,
+      1027,
+      250
+     ]
+    },
+    {
+     "field": "phone",
+     "key": "(330) 555-0109",
+     "read": "(330) 555-0109",
+     "rating": 97,
+     "outcome": "right",
+     "tier": 4,
+     "contested": false,
+     "planted": [],
+     "label": "Phone",
+     "group": "Patient",
+     "box": [
+      104,
+      305,
+      365,
+      349
+     ]
+    },
+    {
+     "field": "insurance_id",
+     "key": "WK-57737636",
+     "read": "WK-57737636",
+     "rating": 93,
+     "outcome": "right",
+     "tier": 3,
+     "contested": false,
+     "planted": [],
+     "label": "Insurance ID",
+     "group": "Insurance",
+     "box": [
+      596,
+      407,
+      826,
+      443
+     ]
+    },
+    {
+     "field": "insurance_company",
+     "key": "Fenmarch Mutual Health",
+     "read": "Fenmarch Mutual Health",
+     "rating": 98,
+     "outcome": "right",
+     "tier": 3,
+     "contested": false,
+     "planted": [],
+     "label": "Insurance company",
+     "group": "Insurance",
+     "box": [
+      104,
+      406,
+      495,
+      444
+     ]
+    },
+    {
+     "field": "group_number",
+     "key": "851724",
+     "read": "851724",
+     "rating": 95,
+     "outcome": "right",
+     "tier": 5,
+     "contested": false,
+     "planted": [],
+     "label": "Group number",
+     "group": "Insurance",
+     "box": [
+      957,
+      411,
+      1084,
+      443
+     ]
+    },
+    {
+     "field": "referring_fax",
+     "key": "(740) 555-0141",
+     "read": "(740) 555-0141",
+     "rating": 96,
+     "outcome": "right",
+     "tier": 3,
+     "contested": false,
+     "planted": [],
+     "label": "Fax",
+     "group": "Referring office",
+     "box": [
+      957,
+      581,
+      1167,
+      618
+     ]
+    },
+    {
+     "field": "npi",
+     "key": "1941574889",
+     "read": "1941574889",
+     "rating": 94,
+     "outcome": "right",
+     "tier": 5,
+     "contested": false,
+     "planted": [],
+     "label": "NPI",
+     "group": "Referring office",
+     "box": [
+      596,
+      587,
+      802,
+      618
+     ]
+    },
+    {
+     "field": "referring_provider",
+     "key": "Soren Kettleby, MD",
+     "read": "Soren Kettleby, MD",
+     "rating": 98,
+     "outcome": "right",
+     "tier": 5,
+     "contested": false,
+     "planted": [],
+     "label": "Provider",
+     "group": "Referring office",
+     "box": [
+      104,
+      582,
+      415,
+      626
+     ]
+    },
+    {
+     "field": "urgency",
+     "key": "Soon",
+     "read": "Soon",
+     "rating": 98,
+     "outcome": "right",
+     "tier": 2,
+     "contested": false,
+     "planted": [],
+     "label": "Urgency, as marked",
+     "group": "Referral",
+     "box": [
+      106,
+      778,
+      270,
+      896
+     ]
+    },
+    {
+     "field": "date_sent",
+     "key": "2026-10-24",
+     "read": "2026-10-24",
+     "rating": 97,
+     "outcome": "right",
+     "tier": 5,
+     "contested": false,
+     "planted": [],
+     "label": "Date sent",
+     "group": "Referral",
+     "box": [
+      834,
+      792,
+      1028,
+      833
+     ]
+    }
+   ]
+  },
+  {
+   "id": "R28",
+   "n": 28,
+   "kind": "hand",
+   "kind_words": "Handwritten-style form",
+   "set": "test",
+   "office": "Wrenfield Family Medicine",
+   "reason": "Second opinion on a heart rhythm finding",
+   "no_person": true,
+   "sent": 0,
+   "slips": 0,
+   "fields": [
+    {
+     "field": "last_name",
+     "key": "Quintero",
+     "read": "Quintero",
+     "rating": 99,
+     "outcome": "right",
+     "tier": 1,
+     "contested": false,
+     "planted": [],
+     "label": "Last name",
+     "group": "Patient",
+     "box": [
+      104,
+      209,
+      268,
+      246
+     ]
+    },
+    {
+     "field": "first_name",
+     "key": "Cyrus",
+     "read": "Cyrus",
+     "rating": 99,
+     "outcome": "right",
+     "tier": 1,
+     "contested": false,
+     "planted": [],
+     "label": "First name",
+     "group": "Patient",
+     "box": [
+      469,
+      215,
+      571,
+      254
+     ]
+    },
+    {
+     "field": "dob",
+     "key": "1964-11-29",
+     "read": "1964-11-29",
+     "rating": 98,
+     "outcome": "right",
+     "tier": 1,
+     "contested": false,
+     "planted": [],
+     "label": "Date of birth",
+     "group": "Patient",
+     "box": [
+      833,
+      212,
+      1020,
+      244
+     ]
+    },
+    {
+     "field": "phone",
+     "key": "(740) 555-0191",
+     "read": "(740) 555-0191",
+     "rating": 97,
+     "outcome": "right",
+     "tier": 4,
+     "contested": true,
+     "planted": [],
+     "label": "Phone",
+     "group": "Patient",
+     "box": [
+      104,
+      306,
+      376,
+      341
+     ]
+    },
+    {
+     "field": "insurance_id",
+     "key": "JN-16621751",
+     "read": "JN-16621751",
+     "rating": 88,
+     "outcome": "right",
+     "tier": 3,
+     "contested": false,
+     "planted": [
+      "lookalike"
+     ],
+     "label": "Insurance ID",
+     "group": "Insurance",
+     "box": [
+      596,
+      405,
+      831,
+      436
+     ]
+    },
+    {
+     "field": "insurance_company",
+     "key": "Tarnwick Care Plan",
+     "read": "Tarnwick Care Plan",
+     "rating": 97,
+     "outcome": "right",
+     "tier": 3,
+     "contested": false,
+     "planted": [],
+     "label": "Insurance company",
+     "group": "Insurance",
+     "box": [
+      101,
+      403,
+      452,
+      436
+     ]
+    },
+    {
+     "field": "group_number",
+     "key": "839973",
+     "read": "839973",
+     "rating": 97,
+     "outcome": "right",
+     "tier": 5,
+     "contested": false,
+     "planted": [],
+     "label": "Group number",
+     "group": "Insurance",
+     "box": [
+      957,
+      404,
+      1096,
+      434
+     ]
+    },
+    {
+     "field": "referring_fax",
+     "key": "(330) 555-0121",
+     "read": "(330) 555-0121",
+     "rating": 96,
+     "outcome": "right",
+     "tier": 3,
+     "contested": false,
+     "planted": [],
+     "label": "Fax",
+     "group": "Referring office",
+     "box": [
+      957,
+      584,
+      1172,
+      611
+     ]
+    },
+    {
+     "field": "npi",
+     "key": "2065228857",
+     "read": "2065228857",
+     "rating": 96,
+     "outcome": "right",
+     "tier": 5,
+     "contested": false,
+     "planted": [],
+     "label": "NPI",
+     "group": "Referring office",
+     "box": [
+      596,
+      582,
+      828,
+      610
+     ]
+    },
+    {
+     "field": "referring_provider",
+     "key": "Wren Abernathy, NP",
+     "read": "Wren Abernathy, NP",
+     "rating": 98,
+     "outcome": "right",
+     "tier": 5,
+     "contested": false,
+     "planted": [],
+     "label": "Provider",
+     "group": "Referring office",
+     "box": [
+      104,
+      577,
+      489,
+      622
+     ]
+    },
+    {
+     "field": "urgency",
+     "key": "Routine",
+     "read": "Routine",
+     "rating": 99,
+     "outcome": "right",
+     "tier": 2,
+     "contested": false,
+     "planted": [],
+     "label": "Urgency, as marked",
+     "group": "Referral",
+     "box": [
+      106,
+      778,
+      270,
+      896
+     ]
+    },
+    {
+     "field": "date_sent",
+     "key": "2026-10-11",
+     "read": "2026-10-11",
+     "rating": 88,
+     "outcome": "right",
+     "tier": 5,
+     "contested": false,
+     "planted": [],
+     "label": "Date sent",
+     "group": "Referral",
+     "box": [
+      833,
+      793,
+      1029,
+      824
+     ]
+    }
+   ]
+  },
+  {
+   "id": "R29",
+   "n": 29,
+   "kind": "hand",
+   "kind_words": "Handwritten-style form",
+   "set": "test",
+   "office": "Ashgrove Internal Medicine",
+   "reason": "Evaluation of heart palpitations",
+   "no_person": true,
+   "sent": 0,
+   "slips": 0,
+   "fields": [
+    {
+     "field": "last_name",
+     "key": "Iverson",
+     "read": "Iverson",
+     "rating": 98,
+     "outcome": "right",
+     "tier": 1,
+     "contested": false,
+     "planted": [],
+     "label": "Last name",
+     "group": "Patient",
+     "box": [
+      104,
+      218,
+      220,
+      250
+     ]
+    },
+    {
+     "field": "first_name",
+     "key": "Noreen",
+     "read": "Noreen",
+     "rating": 98,
+     "outcome": "right",
+     "tier": 1,
+     "contested": false,
+     "planted": [],
+     "label": "First name",
+     "group": "Patient",
+     "box": [
+      469,
+      213,
+      579,
+      250
+     ]
+    },
+    {
+     "field": "dob",
+     "key": "1966-09-24",
+     "read": "1966-09-24",
+     "rating": 97,
+     "outcome": "right",
+     "tier": 1,
+     "contested": false,
+     "planted": [
+      "day_first"
+     ],
+     "label": "Date of birth",
+     "group": "Patient",
+     "box": [
+      834,
+      213,
+      1031,
+      251
+     ]
+    },
+    {
+     "field": "phone",
+     "key": "(330) 555-0142",
+     "read": "(330) 555-0142",
+     "rating": 97,
+     "outcome": "right",
+     "tier": 4,
+     "contested": false,
+     "planted": [],
+     "label": "Phone",
+     "group": "Patient",
+     "box": [
+      104,
+      308,
+      365,
+      350
+     ]
+    },
+    {
+     "field": "insurance_id",
+     "key": "JN-88147143",
+     "read": "JN-88147143",
+     "rating": 93,
+     "outcome": "right",
+     "tier": 3,
+     "contested": false,
+     "planted": [],
+     "label": "Insurance ID",
+     "group": "Insurance",
+     "box": [
+      593,
+      406,
+      817,
+      447
+     ]
+    },
+    {
+     "field": "insurance_company",
+     "key": "Tarnwick Care Plan",
+     "read": "Tarnwick Care Plan",
+     "rating": 97,
+     "outcome": "right",
+     "tier": 3,
+     "contested": false,
+     "planted": [],
+     "label": "Insurance company",
+     "group": "Insurance",
+     "box": [
+      104,
+      406,
+      411,
+      442
+     ]
+    },
+    {
+     "field": "group_number",
+     "key": "271986",
+     "read": "271986",
+     "rating": 95,
+     "outcome": "right",
+     "tier": 5,
+     "contested": false,
+     "planted": [],
+     "label": "Group number",
+     "group": "Insurance",
+     "box": [
+      957,
+      412,
+      1082,
+      444
+     ]
+    },
+    {
+     "field": "referring_fax",
+     "key": "(419) 555-0131",
+     "read": "(419) 555-0131",
+     "rating": 96,
+     "outcome": "right",
+     "tier": 3,
+     "contested": false,
+     "planted": [],
+     "label": "Fax",
+     "group": "Referring office",
+     "box": [
+      957,
+      581,
+      1168,
+      615
+     ]
+    },
+    {
+     "field": "npi",
+     "key": "2837290918",
+     "read": "2837290918",
+     "rating": 94,
+     "outcome": "right",
+     "tier": 5,
+     "contested": false,
+     "planted": [],
+     "label": "NPI",
+     "group": "Referring office",
+     "box": [
+      596,
+      587,
+      803,
+      617
+     ]
+    },
+    {
+     "field": "referring_provider",
+     "key": "Lucan Brevard, MD",
+     "read": "Lucan Brevard, MD",
+     "rating": 97,
+     "outcome": "right",
+     "tier": 5,
+     "contested": false,
+     "planted": [],
+     "label": "Provider",
+     "group": "Referring office",
+     "box": [
+      104,
+      581,
+      411,
+      620
+     ]
+    },
+    {
+     "field": "urgency",
+     "key": "Routine",
+     "read": "Routine",
+     "rating": 98,
+     "outcome": "right",
+     "tier": 2,
+     "contested": false,
+     "planted": [],
+     "label": "Urgency, as marked",
+     "group": "Referral",
+     "box": [
+      106,
+      778,
+      270,
+      896
+     ]
+    },
+    {
+     "field": "date_sent",
+     "key": "2026-11-17",
+     "read": "2026-11-17",
+     "rating": 96,
+     "outcome": "right",
+     "tier": 5,
+     "contested": false,
+     "planted": [],
+     "label": "Date sent",
+     "group": "Referral",
+     "box": [
+      834,
+      795,
+      1029,
+      834
+     ]
+    }
+   ]
+  },
+  {
+   "id": "R30",
+   "n": 30,
+   "kind": "hand",
+   "kind_words": "Handwritten-style form",
+   "set": "test",
+   "office": "Sallow Lane Internal Medicine",
+   "reason": "Follow-up after a stress test",
+   "no_person": true,
+   "sent": 0,
+   "slips": 0,
+   "fields": [
+    {
+     "field": "last_name",
+     "key": "Okafor-Lyle",
+     "read": "Okafor-Lyle",
+     "rating": 98,
+     "outcome": "right",
+     "tier": 1,
+     "contested": false,
+     "planted": [],
+     "label": "Last name",
+     "group": "Patient",
+     "box": [
+      104,
+      206,
+      313,
+      254
+     ]
+    },
+    {
+     "field": "first_name",
+     "key": "Harlan",
+     "read": "Harlan",
+     "rating": 99,
+     "outcome": "right",
+     "tier": 1,
+     "contested": false,
+     "planted": [],
+     "label": "First name",
+     "group": "Patient",
+     "box": [
+      469,
+      212,
+      589,
+      241
+     ]
+    },
+    {
+     "field": "dob",
+     "key": "1942-02-08",
+     "read": "1942-02-08",
+     "rating": 80,
+     "outcome": "right",
+     "tier": 1,
+     "contested": false,
+     "planted": [],
+     "label": "Date of birth",
+     "group": "Patient",
+     "box": [
+      834,
+      210,
+      1038,
+      244
+     ]
+    },
+    {
+     "field": "phone",
+     "key": "(330) 555-0197",
+     "read": "(330) 555-0197",
+     "rating": 97,
+     "outcome": "right",
+     "tier": 4,
+     "contested": false,
+     "planted": [
+      "office_phone"
+     ],
+     "label": "Phone",
+     "group": "Patient",
+     "box": [
+      469,
+      309,
+      749,
+      342
+     ]
+    },
+    {
+     "field": "insurance_id",
+     "key": "XR-43152368",
+     "read": "XR-43152368",
+     "rating": 96,
+     "outcome": "right",
+     "tier": 3,
+     "contested": false,
+     "planted": [],
+     "label": "Insurance ID",
+     "group": "Insurance",
+     "box": [
+      595,
+      406,
+      836,
+      436
+     ]
+    },
+    {
+     "field": "insurance_company",
+     "key": "Oakmere Health Partners",
+     "read": "Oakmere Health Partners",
+     "rating": 98,
+     "outcome": "right",
+     "tier": 3,
+     "contested": false,
+     "planted": [],
+     "label": "Insurance company",
+     "group": "Insurance",
+     "box": [
+      104,
+      403,
+      557,
+      437
+     ]
+    },
+    {
+     "field": "group_number",
+     "key": "925973",
+     "read": "925973",
+     "rating": 97,
+     "outcome": "right",
+     "tier": 5,
+     "contested": false,
+     "planted": [],
+     "label": "Group number",
+     "group": "Insurance",
+     "box": [
+      956,
+      404,
+      1093,
+      433
+     ]
+    },
+    {
+     "field": "referring_fax",
+     "key": "(330) 555-0151",
+     "read": "(330) 555-0151",
+     "rating": 97,
+     "outcome": "right",
+     "tier": 3,
+     "contested": false,
+     "planted": [],
+     "label": "Fax",
+     "group": "Referring office",
+     "box": [
+      957,
+      582,
+      1173,
+      608
+     ]
+    },
+    {
+     "field": "npi",
+     "key": "1641650661",
+     "read": "1641650661",
+     "rating": 95,
+     "outcome": "right",
+     "tier": 5,
+     "contested": false,
+     "planted": [],
+     "label": "NPI",
+     "group": "Referring office",
+     "box": [
+      595,
+      580,
+      811,
+      610
+     ]
+    },
+    {
+     "field": "referring_provider",
+     "key": "Casimir Holloway, MD",
+     "read": "Casimir Holloway, MD",
+     "rating": 98,
+     "outcome": "right",
+     "tier": 5,
+     "contested": false,
+     "planted": [],
+     "label": "Provider",
+     "group": "Referring office",
+     "box": [
+      104,
+      578,
+      505,
+      623
+     ]
+    },
+    {
+     "field": "urgency",
+     "key": "Routine",
+     "read": "Routine",
+     "rating": 99,
+     "outcome": "right",
+     "tier": 2,
+     "contested": false,
+     "planted": [],
+     "label": "Urgency, as marked",
+     "group": "Referral",
+     "box": [
+      106,
+      778,
+      270,
+      896
+     ]
+    },
+    {
+     "field": "date_sent",
+     "key": "2026-11-01",
+     "read": "2026-11-01",
+     "rating": 85,
+     "outcome": "right",
+     "tier": 5,
+     "contested": false,
+     "planted": [],
+     "label": "Date sent",
+     "group": "Referral",
+     "box": [
+      833,
+      790,
+      1032,
+      824
+     ]
+    }
+   ]
+  }
+ ],
+ "change": {
+  "result": "did_not_work",
+  "sentence": "Did not work.",
+  "reads_each": 3,
+  "before": {
+   "no_person_share": 0.9887640449438203,
+   "no_person_referrals": 13.0,
+   "slips": 1.0,
+   "failed": 0
+  },
+  "after": {
+   "no_person_share": 0.9887640449438203,
+   "no_person_referrals": 13.0,
+   "slips": 1.0,
+   "failed": 0
+  },
+  "target_needless": [
+   [
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0
+   ]
+  ],
+  "hand_ids_through": [
+   15,
+   15
+  ],
+  "sure_but_wrong_after": [
+   {
+    "read": "v2a",
+    "id": "R20",
+    "field": "urgency"
+   },
+   {
+    "read": "v2b",
+    "id": "R20",
+    "field": "urgency"
+   },
+   {
+    "read": "v2c",
+    "id": "R20",
+    "field": "urgency"
+   }
+  ],
+  "counted_result": "did_not_work",
+  "surer": [
+   {
+    "id": "R20",
+    "field": "urgency",
+    "label": "urgency mark",
+    "before": "72–80",
+    "after": "80",
+    "trial": false,
+    "way": "rose"
+   },
+   {
+    "id": "R22",
+    "field": "date_sent",
+    "label": "date",
+    "before": "62",
+    "after": "80",
+    "trial": true,
+    "way": "rose"
+   },
+   {
+    "id": "R15",
+    "field": "urgency",
+    "label": "urgency mark",
+    "before": "55",
+    "after": "50",
+    "trial": true,
+    "way": "fell"
+   }
+  ]
+ },
+ "trial": {
+  "result": "did_not_work",
+  "sentence": "Did not work.",
+  "sure_but_wrong": [
+   0,
+   1
+  ],
+  "fields": [
+   {
+    "id": "R22",
+    "field": "date_sent",
+    "label": "Date sent"
+   }
+  ]
+ },
+ "rule_pick": {
+  "type": "none",
+  "field": null,
+  "rule": "no slips and no needless sends"
+ },
+ "thresholds": [
+  {
+   "T": 60,
+   "no_person": 25,
+   "with_slip": 2,
+   "slips": 2,
+   "counted": {
+    "no_person": 25,
+    "with_slip": 2,
+    "slips": 2
+   }
+  },
+  {
+   "T": 70,
+   "no_person": 24,
+   "with_slip": 1,
+   "slips": 1,
+   "counted": {
+    "no_person": 24,
+    "with_slip": 1,
+    "slips": 1
+   }
+  },
+  {
+   "T": 80,
+   "no_person": 21,
+   "with_slip": 0,
+   "slips": 0,
+   "counted": {
+    "no_person": 21,
+    "with_slip": 0,
+    "slips": 0
+   }
+  },
+  {
+   "T": 90,
+   "no_person": 18,
+   "with_slip": 0,
+   "slips": 0,
+   "counted": {
+    "no_person": 17,
+    "with_slip": 0,
+    "slips": 0
+   }
+  },
+  {
+   "T": 95,
+   "no_person": 11,
+   "with_slip": 0,
+   "slips": 0,
+   "counted": {
+    "no_person": 10,
+    "with_slip": 0,
+    "slips": 0
+   }
+  },
+  {
+   "T": 98,
+   "no_person": 4,
+   "with_slip": 0,
+   "slips": 0,
+   "counted": {
+    "no_person": 4,
+    "with_slip": 0,
+    "slips": 0
+   }
+  }
+ ],
+ "audit": {
+  "scored_agree": 352,
+  "scored_of": 360,
+  "phases": {
+   "phase1": {
+    "agree": 311,
+    "of": 324,
+    "by_set": {
+     "practice": [
+      136,
+      144
+     ],
+     "choosing": [
+      175,
+      180
+     ]
+    }
+   },
+   "phase2": {
+    "agree": 177,
+    "of": 180,
+    "by_set": {
+     "test": [
+      177,
+      180
+     ]
+    }
+   }
+  },
+  "checked": 23,
+  "kept": 13,
+  "contested": [
+   [
+    "P09",
+    "group_number"
+   ],
+   [
+    "P10",
+    "insurance_company"
+   ],
+   [
+    "P10",
+    "npi"
+   ],
+   [
+    "P10",
+    "referring_provider"
+   ],
+   [
+    "P12",
+    "npi"
+   ],
+   [
+    "R22",
+    "dob"
+   ],
+   [
+    "R23",
+    "insurance_id"
+   ],
+   [
+    "R24",
+    "insurance_id"
+   ],
+   [
+    "R26",
+    "insurance_company"
+   ],
+   [
+    "R28",
+    "phone"
+   ]
+  ],
+  "corrected": 0,
+  "contested_scored": [
+   [
+    "R22",
+    "dob"
+   ],
+   [
+    "R23",
+    "insurance_id"
+   ],
+   [
+    "R24",
+    "insurance_id"
+   ],
+   [
+    "R26",
+    "insurance_company"
+   ],
+   [
+    "R28",
+    "phone"
+   ]
+  ]
+ },
+ "costs": {
+  "claude_reads": 132,
+  "claude_list_usd": 2.16,
+  "codex_calls": 71
+ }
+}

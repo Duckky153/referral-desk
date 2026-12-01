@@ -1,0 +1,71 @@
+{
+ "id": "R12",
+ "answer": {
+  "last_name": {
+   "value": "Lockhart",
+   "rating": 99,
+   "seen": "Patient last name: Lockhart"
+  },
+  "first_name": {
+   "value": "Dolores",
+   "rating": 99,
+   "seen": "First name: Dolores"
+  },
+  "dob": {
+   "value": "1942-08-24",
+   "rating": 99,
+   "seen": "Date of birth 08/24/1942"
+  },
+  "urgency": {
+   "value": "Not marked",
+   "rating": 97,
+   "seen": "Urgent / Soon / Routine checkboxes all empty"
+  },
+  "insurance_id": {
+   "value": "QV-15739255",
+   "rating": 99,
+   "seen": "Member ID QV-15739255"
+  },
+  "insurance_company": {
+   "value": "Quillmoor Health Plan",
+   "rating": 99,
+   "seen": "Insurance company Quillmoor Health Plan"
+  },
+  "referring_fax": {
+   "value": "(330) 555-0121",
+   "rating": 99,
+   "seen": "Office fax (330) 555-0121"
+  },
+  "phone": {
+   "value": "(330) 555-0122",
+   "rating": 99,
+   "seen": "Patient phone (330) 555-0122"
+  },
+  "group_number": {
+   "value": "874251",
+   "rating": 99,
+   "seen": "Group # 874251"
+  },
+  "npi": {
+   "value": "1124743865",
+   "rating": 99,
+   "seen": "NPI 1124743865"
+  },
+  "referring_provider": {
+   "value": "Imogen Thackery, MD",
+   "rating": 99,
+   "seen": "Referring provider Imogen Thackery, MD"
+  },
+  "date_sent": {
+   "value": "2026-11-17",
+   "rating": 99,
+   "seen": "Date 11/17/2026"
+  }
+ },
+ "attempts": 1,
+ "model": "claude-sonnet-5-5",
+ "prompt_sha": "405b81c3be4908173033bea9e1346201717807ffbd3930b367e08a6fc798327d",
+ "page_sha": "5354d234764c82c0e2d6386d29fa211ae291bc5dfdf8132498aaacf6682a3586",
+ "record_sha": "e9c069c267d2067fdf2325d5282098833068dfd18465147c66f9491c00b9003c",
+ "notional_usd": 0.0199272
+}

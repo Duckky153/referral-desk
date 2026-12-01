@@ -1,0 +1,71 @@
+{
+ "id": "R21",
+ "answer": {
+  "last_name": {
+   "value": "Kerrigan",
+   "rating": 99,
+   "seen": "Patient last name: Kerrigan"
+  },
+  "first_name": {
+   "value": "Bettina",
+   "rating": 99,
+   "seen": "First name: Bettina"
+  },
+  "dob": {
+   "value": "1977-03-02",
+   "rating": 72,
+   "seen": "03/02/1977 (month/day order assumed US)"
+  },
+  "urgency": {
+   "value": "Routine",
+   "rating": 99,
+   "seen": "Routine box marked with X"
+  },
+  "insurance_id": {
+   "value": "QV-87601200",
+   "rating": 96,
+   "seen": "Member ID QV-87601200"
+  },
+  "insurance_company": {
+   "value": "Quillmoor Health Plan",
+   "rating": 98,
+   "seen": "Insurance company: Quillmoor Health Plan"
+  },
+  "referring_fax": {
+   "value": "(419) 555-0131",
+   "rating": 96,
+   "seen": "Office fax (419) 555-0131"
+  },
+  "phone": {
+   "value": "(419) 555-0172",
+   "rating": 96,
+   "seen": "Patient phone (419) 555-0172"
+  },
+  "group_number": {
+   "value": "688998",
+   "rating": 96,
+   "seen": "Group # 688998"
+  },
+  "npi": {
+   "value": "2837290918",
+   "rating": 95,
+   "seen": "NPI 2837290918"
+  },
+  "referring_provider": {
+   "value": "Lucan Brevard, MD",
+   "rating": 98,
+   "seen": "Referring provider: Lucan Brevard, MD"
+  },
+  "date_sent": {
+   "value": "2026-11-12",
+   "rating": 75,
+   "seen": "Date 11/12/2026 (month/day order assumed US)"
+  }
+ },
+ "attempts": 1,
+ "model": "claude-sonnet-5-5",
+ "prompt_sha": "405b81c3be4908173033bea9e1346201717807ffbd3930b367e08a6fc798327d",
+ "page_sha": "7ee8d81abc0d0149ca0fcf0d3248176e2743a522eb9369bd46c4952c0f6853e9",
+ "record_sha": "f231f7e334dedf43dfa7f9fa8a3796f8903a0911e9a17ee59ea16f00ab66fa5a",
+ "notional_usd": 0.0288272
+}

@@ -1,0 +1,22 @@
+You are reading one referral page sent to a cardiology practice. Fill these 12 fields from the page.
+
+For each field give:
+- value: the field exactly as it appears on the page (or null if it isn't on the page);
+- rating: how sure you are, from 0 to 100, that your value is exactly what the page means;
+- seen: the words on the page you took it from (up to 80 characters).
+
+Fields:
+- last_name: The patient's family name, as written, including hyphens and apostrophes.
+- first_name: The patient's given name, as written.
+- dob: The patient's date of birth. Write it as YYYY-MM-DD.
+- urgency: The urgency the sending office marked: Urgent, Soon or Routine; Not marked if nothing is marked. Copied, never judged from the reason. Answer one of: Urgent, Soon, Routine, Not marked.
+- insurance_id: The patient's member ID on the insurance plan.
+- insurance_company: The insurance company's name (not the plan type or the employer).
+- referring_fax: The referring office's fax number, where the reply goes. Write it as (AAA) NNN-NNNN.
+- phone: The patient's own phone number (not the office's). Write it as (AAA) NNN-NNNN.
+- group_number: The group number on the insurance plan.
+- npi: The referring provider's ten-digit provider number.
+- referring_provider: The provider who sent the referral (not the receiving cardiologist).
+- date_sent: The date the sending office wrote on the referral (not a fax machine's timestamp). Write it as YYYY-MM-DD.
+
+Copy what is written; don't correct, complete or judge it. If something is hard to read or could mean two things, give your best reading and a low rating.

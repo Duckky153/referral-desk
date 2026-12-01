@@ -1,0 +1,70 @@
+{
+ "id": "R19",
+ "answer": {
+  "last_name": {
+   "value": "Fitzwater",
+   "rating": 99,
+   "seen": "Patient last name: Fitzwater"
+  },
+  "first_name": {
+   "value": "Odalys",
+   "rating": 99,
+   "seen": "First name: Odalys"
+  },
+  "dob": {
+   "value": "1966-12-03",
+   "rating": 97,
+   "seen": "Date of birth 12/03/1966"
+  },
+  "urgency": {
+   "value": "Routine",
+   "rating": 99,
+   "seen": "[X] Routine"
+  },
+  "insurance_id": {
+   "value": "XR-79282254",
+   "rating": 99,
+   "seen": "Member ID XR-79282254"
+  },
+  "insurance_company": {
+   "value": "Oakmere Health Partners",
+   "rating": 99,
+   "seen": "Insurance company Oakmere Health Partners"
+  },
+  "referring_fax": {
+   "value": "(330) 555-0121",
+   "rating": 99,
+   "seen": "Office fax (330) 555-0121"
+  },
+  "phone": {
+   "value": "(740) 555-0108",
+   "rating": 99,
+   "seen": "Patient phone (740) 555-0108"
+  },
+  "group_number": {
+   "value": "620836",
+   "rating": 99,
+   "seen": "Group # 620836"
+  },
+  "npi": {
+   "value": "2065228857",
+   "rating": 99,
+   "seen": "NPI 2065228857"
+  },
+  "referring_provider": {
+   "value": "Wren Abernathy, NP",
+   "rating": 99,
+   "seen": "Referring provider Wren Abernathy, NP"
+  },
+  "date_sent": {
+   "value": "2026-10-22",
+   "rating": 98,
+   "seen": "Date 10/22/2026"
+  }
+ },
+ "attempts": 1,
+ "prompt_sha": "405b81c3be4908173033bea9e1346201717807ffbd3930b367e08a6fc798327d",
+ "page_sha": "d554d7123465b9ad7c15dd63bfc68bea83930b1d1560f04d2abed3cddc3071e0",
+ "record_sha": "4314da3f7d96fcaeda4c8f9fd6c5796848aeda681549a71c118b6c19d5f25044",
+ "notional_usd": 0.0089594
+}

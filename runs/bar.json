@@ -1,0 +1,36 @@
+{
+ "T": 70,
+ "rule": "the lowest of 60, 70, 80, 90, 95, 98 at which the final practice round, with contested practice fields left out, has no slip in harm tiers 1 to 3 and slips are at most 2% of sure fields; if none qualifies, 98. Applied by practice.py bar, written to runs/bar.json",
+ "label": "final",
+ "contested_left_out": [
+  [
+   "P09",
+   "group_number"
+  ],
+  [
+   "P10",
+   "insurance_company"
+  ],
+  [
+   "P10",
+   "npi"
+  ],
+  [
+   "P10",
+   "referring_provider"
+  ],
+  [
+   "P12",
+   "npi"
+  ]
+ ],
+ "T_with_contested_counted": 70,
+ "rests_on": [
+  {
+   "id": "P08",
+   "field": "urgency",
+   "bar_without_it": 60
+  }
+ ],
+ "fallback_used": false
+}

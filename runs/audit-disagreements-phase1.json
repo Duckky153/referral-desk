@@ -1,0 +1,93 @@
+[
+ {
+  "id": "P08",
+  "set": "practice",
+  "field": "urgency",
+  "key": "unclear",
+  "double_read": "Urgent"
+ },
+ {
+  "id": "P09",
+  "set": "practice",
+  "field": "group_number",
+  "key": "933532",
+  "double_read": "923532"
+ },
+ {
+  "id": "P09",
+  "set": "practice",
+  "field": "npi",
+  "key": "1192685849",
+  "double_read": "192688849"
+ },
+ {
+  "id": "P10",
+  "set": "practice",
+  "field": "insurance_company",
+  "key": "Tarnwick Care Plan",
+  "double_read": "Farnwick Care Plan"
+ },
+ {
+  "id": "P10",
+  "set": "practice",
+  "field": "npi",
+  "key": "1124743865",
+  "double_read": "124743865"
+ },
+ {
+  "id": "P10",
+  "set": "practice",
+  "field": "referring_provider",
+  "key": "Imogen Thackery, MD",
+  "double_read": "Imogen Thacker, MD"
+ },
+ {
+  "id": "P12",
+  "set": "practice",
+  "field": "insurance_id",
+  "key": "QV-21278691",
+  "double_read": "QV-2127891"
+ },
+ {
+  "id": "P12",
+  "set": "practice",
+  "field": "npi",
+  "key": "1124743865",
+  "double_read": "124743865"
+ },
+ {
+  "id": "R15",
+  "set": "choosing",
+  "field": "urgency",
+  "key": "unclear",
+  "double_read": "Urgent"
+ },
+ {
+  "id": "R22",
+  "set": "choosing",
+  "field": "dob",
+  "key": "1981-10-14",
+  "double_read": "1991-10-14"
+ },
+ {
+  "id": "R23",
+  "set": "choosing",
+  "field": "insurance_id",
+  "key": "QV-46196346",
+  "double_read": "QV-46996346"
+ },
+ {
+  "id": "R23",
+  "set": "choosing",
+  "field": "group_number",
+  "key": "734621",
+  "double_read": "734627"
+ },
+ {
+  "id": "R24",
+  "set": "choosing",
+  "field": "insurance_id",
+  "key": "JN-23258411",
+  "double_read": "JN-23258477"
+ }
+]

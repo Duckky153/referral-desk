@@ -1,0 +1,71 @@
+{
+ "id": "P01",
+ "answer": {
+  "last_name": {
+   "value": "Brannigan",
+   "rating": 99,
+   "seen": "Patient: Winifred Brannigan"
+  },
+  "first_name": {
+   "value": "Winifred",
+   "rating": 99,
+   "seen": "Patient: Winifred Brannigan"
+  },
+  "dob": {
+   "value": "1951-09-23",
+   "rating": 99,
+   "seen": "Date of birth: September 23, 1951"
+  },
+  "urgency": {
+   "value": "Not marked",
+   "rating": 97,
+   "seen": "No urgency marking on the page"
+  },
+  "insurance_id": {
+   "value": "JN-97065435",
+   "rating": 98,
+   "seen": "Member ID: JN-97065435"
+  },
+  "insurance_company": {
+   "value": "Tarnwick Care Plan",
+   "rating": 95,
+   "seen": "Insurance: Tarnwick Care Plan"
+  },
+  "referring_fax": {
+   "value": "(330) 555-0121",
+   "rating": 99,
+   "seen": "Phone (330) 555-0120 Fax (330) 555-0121"
+  },
+  "phone": {
+   "value": "(330) 555-0166",
+   "rating": 99,
+   "seen": "Patient phone: (330) 555-0166"
+  },
+  "group_number": {
+   "value": "940355",
+   "rating": 99,
+   "seen": "Group: 940355"
+  },
+  "npi": {
+   "value": "1124743865",
+   "rating": 98,
+   "seen": "NPI 1124743865"
+  },
+  "referring_provider": {
+   "value": "Imogen Thackery, MD",
+   "rating": 98,
+   "seen": "Imogen Thackery, MD / NPI 1124743865"
+  },
+  "date_sent": {
+   "value": "2026-11-21",
+   "rating": 98,
+   "seen": "November 21, 2026"
+  }
+ },
+ "attempts": 1,
+ "model": "claude-sonnet-5-5",
+ "prompt_sha": "44a95940216bdfe9a3fafc87bf7f6c5fade42eeca2f9a335e83bbfe2f99a8285",
+ "page_sha": "79a2089c7221550f0db5d15438a40f1f240ef968366d1d26398e71d6f710a9b9",
+ "record_sha": "104bf205dec67849bc7869015060484a4ef88a7c23ada5fe025fe18ea5efe6a6",
+ "notional_usd": 0.035418
+}

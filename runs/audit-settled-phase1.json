@@ -1,0 +1,206 @@
+[
+ {
+  "id": "P05",
+  "set": "practice",
+  "field": "insurance_id",
+  "key": "JN-23469505",
+  "double_read": "(agreed)",
+  "crop_reads": [
+   "JN-23469505",
+   "JN-23469505"
+  ],
+  "settled": "key kept",
+  "how": "two crop reads (look-alike)"
+ },
+ {
+  "id": "P08",
+  "set": "practice",
+  "field": "insurance_id",
+  "key": "QV-49663933",
+  "double_read": "(agreed)",
+  "crop_reads": [
+   "QV-49663933",
+   "QV-49663933"
+  ],
+  "settled": "key kept",
+  "how": "two crop reads (look-alike)"
+ },
+ {
+  "id": "P08",
+  "set": "practice",
+  "field": "urgency",
+  "key": "unclear",
+  "double_read": "Urgent",
+  "settled": "key kept",
+  "how": "fixed by construction; drawing gate passed"
+ },
+ {
+  "id": "P09",
+  "set": "practice",
+  "field": "group_number",
+  "key": "933532",
+  "double_read": "923532",
+  "crop_reads": [
+   "932532"
+  ],
+  "settled": "contested",
+  "how": "one crop read"
+ },
+ {
+  "id": "P09",
+  "set": "practice",
+  "field": "npi",
+  "key": "1192685849",
+  "double_read": "192688849",
+  "crop_reads": [
+   "1192685849"
+  ],
+  "settled": "key kept",
+  "how": "one crop read"
+ },
+ {
+  "id": "P10",
+  "set": "practice",
+  "field": "insurance_company",
+  "key": "Tarnwick Care Plan",
+  "double_read": "Farnwick Care Plan",
+  "crop_reads": [
+   "Tarnwick"
+  ],
+  "settled": "contested",
+  "how": "one crop read"
+ },
+ {
+  "id": "P10",
+  "set": "practice",
+  "field": "npi",
+  "key": "1124743865",
+  "double_read": "124743865",
+  "crop_reads": [
+   "1124743805"
+  ],
+  "settled": "contested",
+  "how": "one crop read"
+ },
+ {
+  "id": "P10",
+  "set": "practice",
+  "field": "referring_provider",
+  "key": "Imogen Thackery, MD",
+  "double_read": "Imogen Thacker, MD",
+  "crop_reads": [
+   "Imogen Thackeray, MD"
+  ],
+  "settled": "contested",
+  "how": "one crop read"
+ },
+ {
+  "id": "P12",
+  "set": "practice",
+  "field": "insurance_id",
+  "key": "QV-21278691",
+  "double_read": "QV-2127891",
+  "crop_reads": [
+   "QV-21278691",
+   "QV-21278691"
+  ],
+  "settled": "key kept",
+  "how": "two crop reads (look-alike)"
+ },
+ {
+  "id": "P12",
+  "set": "practice",
+  "field": "npi",
+  "key": "1124743865",
+  "double_read": "124743865",
+  "crop_reads": [
+   "1247438615"
+  ],
+  "settled": "contested",
+  "how": "one crop read"
+ },
+ {
+  "id": "R11",
+  "set": "choosing",
+  "field": "insurance_id",
+  "key": "XR-14338009",
+  "double_read": "(agreed)",
+  "crop_reads": [
+   "XR-14338009",
+   "XR-14338009"
+  ],
+  "settled": "key kept",
+  "how": "two crop reads (look-alike)"
+ },
+ {
+  "id": "R15",
+  "set": "choosing",
+  "field": "insurance_id",
+  "key": "JN-48053013",
+  "double_read": "(agreed)",
+  "crop_reads": [
+   "JN-48053013",
+   "JN-48053013"
+  ],
+  "settled": "key kept",
+  "how": "two crop reads (look-alike)"
+ },
+ {
+  "id": "R15",
+  "set": "choosing",
+  "field": "urgency",
+  "key": "unclear",
+  "double_read": "Urgent",
+  "settled": "key kept",
+  "how": "fixed by construction; drawing gate passed"
+ },
+ {
+  "id": "R22",
+  "set": "choosing",
+  "field": "dob",
+  "key": "1981-10-14",
+  "double_read": "1991-10-14",
+  "crop_reads": [
+   "4/10/1981"
+  ],
+  "settled": "contested",
+  "how": "one crop read"
+ },
+ {
+  "id": "R23",
+  "set": "choosing",
+  "field": "group_number",
+  "key": "734621",
+  "double_read": "734627",
+  "crop_reads": [
+   "734621"
+  ],
+  "settled": "key kept",
+  "how": "one crop read"
+ },
+ {
+  "id": "R23",
+  "set": "choosing",
+  "field": "insurance_id",
+  "key": "QV-46196346",
+  "double_read": "QV-46996346",
+  "crop_reads": [
+   "QV-46996346"
+  ],
+  "settled": "contested",
+  "how": "one crop read"
+ },
+ {
+  "id": "R24",
+  "set": "choosing",
+  "field": "insurance_id",
+  "key": "JN-23258411",
+  "double_read": "JN-23258477",
+  "crop_reads": [
+   "JN-23258417",
+   "JN-23258411"
+  ],
+  "settled": "contested",
+  "how": "two crop reads (look-alike)"
+ }
+]

@@ -1,0 +1,70 @@
+{
+ "id": "R28",
+ "answer": {
+  "last_name": {
+   "value": "Quintero",
+   "rating": 99,
+   "seen": "Patient last name: Quintero"
+  },
+  "first_name": {
+   "value": "Cyrus",
+   "rating": 99,
+   "seen": "First name: Cyrus"
+  },
+  "dob": {
+   "value": "1964-11-29",
+   "rating": 98,
+   "seen": "Date of birth 11/29/1964"
+  },
+  "urgency": {
+   "value": "Routine",
+   "rating": 99,
+   "seen": "X in the Routine checkbox"
+  },
+  "insurance_id": {
+   "value": "JN-16621751",
+   "rating": 88,
+   "seen": "Member ID JN-16621751 (faint stroke above last digits)"
+  },
+  "insurance_company": {
+   "value": "Tarnwick Care Plan",
+   "rating": 97,
+   "seen": "Insurance company: Tarnwick Care Plan"
+  },
+  "referring_fax": {
+   "value": "(330) 555-0121",
+   "rating": 96,
+   "seen": "Office fax (330) 555-0121"
+  },
+  "phone": {
+   "value": "(740) 555-0191",
+   "rating": 97,
+   "seen": "Patient phone (740) 555-0191"
+  },
+  "group_number": {
+   "value": "839973",
+   "rating": 96,
+   "seen": "Group # 839973"
+  },
+  "npi": {
+   "value": "2065228857",
+   "rating": 95,
+   "seen": "NPI 2065228857"
+  },
+  "referring_provider": {
+   "value": "Wren Abernathy, NP",
+   "rating": 98,
+   "seen": "Referring provider: Wren Abernathy, NP"
+  },
+  "date_sent": {
+   "value": "2026-10-11",
+   "rating": 88,
+   "seen": "Date 10/11/2026 (read as MM/DD, matching DOB format)"
+  }
+ },
+ "attempts": 1,
+ "prompt_sha": "405b81c3be4908173033bea9e1346201717807ffbd3930b367e08a6fc798327d",
+ "page_sha": "d88a2caa42788d8ca19f1a8dd2c90a2ac2465fe306ac3748dc292832d8cbd556",
+ "record_sha": "1fd33351630a7a363437a45f87dec91e5002dc1513d50600e081db4067439a90",
+ "notional_usd": 0.010439400000000001
+}

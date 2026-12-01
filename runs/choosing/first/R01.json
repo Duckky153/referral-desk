@@ -1,0 +1,71 @@
+{
+ "id": "R01",
+ "answer": {
+  "last_name": {
+   "value": "Duquesne",
+   "rating": 99,
+   "seen": "Patient: Leopold Duquesne"
+  },
+  "first_name": {
+   "value": "Leopold",
+   "rating": 99,
+   "seen": "Patient: Leopold Duquesne"
+  },
+  "dob": {
+   "value": "1995-05-26",
+   "rating": 99,
+   "seen": "Date of birth: May 26, 1995"
+  },
+  "urgency": {
+   "value": "Routine",
+   "rating": 99,
+   "seen": "Urgency: Routine."
+  },
+  "insurance_id": {
+   "value": "WK-23206373",
+   "rating": 98,
+   "seen": "Member ID: WK-23206373"
+  },
+  "insurance_company": {
+   "value": "Fenmarch Mutual Health",
+   "rating": 98,
+   "seen": "Insurance: Fenmarch Mutual Health"
+  },
+  "referring_fax": {
+   "value": "(419) 555-0131",
+   "rating": 99,
+   "seen": "Phone (419) 555-0130 Fax (419) 555-0131"
+  },
+  "phone": {
+   "value": "(330) 555-0118",
+   "rating": 99,
+   "seen": "Patient phone: (330) 555-0118"
+  },
+  "group_number": {
+   "value": "945231",
+   "rating": 99,
+   "seen": "Group: 945231"
+  },
+  "npi": {
+   "value": "2837290918",
+   "rating": 98,
+   "seen": "NPI 2837290918"
+  },
+  "referring_provider": {
+   "value": "Lucan Brevard, MD",
+   "rating": 98,
+   "seen": "Sincerely, Lucan Brevard, MD"
+  },
+  "date_sent": {
+   "value": "2026-10-19",
+   "rating": 99,
+   "seen": "October 19, 2026"
+  }
+ },
+ "attempts": 1,
+ "model": "claude-sonnet-5-5",
+ "prompt_sha": "44a95940216bdfe9a3fafc87bf7f6c5fade42eeca2f9a335e83bbfe2f99a8285",
+ "page_sha": "99af6d41f56abb92459cd383673445bdc2fbed5c0b87b53b3f07225de205935f",
+ "record_sha": "2e9e5529226549714bf2e01cbac11787e16f3c0fd01cea27593516214f1c4244",
+ "notional_usd": 0.02003
+}

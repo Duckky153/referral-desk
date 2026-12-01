@@ -1,0 +1,70 @@
+{
+ "id": "R16",
+ "answer": {
+  "last_name": {
+   "value": "Jablonski",
+   "rating": 99,
+   "seen": "Patient last name Jablonski"
+  },
+  "first_name": {
+   "value": "Francine",
+   "rating": 99,
+   "seen": "First name Francine"
+  },
+  "dob": {
+   "value": "1946-03-31",
+   "rating": 85,
+   "seen": "Date of birth 03/31/46"
+  },
+  "urgency": {
+   "value": "Routine",
+   "rating": 99,
+   "seen": "[X] Routine"
+  },
+  "insurance_id": {
+   "value": "XR-25453922",
+   "rating": 99,
+   "seen": "Member ID XR-25453922"
+  },
+  "insurance_company": {
+   "value": "Oakmere Health Partners",
+   "rating": 99,
+   "seen": "Insurance company Oakmere Health Partners"
+  },
+  "referring_fax": {
+   "value": "(330) 555-0151",
+   "rating": 99,
+   "seen": "Office fax (330) 555-0151"
+  },
+  "phone": {
+   "value": "(740) 555-0171",
+   "rating": 99,
+   "seen": "Patient phone (740) 555-0171"
+  },
+  "group_number": {
+   "value": "179186",
+   "rating": 99,
+   "seen": "Group # 179186"
+  },
+  "npi": {
+   "value": "1641650661",
+   "rating": 99,
+   "seen": "NPI 1641650661"
+  },
+  "referring_provider": {
+   "value": "Casimir Holloway, MD",
+   "rating": 99,
+   "seen": "Referring provider Casimir Holloway, MD"
+  },
+  "date_sent": {
+   "value": "2026-10-05",
+   "rating": 98,
+   "seen": "Date 10/05/2026"
+  }
+ },
+ "attempts": 1,
+ "prompt_sha": "405b81c3be4908173033bea9e1346201717807ffbd3930b367e08a6fc798327d",
+ "page_sha": "551d7fc76f35397d558f1944df9ea3e9adb9f21d436d9ef2baa0016ceadfe191",
+ "record_sha": "adbc8c8f75081716148a30492a9d8b57d77aecda1b022aed1f35fc145e159e30",
+ "notional_usd": 0.0093894
+}

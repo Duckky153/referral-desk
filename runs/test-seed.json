@@ -1,0 +1,9 @@
+{
+ "fp": "27285b7363f607434c2914cac7c30d03937fa8205bd0a40a0cb0fed217f71fd2",
+ "fix_locked_at": "2026-12-01T02:22:56Z",
+ "drand_chain": "8990e7a9aaed2ffed73dbd7092123d6f289930540d7651336225dc172e51b2ce",
+ "drand_round": 6688712,
+ "drand_randomness": "2a5a44eda228b21cdbc897094175b1d6c51db8dbb9db440cf393c2c4afa6cc60",
+ "drand_round_time": "2026-12-01T02:33:00Z",
+ "rule": "the first round published at least 10 minutes after the fix lock"
+}

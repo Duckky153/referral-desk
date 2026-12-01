@@ -1,0 +1,71 @@
+{
+ "id": "P11",
+ "answer": {
+  "last_name": {
+   "value": "Pemberton",
+   "rating": 99,
+   "seen": "Pemberton"
+  },
+  "first_name": {
+   "value": "Greta",
+   "rating": 99,
+   "seen": "Greta"
+  },
+  "dob": {
+   "value": "1952-06-15",
+   "rating": 97,
+   "seen": "15/06/1952"
+  },
+  "urgency": {
+   "value": "Soon",
+   "rating": 98,
+   "seen": "X checked in Soon box"
+  },
+  "insurance_id": {
+   "value": "QV-88038947",
+   "rating": 93,
+   "seen": "QV-88038947"
+  },
+  "insurance_company": {
+   "value": "Quillmoor Health Plan",
+   "rating": 98,
+   "seen": "Quillmoor Health Plan"
+  },
+  "referring_fax": {
+   "value": "(330) 555-0121",
+   "rating": 98,
+   "seen": "Office fax (330) 555-0121"
+  },
+  "phone": {
+   "value": "(740) 555-0100",
+   "rating": 98,
+   "seen": "Patient phone (740) 555-0100"
+  },
+  "group_number": {
+   "value": "138983",
+   "rating": 96,
+   "seen": "Group # 138983"
+  },
+  "npi": {
+   "value": "1124743865",
+   "rating": 94,
+   "seen": "NPI 1124743865"
+  },
+  "referring_provider": {
+   "value": "Imogen Thackery, MD",
+   "rating": 97,
+   "seen": "Imogen Thackery, MD"
+  },
+  "date_sent": {
+   "value": "2026-10-30",
+   "rating": 97,
+   "seen": "Date 10/30/2026"
+  }
+ },
+ "attempts": 1,
+ "model": "claude-sonnet-5-5",
+ "prompt_sha": "44a95940216bdfe9a3fafc87bf7f6c5fade42eeca2f9a335e83bbfe2f99a8285",
+ "page_sha": "c2a16c214f4f6d249e45fdfd8cb4646c446bd79404fecf93f16e7b700881165b",
+ "record_sha": "9965b90d32425c2afe0529ef7452b3c0111a541f3a440e927962cb0caa2e604e",
+ "notional_usd": 0.019469999999999998
+}

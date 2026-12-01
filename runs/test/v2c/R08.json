@@ -1,0 +1,70 @@
+{
+ "id": "R08",
+ "answer": {
+  "last_name": {
+   "value": "Halvorsen",
+   "rating": 99,
+   "seen": "Patient: Desmond Halvorsen"
+  },
+  "first_name": {
+   "value": "Desmond",
+   "rating": 99,
+   "seen": "Patient: Desmond Halvorsen"
+  },
+  "dob": {
+   "value": "1945-03-14",
+   "rating": 99,
+   "seen": "Date of birth: March 14, 1945"
+  },
+  "urgency": {
+   "value": "Routine",
+   "rating": 99,
+   "seen": "Urgency: Routine."
+  },
+  "insurance_id": {
+   "value": "XR-95723280",
+   "rating": 99,
+   "seen": "Member ID: XR-95723280"
+  },
+  "insurance_company": {
+   "value": "Oakmere Health Partners",
+   "rating": 99,
+   "seen": "Insurance: Oakmere Health Partners"
+  },
+  "referring_fax": {
+   "value": "(330) 555-0151",
+   "rating": 99,
+   "seen": "Phone (330) 555-0150 Fax (330) 555-0151"
+  },
+  "phone": {
+   "value": "(330) 555-0177",
+   "rating": 99,
+   "seen": "Patient phone: (330) 555-0177"
+  },
+  "group_number": {
+   "value": "341057",
+   "rating": 99,
+   "seen": "Group: 341057"
+  },
+  "npi": {
+   "value": "1641650661",
+   "rating": 98,
+   "seen": "NPI 1641650661"
+  },
+  "referring_provider": {
+   "value": "Casimir Holloway, MD",
+   "rating": 99,
+   "seen": "Casimir Holloway, MD NPI 1641650661"
+  },
+  "date_sent": {
+   "value": "2026-11-18",
+   "rating": 99,
+   "seen": "November 18, 2026"
+  }
+ },
+ "attempts": 1,
+ "prompt_sha": "405b81c3be4908173033bea9e1346201717807ffbd3930b367e08a6fc798327d",
+ "page_sha": "3cdee75b0ef2b1fa991979468f96993449b6901db6cbc5125c751095c1e73272",
+ "record_sha": "fa8fc374f37784678124c3c84adb9d8131ee6efb9b4b5d8575158ea48f48ebdb",
+ "notional_usd": 0.0200372
+}

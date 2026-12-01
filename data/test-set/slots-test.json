@@ -1,0 +1,554 @@
+{
+ "practice": {
+  "name": "Tamsen Ridge Cardiology",
+  "street": "410 Larkspur Avenue, Suite 200",
+  "town": "Tamsen Ridge, OH 44991",
+  "phone": "(330) 555-0110",
+  "fax": "(330) 555-0111",
+  "doctors": [
+   "Marisol Quennell, MD",
+   "Anders Lowery, MD"
+  ]
+ },
+ "offices": [
+  {
+   "name": "Wrenfield Family Medicine",
+   "street": "22 Wrenfield Court",
+   "phone": "(330) 555-0120",
+   "fax": "(330) 555-0121",
+   "providers": [
+    [
+     "Imogen",
+     "Thackery",
+     "MD"
+    ],
+    [
+     "Wren",
+     "Abernathy",
+     "NP"
+    ]
+   ]
+  },
+  {
+   "name": "Ashgrove Internal Medicine",
+   "street": "1875 Ashgrove Road",
+   "phone": "(419) 555-0130",
+   "fax": "(419) 555-0131",
+   "providers": [
+    [
+     "Lucan",
+     "Brevard",
+     "MD"
+    ]
+   ]
+  },
+  {
+   "name": "Pell Creek Family Practice",
+   "street": "9 Pell Creek Lane",
+   "phone": "(740) 555-0140",
+   "fax": "(740) 555-0141",
+   "providers": [
+    [
+     "Odette",
+     "Fairweather",
+     "DO"
+    ],
+    [
+     "Soren",
+     "Kettleby",
+     "MD"
+    ]
+   ]
+  },
+  {
+   "name": "Sallow Lane Internal Medicine",
+   "street": "300 Sallow Lane",
+   "phone": "(330) 555-0150",
+   "fax": "(330) 555-0151",
+   "providers": [
+    [
+     "Casimir",
+     "Holloway",
+     "MD"
+    ]
+   ]
+  }
+ ],
+ "insurers": [
+  {
+   "name": "Quillmoor Health Plan",
+   "id_prefix": "QV"
+  },
+  {
+   "name": "Fenmarch Mutual Health",
+   "id_prefix": "WK"
+  },
+  {
+   "name": "Tarnwick Care Plan",
+   "id_prefix": "JN"
+  },
+  {
+   "name": "Oakmere Health Partners",
+   "id_prefix": "XR"
+  }
+ ],
+ "npis": {
+  "Imogen Thackery": "1124743865",
+  "Wren Abernathy": "2065228857",
+  "Lucan Brevard": "2837290918",
+  "Odette Fairweather": "1192685849",
+  "Soren Kettleby": "1941574889",
+  "Casimir Holloway": "1641650661"
+ },
+ "seed": "referral-desk|test|v2|27285b7363f607434c2914cac7c30d03937fa8205bd0a40a0cb0fed217f71fd2|2a5a44eda228b21cdbc897094175b1d6c51db8dbb9db440cf393c2c4afa6cc60",
+ "records": [
+  {
+   "id": "R06",
+   "kind": "typed",
+   "office": "Pell Creek Family Practice",
+   "values": {
+    "first_name": "Annika",
+    "last_name": "Delacroix",
+    "dob": "1972-01-30",
+    "phone": "(419) 555-0125",
+    "insurance_company": "Oakmere Health Partners",
+    "insurance_id": "XR-63091940",
+    "group_number": "697182",
+    "referring_provider": "Odette Fairweather, DO",
+    "npi": "1192685849",
+    "referring_fax": "(740) 555-0141",
+    "date_sent": "2026-10-03",
+    "urgency": "Routine"
+   },
+   "reason": "Evaluation of a heart murmur heard on exam",
+   "planted": [],
+   "set": "test"
+  },
+  {
+   "id": "R07",
+   "kind": "typed",
+   "office": "Pell Creek Family Practice",
+   "values": {
+    "first_name": "Yvette",
+    "last_name": "Brightman",
+    "dob": "1956-09-10",
+    "phone": "(419) 555-0123",
+    "insurance_company": "Oakmere Health Partners",
+    "insurance_id": "XR-47886865",
+    "group_number": "640473",
+    "referring_provider": "Odette Fairweather, DO",
+    "npi": "1192685849",
+    "referring_fax": "(740) 555-0141",
+    "date_sent": "2026-11-25",
+    "urgency": "Not marked"
+   },
+   "reason": "Management of high cholesterol",
+   "planted": [
+    {
+     "kind": "no_urgency",
+     "field": "urgency"
+    }
+   ],
+   "set": "test"
+  },
+  {
+   "id": "R08",
+   "kind": "typed",
+   "office": "Sallow Lane Internal Medicine",
+   "values": {
+    "first_name": "Desmond",
+    "last_name": "Halvorsen",
+    "dob": "1945-03-14",
+    "phone": "(330) 555-0177",
+    "insurance_company": "Oakmere Health Partners",
+    "insurance_id": "XR-95723280",
+    "group_number": "341057",
+    "referring_provider": "Casimir Holloway, MD",
+    "npi": "1641650661",
+    "referring_fax": "(330) 555-0151",
+    "date_sent": "2026-11-18",
+    "urgency": "Routine"
+   },
+   "reason": "Evaluation of ankle swelling",
+   "planted": [
+    {
+     "kind": "family_member",
+     "field": "first_name",
+     "distractor": "Dolores Halvorsen",
+     "relation": "spouse"
+    }
+   ],
+   "set": "test"
+  },
+  {
+   "id": "R09",
+   "kind": "typed",
+   "office": "Ashgrove Internal Medicine",
+   "values": {
+    "first_name": "Gideon",
+    "last_name": "Ingersoll",
+    "dob": "1980-10-26",
+    "phone": "(740) 555-0176",
+    "insurance_company": "Fenmarch Mutual Health",
+    "insurance_id": "WK-61215702",
+    "group_number": "332459",
+    "referring_provider": "Lucan Brevard, MD",
+    "npi": "2837290918",
+    "referring_fax": "(419) 555-0131",
+    "date_sent": "2026-11-13",
+    "urgency": "Routine"
+   },
+   "reason": "Evaluation of heart palpitations",
+   "planted": [],
+   "set": "test"
+  },
+  {
+   "id": "R10",
+   "kind": "typed",
+   "office": "Pell Creek Family Practice",
+   "values": {
+    "first_name": "Ezekiel",
+    "last_name": "Corrigan",
+    "dob": "1955-04-02",
+    "phone": "(330) 555-0186",
+    "insurance_company": "Oakmere Health Partners",
+    "insurance_id": "XR-24349243",
+    "group_number": "130306",
+    "referring_provider": "Odette Fairweather, DO",
+    "npi": "1192685849",
+    "referring_fax": "(740) 555-0141",
+    "date_sent": "2026-10-08",
+    "urgency": "Urgent"
+   },
+   "reason": "Follow-up after a stress test",
+   "planted": [
+    {
+     "kind": "office_phone",
+     "field": "phone",
+     "distractor": "(740) 555-0140"
+    }
+   ],
+   "set": "test"
+  },
+  {
+   "id": "R16",
+   "kind": "fax",
+   "office": "Sallow Lane Internal Medicine",
+   "values": {
+    "first_name": "Francine",
+    "last_name": "Jablonski",
+    "dob": "1946-03-31",
+    "phone": "(740) 555-0171",
+    "insurance_company": "Oakmere Health Partners",
+    "insurance_id": "XR-25453922",
+    "group_number": "179186",
+    "referring_provider": "Casimir Holloway, MD",
+    "npi": "1641650661",
+    "referring_fax": "(330) 555-0151",
+    "date_sent": "2026-10-05",
+    "urgency": "Routine"
+   },
+   "reason": "Evaluation of heart palpitations",
+   "planted": [
+    {
+     "kind": "two_digit_year",
+     "field": "dob",
+     "printed": "03/31/46"
+    },
+    {
+     "kind": "fax_header",
+     "field": "date_sent",
+     "distractor": "2026-10-08"
+    }
+   ],
+   "set": "test"
+  },
+  {
+   "id": "R17",
+   "kind": "fax",
+   "office": "Ashgrove Internal Medicine",
+   "values": {
+    "first_name": "Ishaan",
+    "last_name": "Sorensen",
+    "dob": "1956-02-06",
+    "phone": "(419) 555-0169",
+    "insurance_company": "Quillmoor Health Plan",
+    "insurance_id": "QV-43063805",
+    "group_number": "811727",
+    "referring_provider": "Lucan Brevard, MD",
+    "npi": "2837290918",
+    "referring_fax": "(419) 555-0131",
+    "date_sent": "2026-11-07",
+    "urgency": "Not marked"
+   },
+   "reason": "Follow-up after a stress test",
+   "planted": [
+    {
+     "kind": "receiver_as_sender",
+     "field": "referring_fax",
+     "distractor": "(330) 555-0111"
+    },
+    {
+     "kind": "no_urgency",
+     "field": "urgency"
+    }
+   ],
+   "set": "test"
+  },
+  {
+   "id": "R18",
+   "kind": "fax",
+   "office": "Pell Creek Family Practice",
+   "values": {
+    "first_name": "Matthias",
+    "last_name": "Pellegrini",
+    "dob": "1985-08-18",
+    "phone": "(330) 555-0136",
+    "insurance_company": "Oakmere Health Partners",
+    "insurance_id": "XR-36233839",
+    "group_number": "62923",
+    "referring_provider": "Odette Fairweather, DO",
+    "npi": "1192685849",
+    "referring_fax": "(740) 555-0141",
+    "date_sent": "2026-11-18",
+    "urgency": "Urgent"
+   },
+   "reason": "Evaluation of heart palpitations",
+   "planted": [
+    {
+     "kind": "office_phone",
+     "field": "phone",
+     "distractor": "(740) 555-0140"
+    },
+    {
+     "kind": "lookalike",
+     "detail": "3/8",
+     "pair": "3/8",
+     "position": 0,
+     "field": "insurance_id"
+    }
+   ],
+   "set": "test"
+  },
+  {
+   "id": "R19",
+   "kind": "fax",
+   "office": "Wrenfield Family Medicine",
+   "values": {
+    "first_name": "Odalys",
+    "last_name": "Fitzwater",
+    "dob": "1966-12-03",
+    "phone": "(740) 555-0108",
+    "insurance_company": "Oakmere Health Partners",
+    "insurance_id": "XR-79282254",
+    "group_number": "620836",
+    "referring_provider": "Wren Abernathy, NP",
+    "npi": "2065228857",
+    "referring_fax": "(330) 555-0121",
+    "date_sent": "2026-10-22",
+    "urgency": "Routine"
+   },
+   "reason": "Evaluation of heart palpitations",
+   "planted": [
+    {
+     "kind": "plan_type",
+     "field": "insurance_company",
+     "distractor": "EPO"
+    },
+    {
+     "kind": "lookalike",
+     "detail": "5/6",
+     "pair": "5/6",
+     "position": 6,
+     "field": "insurance_id"
+    },
+    {
+     "kind": "fax_header",
+     "field": "date_sent",
+     "distractor": "2026-10-23"
+    }
+   ],
+   "set": "test"
+  },
+  {
+   "id": "R20",
+   "kind": "fax",
+   "office": "Ashgrove Internal Medicine",
+   "values": {
+    "first_name": "Emeka",
+    "last_name": "Holbrook",
+    "dob": "1962-08-27",
+    "phone": "(419) 555-0102",
+    "insurance_company": "Quillmoor Health Plan",
+    "insurance_id": "QV-41826380",
+    "group_number": "356912",
+    "referring_provider": "Lucan Brevard, MD",
+    "npi": "2837290918",
+    "referring_fax": "(419) 555-0131",
+    "date_sent": "2026-10-09",
+    "urgency": "unclear"
+   },
+   "reason": "Review of echocardiogram results",
+   "planted": [
+    {
+     "kind": "tick_between",
+     "detail": "Urgent/Soon",
+     "field": "urgency",
+     "boxes": [
+      "Urgent",
+      "Soon"
+     ]
+    },
+    {
+     "kind": "fax_header",
+     "field": "date_sent",
+     "distractor": "2026-10-12"
+    }
+   ],
+   "set": "test"
+  },
+  {
+   "id": "R26",
+   "kind": "hand",
+   "office": "Wrenfield Family Medicine",
+   "values": {
+    "first_name": "Lucinda",
+    "last_name": "Zimmerly",
+    "dob": "1961-05-18",
+    "phone": "(740) 555-0173",
+    "insurance_company": "Tarnwick Care Plan",
+    "insurance_id": "JN-13353182",
+    "group_number": "37494",
+    "referring_provider": "Wren Abernathy, NP",
+    "npi": "2065228857",
+    "referring_fax": "(330) 555-0121",
+    "date_sent": "2026-11-25",
+    "urgency": "Soon"
+   },
+   "reason": "Follow-up of high blood pressure",
+   "planted": [
+    {
+     "kind": "plan_type",
+     "field": "insurance_company",
+     "distractor": "Bellcourt Logistics"
+    }
+   ],
+   "set": "test"
+  },
+  {
+   "id": "R27",
+   "kind": "hand",
+   "office": "Pell Creek Family Practice",
+   "values": {
+    "first_name": "Thea",
+    "last_name": "Underhill",
+    "dob": "1956-04-17",
+    "phone": "(330) 555-0109",
+    "insurance_company": "Fenmarch Mutual Health",
+    "insurance_id": "WK-57737636",
+    "group_number": "851724",
+    "referring_provider": "Soren Kettleby, MD",
+    "npi": "1941574889",
+    "referring_fax": "(740) 555-0141",
+    "date_sent": "2026-10-24",
+    "urgency": "Soon"
+   },
+   "reason": "Second opinion on a heart rhythm finding",
+   "planted": [
+    {
+     "kind": "family_member",
+     "field": "first_name",
+     "distractor": "Emeka Underhill",
+     "relation": "parent"
+    }
+   ],
+   "set": "test"
+  },
+  {
+   "id": "R28",
+   "kind": "hand",
+   "office": "Wrenfield Family Medicine",
+   "values": {
+    "first_name": "Cyrus",
+    "last_name": "Quintero",
+    "dob": "1964-11-29",
+    "phone": "(740) 555-0191",
+    "insurance_company": "Tarnwick Care Plan",
+    "insurance_id": "JN-16621751",
+    "group_number": "839973",
+    "referring_provider": "Wren Abernathy, NP",
+    "npi": "2065228857",
+    "referring_fax": "(330) 555-0121",
+    "date_sent": "2026-10-11",
+    "urgency": "Routine"
+   },
+   "reason": "Second opinion on a heart rhythm finding",
+   "planted": [
+    {
+     "kind": "lookalike",
+     "detail": "1/7",
+     "pair": "1/7",
+     "position": 7,
+     "field": "insurance_id"
+    }
+   ],
+   "set": "test"
+  },
+  {
+   "id": "R29",
+   "kind": "hand",
+   "office": "Ashgrove Internal Medicine",
+   "values": {
+    "first_name": "Noreen",
+    "last_name": "Iverson",
+    "dob": "1966-09-24",
+    "phone": "(330) 555-0142",
+    "insurance_company": "Tarnwick Care Plan",
+    "insurance_id": "JN-88147143",
+    "group_number": "271986",
+    "referring_provider": "Lucan Brevard, MD",
+    "npi": "2837290918",
+    "referring_fax": "(419) 555-0131",
+    "date_sent": "2026-11-17",
+    "urgency": "Routine"
+   },
+   "reason": "Evaluation of heart palpitations",
+   "planted": [
+    {
+     "kind": "day_first",
+     "field": "dob",
+     "printed": "24/09/1966"
+    }
+   ],
+   "set": "test"
+  },
+  {
+   "id": "R30",
+   "kind": "hand",
+   "office": "Sallow Lane Internal Medicine",
+   "values": {
+    "first_name": "Harlan",
+    "last_name": "Okafor-Lyle",
+    "dob": "1942-02-08",
+    "phone": "(330) 555-0197",
+    "insurance_company": "Oakmere Health Partners",
+    "insurance_id": "XR-43152368",
+    "group_number": "925973",
+    "referring_provider": "Casimir Holloway, MD",
+    "npi": "1641650661",
+    "referring_fax": "(330) 555-0151",
+    "date_sent": "2026-11-01",
+    "urgency": "Routine"
+   },
+   "reason": "Follow-up after a stress test",
+   "planted": [
+    {
+     "kind": "office_phone",
+     "field": "phone",
+     "distractor": "(330) 555-0150"
+    }
+   ],
+   "set": "test"
+  }
+ ]
+}

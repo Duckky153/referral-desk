@@ -1,0 +1,71 @@
+{
+ "id": "P05",
+ "answer": {
+  "last_name": {
+   "value": "Lindqvist",
+   "rating": 99,
+   "seen": "Patient last name Lindqvist"
+  },
+  "first_name": {
+   "value": "Terrence",
+   "rating": 99,
+   "seen": "First name Terrence"
+  },
+  "dob": {
+   "value": "1953-06-12",
+   "rating": 98,
+   "seen": "Date of birth 06/12/1953"
+  },
+  "urgency": {
+   "value": "Soon",
+   "rating": 99,
+   "seen": "X checked next to Soon"
+  },
+  "insurance_id": {
+   "value": "JN-23469505",
+   "rating": 96,
+   "seen": "Member ID JN-23469505"
+  },
+  "insurance_company": {
+   "value": "Tarnwick Care Plan",
+   "rating": 98,
+   "seen": "Insurance company Tarnwick Care Plan"
+  },
+  "referring_fax": {
+   "value": "(330) 555-0121",
+   "rating": 99,
+   "seen": "Office fax (330) 555-0121"
+  },
+  "phone": {
+   "value": "(740) 555-0182",
+   "rating": 99,
+   "seen": "Patient phone (740) 555-0182"
+  },
+  "group_number": {
+   "value": "884020",
+   "rating": 98,
+   "seen": "Group # 884020"
+  },
+  "npi": {
+   "value": "2065228857",
+   "rating": 98,
+   "seen": "NPI 2065228857"
+  },
+  "referring_provider": {
+   "value": "Wren Abernathy, NP",
+   "rating": 98,
+   "seen": "Referring provider Wren Abernathy, NP"
+  },
+  "date_sent": {
+   "value": "2026-10-26",
+   "rating": 98,
+   "seen": "Date 10/26/2026"
+  }
+ },
+ "attempts": 1,
+ "model": "claude-sonnet-5-5",
+ "prompt_sha": "44a95940216bdfe9a3fafc87bf7f6c5fade42eeca2f9a335e83bbfe2f99a8285",
+ "page_sha": "311ec73ee1ab1034bf4d05e688f862830c43383e31064029c7a3c8974a77552f",
+ "record_sha": "2ce16c18d3ee6308ed7118c2f3637f39d8ace7524f1c6bcce2c0da28e3a69b10",
+ "notional_usd": 0.01985
+}

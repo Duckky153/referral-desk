@@ -1,0 +1,30 @@
+{
+ "practice_candidates": [
+  "Tamsen Ridge Cardiology",
+  "Corvale Cardiology",
+  "Harbor Point Cardiology"
+ ],
+ "town": "Tamsen Ridge, OH",
+ "offices": [
+  "Wrenfield Family Medicine",
+  "Ashgrove Internal Medicine",
+  "Pell Creek Family Practice",
+  "Sallow Lane Internal Medicine"
+ ],
+ "insurers": [
+  "Quillmoor Health Plan",
+  "Fenmarch Mutual Health",
+  "Tarnwick Care Plan",
+  "Oakmere Health Partners"
+ ],
+ "providers": [
+  "Imogen Thackery",
+  "Lucan Brevard",
+  "Odette Fairweather",
+  "Casimir Holloway",
+  "Wren Abernathy",
+  "Soren Kettleby",
+  "Marisol Quennell",
+  "Anders Lowery"
+ ]
+}

@@ -1,0 +1,133 @@
+{
+ "checked": "2026-11-30",
+ "source": "NPPES registry API v2.1 (exact match)",
+ "people": [
+  {
+   "name": "Imogen Thackery",
+   "exact_matches": 0
+  },
+  {
+   "name": "Lucan Brevard",
+   "exact_matches": 0
+  },
+  {
+   "name": "Odette Fairweather",
+   "exact_matches": 0
+  },
+  {
+   "name": "Casimir Holloway",
+   "exact_matches": 0
+  },
+  {
+   "name": "Wren Abernathy",
+   "exact_matches": 0
+  },
+  {
+   "name": "Soren Kettleby",
+   "exact_matches": 0
+  },
+  {
+   "name": "Marisol Quennell",
+   "exact_matches": 0
+  },
+  {
+   "name": "Anders Lowery",
+   "exact_matches": 0
+  }
+ ],
+ "orgs": [
+  {
+   "name": "Tamsen Ridge Cardiology",
+   "exact_matches": 0,
+   "partial_results": 0
+  },
+  {
+   "name": "Corvale Cardiology",
+   "exact_matches": 0,
+   "partial_results": 0
+  },
+  {
+   "name": "Harbor Point Cardiology",
+   "exact_matches": 0,
+   "partial_results": 0
+  },
+  {
+   "name": "Wrenfield Family Medicine",
+   "exact_matches": 0,
+   "partial_results": 0
+  },
+  {
+   "name": "Ashgrove Internal Medicine",
+   "exact_matches": 0,
+   "partial_results": 0
+  },
+  {
+   "name": "Pell Creek Family Practice",
+   "exact_matches": 0,
+   "partial_results": 0
+  },
+  {
+   "name": "Sallow Lane Internal Medicine",
+   "exact_matches": 0,
+   "partial_results": 0
+  },
+  {
+   "name": "Quillmoor Health Plan",
+   "exact_matches": 0,
+   "partial_results": 0
+  },
+  {
+   "name": "Fenmarch Mutual Health",
+   "exact_matches": 0,
+   "partial_results": 0
+  },
+  {
+   "name": "Tarnwick Care Plan",
+   "exact_matches": 0,
+   "partial_results": 0
+  },
+  {
+   "name": "Oakmere Health Partners",
+   "exact_matches": 0,
+   "partial_results": 0
+  }
+ ],
+ "web": [
+  {
+   "name": "Quillmoor Health Plan",
+   "query": "\"Quillmoor Health Plan\"",
+   "date": "2026-11-30",
+   "result": "no match"
+  },
+  {
+   "name": "Fenmarch Mutual Health",
+   "query": "\"Fenmarch Mutual Health\"",
+   "date": "2026-11-30",
+   "result": "no match"
+  },
+  {
+   "name": "Tarnwick Care Plan",
+   "query": "\"Tarnwick\" health plan OR insurance",
+   "date": "2026-11-30",
+   "result": "no match"
+  },
+  {
+   "name": "Oakmere Health Partners",
+   "query": "\"Oakmere Health Partners\"",
+   "date": "2026-11-30",
+   "result": "no match"
+  },
+  {
+   "name": "Thistledown Care Plan",
+   "query": "\"Thistledown Care Plan\"",
+   "date": "2026-11-30",
+   "result": "not used: a real home-care provider shares the first word"
+  },
+  {
+   "name": "Corrowell Care Plan",
+   "query": "\"Corrowell Care Plan\" OR \"Corrowell Health\"",
+   "date": "2026-11-30",
+   "result": "not used: close to a real care-coordination company's name"
+  }
+ ]
+}

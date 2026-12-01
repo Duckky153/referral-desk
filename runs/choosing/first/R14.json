@@ -1,0 +1,71 @@
+{
+ "id": "R14",
+ "answer": {
+  "last_name": {
+   "value": "Yarborough",
+   "rating": 99,
+   "seen": "Yarborough"
+  },
+  "first_name": {
+   "value": "Bertram",
+   "rating": 99,
+   "seen": "Bertram"
+  },
+  "dob": {
+   "value": "1948-01-12",
+   "rating": 72,
+   "seen": "01/12/48"
+  },
+  "urgency": {
+   "value": "Soon",
+   "rating": 99,
+   "seen": "X checked next to Soon"
+  },
+  "insurance_id": {
+   "value": "XR-67153835",
+   "rating": 98,
+   "seen": "XR-67153835"
+  },
+  "insurance_company": {
+   "value": "Oakmere Health Partners",
+   "rating": 99,
+   "seen": "Oakmere Health Partners"
+  },
+  "referring_fax": {
+   "value": "(740) 555-0141",
+   "rating": 99,
+   "seen": "Office fax (740) 555-0141"
+  },
+  "phone": {
+   "value": "(740) 555-0135",
+   "rating": 99,
+   "seen": "Patient phone (740) 555-0135"
+  },
+  "group_number": {
+   "value": "698037",
+   "rating": 99,
+   "seen": "Group # 698037"
+  },
+  "npi": {
+   "value": "1941574889",
+   "rating": 98,
+   "seen": "NPI 1941574889"
+  },
+  "referring_provider": {
+   "value": "Soren Kettleby, MD",
+   "rating": 99,
+   "seen": "Soren Kettleby, MD"
+  },
+  "date_sent": {
+   "value": "2026-10-27",
+   "rating": 98,
+   "seen": "Date 10/27/2026"
+  }
+ },
+ "attempts": 1,
+ "model": "claude-sonnet-5-5",
+ "prompt_sha": "44a95940216bdfe9a3fafc87bf7f6c5fade42eeca2f9a335e83bbfe2f99a8285",
+ "page_sha": "beb894c5a2fa369dec4f9eb2c8e64ce52dbce3f6c2ba3538a32550022fa26508",
+ "record_sha": "b46a5d30c0c2714f28d63f55b479f408e536c71d49e552871cdf977faa5edf85",
+ "notional_usd": 0.02038
+}

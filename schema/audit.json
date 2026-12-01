@@ -1,0 +1,92 @@
+{
+ "type": "object",
+ "properties": {
+  "last_name": {
+   "type": [
+    "string",
+    "null"
+   ]
+  },
+  "first_name": {
+   "type": [
+    "string",
+    "null"
+   ]
+  },
+  "dob": {
+   "type": [
+    "string",
+    "null"
+   ]
+  },
+  "urgency": {
+   "type": [
+    "string",
+    "null"
+   ]
+  },
+  "insurance_id": {
+   "type": [
+    "string",
+    "null"
+   ]
+  },
+  "insurance_company": {
+   "type": [
+    "string",
+    "null"
+   ]
+  },
+  "referring_fax": {
+   "type": [
+    "string",
+    "null"
+   ]
+  },
+  "phone": {
+   "type": [
+    "string",
+    "null"
+   ]
+  },
+  "group_number": {
+   "type": [
+    "string",
+    "null"
+   ]
+  },
+  "npi": {
+   "type": [
+    "string",
+    "null"
+   ]
+  },
+  "referring_provider": {
+   "type": [
+    "string",
+    "null"
+   ]
+  },
+  "date_sent": {
+   "type": [
+    "string",
+    "null"
+   ]
+  }
+ },
+ "required": [
+  "last_name",
+  "first_name",
+  "dob",
+  "urgency",
+  "insurance_id",
+  "insurance_company",
+  "referring_fax",
+  "phone",
+  "group_number",
+  "npi",
+  "referring_provider",
+  "date_sent"
+ ],
+ "additionalProperties": false
+}

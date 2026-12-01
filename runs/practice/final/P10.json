@@ -1,0 +1,71 @@
+{
+ "id": "P10",
+ "answer": {
+  "last_name": {
+   "value": "Ellsworth",
+   "rating": 99,
+   "seen": "Ellsworth"
+  },
+  "first_name": {
+   "value": "Priscilla",
+   "rating": 99,
+   "seen": "Priscilla"
+  },
+  "dob": {
+   "value": "1996-04-21",
+   "rating": 98,
+   "seen": "04/21/1996"
+  },
+  "urgency": {
+   "value": "Routine",
+   "rating": 99,
+   "seen": "[X] Routine"
+  },
+  "insurance_id": {
+   "value": "JN-62027023",
+   "rating": 93,
+   "seen": "JN-62027023"
+  },
+  "insurance_company": {
+   "value": "Tarnwick Care Plan",
+   "rating": 97,
+   "seen": "Tarnwick Care Plan"
+  },
+  "referring_fax": {
+   "value": "(330) 555-0121",
+   "rating": 97,
+   "seen": "Office fax (330) 555-0121"
+  },
+  "phone": {
+   "value": "(330) 555-0190",
+   "rating": 97,
+   "seen": "Patient phone (330) 555-0190"
+  },
+  "group_number": {
+   "value": "197157",
+   "rating": 95,
+   "seen": "Group # 197157"
+  },
+  "npi": {
+   "value": "1124743865",
+   "rating": 95,
+   "seen": "NPI 1124743865"
+  },
+  "referring_provider": {
+   "value": "Imogen Thackery, MD",
+   "rating": 98,
+   "seen": "Imogen Thackery, MD"
+  },
+  "date_sent": {
+   "value": "2026-11-06",
+   "rating": 97,
+   "seen": "Date 11/06/2026"
+  }
+ },
+ "attempts": 1,
+ "model": "claude-sonnet-5-5",
+ "prompt_sha": "44a95940216bdfe9a3fafc87bf7f6c5fade42eeca2f9a335e83bbfe2f99a8285",
+ "page_sha": "839115c32e99bcfba9657807fa1911633d6266e08a5136d835059ecc2f1713d1",
+ "record_sha": "b63ca7fc2c2a193ab0a895355819e47d86421d81b3d7c32dc71e2f164d1011cf",
+ "notional_usd": 0.02641
+}

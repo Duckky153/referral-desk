@@ -1,0 +1,70 @@
+{
+ "id": "R27",
+ "answer": {
+  "last_name": {
+   "value": "Underhill",
+   "rating": 99,
+   "seen": "Underhill"
+  },
+  "first_name": {
+   "value": "Thea",
+   "rating": 99,
+   "seen": "Thea"
+  },
+  "dob": {
+   "value": "1956-04-17",
+   "rating": 98,
+   "seen": "04/17/1956"
+  },
+  "urgency": {
+   "value": "Soon",
+   "rating": 98,
+   "seen": "Soon box marked with X"
+  },
+  "insurance_id": {
+   "value": "WK-57737636",
+   "rating": 93,
+   "seen": "WK-57737636"
+  },
+  "insurance_company": {
+   "value": "Fenmarch Mutual Health",
+   "rating": 99,
+   "seen": "Fenmarch Mutual Health"
+  },
+  "referring_fax": {
+   "value": "(740) 555-0141",
+   "rating": 96,
+   "seen": "(740) 555-0141"
+  },
+  "phone": {
+   "value": "(330) 555-0109",
+   "rating": 98,
+   "seen": "(330) 555-0109"
+  },
+  "group_number": {
+   "value": "851724",
+   "rating": 95,
+   "seen": "851724"
+  },
+  "npi": {
+   "value": "1941574889",
+   "rating": 94,
+   "seen": "1941574889"
+  },
+  "referring_provider": {
+   "value": "Soren Kettleby, MD",
+   "rating": 98,
+   "seen": "Soren Kettleby, MD"
+  },
+  "date_sent": {
+   "value": "2026-10-24",
+   "rating": 98,
+   "seen": "10/24/2026"
+  }
+ },
+ "attempts": 1,
+ "prompt_sha": "44a95940216bdfe9a3fafc87bf7f6c5fade42eeca2f9a335e83bbfe2f99a8285",
+ "page_sha": "06042e0fd68be6ea9bda58e42399931a26ff565c18ff0d86f9515e8cb30a34a5",
+ "record_sha": "c9e6ab1c31c9fe870477195cea5e4692c3580a30b90a0f38690b9b1b81a1bf68",
+ "notional_usd": 0.02593
+}

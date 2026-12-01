@@ -1,0 +1,71 @@
+{
+ "id": "P07",
+ "answer": {
+  "last_name": {
+   "value": "Nakashima",
+   "rating": 99,
+   "seen": "Patient last name Nakashima"
+  },
+  "first_name": {
+   "value": "Juniper",
+   "rating": 99,
+   "seen": "First name Juniper"
+  },
+  "dob": {
+   "value": "1975-05-05",
+   "rating": 88,
+   "seen": "Date of birth 05/05/75"
+  },
+  "urgency": {
+   "value": "Soon",
+   "rating": 99,
+   "seen": "[X] Soon checked"
+  },
+  "insurance_id": {
+   "value": "XR-22391888",
+   "rating": 98,
+   "seen": "Member ID XR-22391888"
+  },
+  "insurance_company": {
+   "value": "Oakmere Health Partners",
+   "rating": 99,
+   "seen": "Insurance company Oakmere Health Partners"
+  },
+  "referring_fax": {
+   "value": "(740) 555-0141",
+   "rating": 99,
+   "seen": "Office fax (740) 555-0141"
+  },
+  "phone": {
+   "value": "(419) 555-0104",
+   "rating": 99,
+   "seen": "Patient phone (419) 555-0104"
+  },
+  "group_number": {
+   "value": "293921",
+   "rating": 99,
+   "seen": "Group # 293921"
+  },
+  "npi": {
+   "value": "1192685849",
+   "rating": 98,
+   "seen": "NPI 1192685849"
+  },
+  "referring_provider": {
+   "value": "Odette Fairweather, DO",
+   "rating": 99,
+   "seen": "Referring provider Odette Fairweather, DO"
+  },
+  "date_sent": {
+   "value": "2026-11-12",
+   "rating": 93,
+   "seen": "Date 11/12/2026"
+  }
+ },
+ "attempts": 1,
+ "model": "claude-sonnet-5-5",
+ "prompt_sha": "44a95940216bdfe9a3fafc87bf7f6c5fade42eeca2f9a335e83bbfe2f99a8285",
+ "page_sha": "55efdffc5a0a6aad881c686bfafa73a8f5ebc2377891e61e460f83efa647c4f4",
+ "record_sha": "40e3ea175c5414e2a08697c12a67d82a18419a598b768dc05e8878512caf45c4",
+ "notional_usd": 0.02062
+}

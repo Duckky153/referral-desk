@@ -1,0 +1,2832 @@
+{
+ "R06": {
+  "boxes": {
+   "referring_fax": [
+    358.0,
+    198,
+    493.0,
+    219
+   ],
+   "date_sent": [
+    110,
+    277,
+    259,
+    299
+   ],
+   "first_name": [
+    390,
+    533,
+    474,
+    549
+   ],
+   "last_name": [
+    488.0,
+    533,
+    614.0,
+    549
+   ],
+   "dob": [
+    390,
+    575,
+    614,
+    594
+   ],
+   "phone": [
+    390,
+    612,
+    586,
+    634
+   ],
+   "insurance_company": [
+    390,
+    654,
+    712,
+    669
+   ],
+   "insurance_id": [
+    390,
+    695,
+    544,
+    709
+   ],
+   "group_number": [
+    390,
+    735,
+    474,
+    749
+   ],
+   "urgency": [
+    110,
+    891,
+    290,
+    913
+   ],
+   "referring_provider": [
+    110,
+    1035,
+    339,
+    1057
+   ],
+   "npi": [
+    151.0,
+    1070,
+    261.0,
+    1088
+   ]
+  },
+  "frames": {},
+  "ubox": {},
+  "marks": [],
+  "printed": {},
+  "stroke": null,
+  "glyph": null,
+  "strings": [
+   "Pell Creek Family Practice",
+   "9 Pell Creek Lane, Tamsen Ridge, OH 44991",
+   "Phone (740) 555-0140   Fax (740) 555-0141",
+   "October 3, 2026",
+   "Marisol Quennell, MD",
+   "Tamsen Ridge Cardiology",
+   "410 Larkspur Avenue, Suite 200",
+   "Tamsen Ridge, OH 44991",
+   "Re: Referral for cardiology consultation",
+   "Patient:",
+   "Annika Delacroix",
+   "Date of birth:",
+   "January 30, 1972",
+   "Patient phone:",
+   "(419) 555-0125",
+   "Insurance:",
+   "Oakmere Health Partners",
+   "Member ID:",
+   "XR-63091940",
+   "Group:",
+   "697182",
+   "A new referral from family medicine, for Annika Delacroix: Evaluation of a heart murmur heard on exam.",
+   "Insurance details are in the block above, and records can come from the office on request.",
+   "Urgency: Routine.",
+   "Sincerely,",
+   "Odette Fairweather, DO",
+   "NPI 1192685849",
+   "Pell Creek Family Practice"
+  ]
+ },
+ "R07": {
+  "boxes": {
+   "referring_fax": [
+    358.0,
+    198,
+    493.0,
+    219
+   ],
+   "date_sent": [
+    110,
+    277,
+    297,
+    299
+   ],
+   "first_name": [
+    390,
+    535,
+    474,
+    549
+   ],
+   "last_name": [
+    488.0,
+    533,
+    614.0,
+    554
+   ],
+   "dob": [
+    390,
+    574,
+    642,
+    594
+   ],
+   "phone": [
+    390,
+    612,
+    586,
+    634
+   ],
+   "insurance_company": [
+    390,
+    654,
+    712,
+    669
+   ],
+   "insurance_id": [
+    390,
+    695,
+    544,
+    709
+   ],
+   "group_number": [
+    390,
+    735,
+    474,
+    749
+   ],
+   "urgency": null,
+   "referring_provider": [
+    110,
+    985,
+    339,
+    1007
+   ],
+   "npi": [
+    151.0,
+    1020,
+    261.0,
+    1038
+   ]
+  },
+  "frames": {},
+  "ubox": {},
+  "marks": [],
+  "printed": {},
+  "stroke": null,
+  "glyph": null,
+  "strings": [
+   "Pell Creek Family Practice",
+   "9 Pell Creek Lane, Tamsen Ridge, OH 44991",
+   "Phone (740) 555-0140   Fax (740) 555-0141",
+   "November 25, 2026",
+   "Marisol Quennell, MD",
+   "Tamsen Ridge Cardiology",
+   "410 Larkspur Avenue, Suite 200",
+   "Tamsen Ridge, OH 44991",
+   "Re: Referral for cardiology consultation",
+   "Patient:",
+   "Yvette Brightman",
+   "Date of birth:",
+   "September 10, 1956",
+   "Patient phone:",
+   "(419) 555-0123",
+   "Insurance:",
+   "Oakmere Health Partners",
+   "Member ID:",
+   "XR-47886865",
+   "Group:",
+   "640473",
+   "The family medicine office is referring the patient for specialist input. Reason on file: Management of high",
+   "cholesterol. A consult note returned to the office will be appreciated.",
+   "Sincerely,",
+   "Odette Fairweather, DO",
+   "NPI 1192685849",
+   "Pell Creek Family Practice"
+  ]
+ },
+ "R08": {
+  "boxes": {
+   "referring_fax": [
+    358.0,
+    198,
+    493.0,
+    219
+   ],
+   "date_sent": [
+    110,
+    277,
+    297,
+    299
+   ],
+   "first_name": [
+    390,
+    534,
+    488,
+    549
+   ],
+   "last_name": [
+    502.0,
+    534,
+    628.0,
+    549
+   ],
+   "dob": [
+    390,
+    574,
+    586,
+    592
+   ],
+   "phone": [
+    390,
+    612,
+    586,
+    634
+   ],
+   "insurance_company": [
+    390,
+    654,
+    712,
+    669
+   ],
+   "insurance_id": [
+    390,
+    695,
+    544,
+    709
+   ],
+   "group_number": [
+    390,
+    735,
+    474,
+    749
+   ],
+   "urgency": [
+    110,
+    931,
+    290,
+    953
+   ],
+   "referring_provider": [
+    110,
+    1075,
+    332,
+    1099
+   ],
+   "npi": [
+    151.0,
+    1110,
+    261.0,
+    1127
+   ]
+  },
+  "frames": {},
+  "ubox": {},
+  "marks": [],
+  "printed": {
+   "family_member": "Dolores Halvorsen"
+  },
+  "stroke": null,
+  "glyph": null,
+  "strings": [
+   "Sallow Lane Internal Medicine",
+   "300 Sallow Lane, Tamsen Ridge, OH 44991",
+   "Phone (330) 555-0150   Fax (330) 555-0151",
+   "November 18, 2026",
+   "Marisol Quennell, MD",
+   "Tamsen Ridge Cardiology",
+   "410 Larkspur Avenue, Suite 200",
+   "Tamsen Ridge, OH 44991",
+   "Re: Referral for cardiology consultation",
+   "Patient:",
+   "Desmond Halvorsen",
+   "Date of birth:",
+   "March 14, 1945",
+   "Patient phone:",
+   "(330) 555-0177",
+   "Insurance:",
+   "Oakmere Health Partners",
+   "Member ID:",
+   "XR-95723280",
+   "Group:",
+   "341057",
+   "Subscriber:",
+   "Dolores Halvorsen (spouse)",
+   "Evaluation of ankle swelling is requested for Desmond Halvorsen. The practice will find demographics and",
+   "insurance details above. Thanks for taking on the referral.",
+   "Urgency: Routine.",
+   "Sincerely,",
+   "Casimir Holloway, MD",
+   "NPI 1641650661",
+   "Sallow Lane Internal Medicine"
+  ]
+ },
+ "R09": {
+  "boxes": {
+   "referring_fax": [
+    358.0,
+    198,
+    493.0,
+    219
+   ],
+   "date_sent": [
+    110,
+    277,
+    297,
+    299
+   ],
+   "first_name": [
+    390,
+    533,
+    474,
+    549
+   ],
+   "last_name": [
+    488.0,
+    534,
+    614.0,
+    554
+   ],
+   "dob": [
+    390,
+    574,
+    614,
+    592
+   ],
+   "phone": [
+    390,
+    612,
+    586,
+    634
+   ],
+   "insurance_company": [
+    390,
+    654,
+    698,
+    669
+   ],
+   "insurance_id": [
+    389,
+    695,
+    544,
+    709
+   ],
+   "group_number": [
+    390,
+    735,
+    474,
+    749
+   ],
+   "urgency": [
+    110,
+    891,
+    290,
+    913
+   ],
+   "referring_provider": [
+    110,
+    1035,
+    298,
+    1057
+   ],
+   "npi": [
+    151.0,
+    1071,
+    261.0,
+    1088
+   ]
+  },
+  "frames": {},
+  "ubox": {},
+  "marks": [],
+  "printed": {},
+  "stroke": null,
+  "glyph": null,
+  "strings": [
+   "Ashgrove Internal Medicine",
+   "1875 Ashgrove Road, Tamsen Ridge, OH 44991",
+   "Phone (419) 555-0130   Fax (419) 555-0131",
+   "November 13, 2026",
+   "Anders Lowery, MD",
+   "Tamsen Ridge Cardiology",
+   "410 Larkspur Avenue, Suite 200",
+   "Tamsen Ridge, OH 44991",
+   "Re: Referral for cardiology consultation",
+   "Patient:",
+   "Gideon Ingersoll",
+   "Date of birth:",
+   "October 26, 1980",
+   "Patient phone:",
+   "(740) 555-0176",
+   "Insurance:",
+   "Fenmarch Mutual Health",
+   "Member ID:",
+   "WK-61215702",
+   "Group:",
+   "332459",
+   "The patient is being sent to the practice by family medicine. Service sought: Evaluation of heart",
+   "palpitations. Questions can be directed to the office.",
+   "Urgency: Routine.",
+   "Sincerely,",
+   "Lucan Brevard, MD",
+   "NPI 2837290918",
+   "Ashgrove Internal Medicine"
+  ]
+ },
+ "R10": {
+  "boxes": {
+   "referring_fax": [
+    358.0,
+    198,
+    493.0,
+    219
+   ],
+   "date_sent": [
+    110,
+    277,
+    259,
+    299
+   ],
+   "first_name": [
+    390,
+    533,
+    488,
+    549
+   ],
+   "last_name": [
+    502.0,
+    533,
+    614.0,
+    554
+   ],
+   "dob": [
+    390,
+    573,
+    572,
+    594
+   ],
+   "phone": [
+    390,
+    652,
+    586,
+    674
+   ],
+   "insurance_company": [
+    390,
+    694,
+    712,
+    709
+   ],
+   "insurance_id": [
+    390,
+    735,
+    544,
+    749
+   ],
+   "group_number": [
+    390,
+    775,
+    474,
+    789
+   ],
+   "urgency": [
+    110,
+    931,
+    280,
+    953
+   ],
+   "referring_provider": [
+    110,
+    1075,
+    339,
+    1097
+   ],
+   "npi": [
+    151.0,
+    1110,
+    261.0,
+    1128
+   ]
+  },
+  "frames": {},
+  "ubox": {},
+  "marks": [],
+  "printed": {
+   "office_phone": "(740) 555-0140"
+  },
+  "stroke": null,
+  "glyph": null,
+  "strings": [
+   "Pell Creek Family Practice",
+   "9 Pell Creek Lane, Tamsen Ridge, OH 44991",
+   "Phone (740) 555-0140   Fax (740) 555-0141",
+   "October 8, 2026",
+   "Marisol Quennell, MD",
+   "Tamsen Ridge Cardiology",
+   "410 Larkspur Avenue, Suite 200",
+   "Tamsen Ridge, OH 44991",
+   "Re: Referral for cardiology consultation",
+   "Patient:",
+   "Ezekiel Corrigan",
+   "Date of birth:",
+   "April 2, 1955",
+   "Office phone:",
+   "(740) 555-0140",
+   "Patient phone:",
+   "(330) 555-0186",
+   "Insurance:",
+   "Oakmere Health Partners",
+   "Member ID:",
+   "XR-24349243",
+   "Group:",
+   "130306",
+   "Seeking the practice's input on care for Ezekiel Corrigan: Follow-up after a stress test. The office can supply",
+   "further records as wanted.",
+   "Urgency: Urgent.",
+   "Sincerely,",
+   "Odette Fairweather, DO",
+   "NPI 1192685849",
+   "Pell Creek Family Practice"
+  ]
+ },
+ "R16": {
+  "boxes": {
+   "last_name": [
+    107.7,
+    497.6,
+    251.9,
+    516.4
+   ],
+   "first_name": [
+    472.7,
+    502.0,
+    600.8,
+    520.5
+   ],
+   "dob": [
+    837.6,
+    505.4,
+    965.8,
+    529.9
+   ],
+   "phone": [
+    106.5,
+    592.6,
+    330.7,
+    618.3
+   ],
+   "insurance_company": [
+    105.4,
+    689.6,
+    473.6,
+    711.0
+   ],
+   "insurance_id": [
+    597.3,
+    697.5,
+    773.5,
+    714.6
+   ],
+   "group_number": [
+    958.3,
+    701.8,
+    1054.5,
+    718.0
+   ],
+   "referring_provider": [
+    103.2,
+    865.6,
+    423.5,
+    891.4
+   ],
+   "npi": [
+    595.2,
+    873.5,
+    755.4,
+    890.4
+   ],
+   "referring_fax": [
+    956.2,
+    874.8,
+    1152.4,
+    899.2
+   ],
+   "urgency": [
+    105.7,
+    1063.7,
+    807.1,
+    1188.0
+   ],
+   "date_sent": [
+    830.6,
+    1085.3,
+    990.9,
+    1110.2
+   ]
+  },
+  "frames": {
+   "last_name": [
+    93.3,
+    453.5,
+    459.4,
+    553.8
+   ],
+   "first_name": [
+    458.2,
+    457.8,
+    824.4,
+    558.2
+   ],
+   "dob": [
+    823.2,
+    462.2,
+    1189.3,
+    562.6
+   ],
+   "phone": [
+    92.1,
+    549.5,
+    458.2,
+    649.8
+   ],
+   "insurance_company": [
+    91.0,
+    645.5,
+    584.1,
+    747.3
+   ],
+   "insurance_id": [
+    582.9,
+    651.3,
+    945.0,
+    751.7
+   ],
+   "group_number": [
+    943.9,
+    655.7,
+    1187.0,
+    754.6
+   ],
+   "referring_provider": [
+    88.9,
+    821.4,
+    582.0,
+    923.3
+   ],
+   "npi": [
+    580.8,
+    827.3,
+    942.9,
+    927.6
+   ],
+   "referring_fax": [
+    941.8,
+    831.7,
+    1184.9,
+    930.5
+   ],
+   "urgency": [
+    85.6,
+    1027.4,
+    817.5,
+    1196.2
+   ],
+   "date_sent": [
+    815.6,
+    1036.2,
+    1182.5,
+    1200.5
+   ]
+  },
+  "ubox": {
+   "Urgent": [
+    116.7,
+    1073.8,
+    143.0,
+    1100.1
+   ],
+   "Soon": [
+    116.3,
+    1107.8,
+    142.6,
+    1134.1
+   ],
+   "Routine": [
+    115.9,
+    1141.8,
+    142.2,
+    1168.1
+   ]
+  },
+  "marks": [
+   "Routine"
+  ],
+  "printed": {
+   "fax_header": "OCT 08 2026",
+   "two_digit_year": "03/31/46"
+  },
+  "stroke": null,
+  "glyph": null,
+  "strings": [
+   "OCT 08 2026 16:38   FROM: (330) 555-0151   TO: (330) 555-0111   P. 1/1",
+   "FAX",
+   "From: Sallow Lane Internal Medicine",
+   "Fax: (330) 555-0151",
+   "To: Tamsen Ridge Cardiology",
+   "Fax: (330) 555-0111",
+   "Date: 10/05/2026",
+   "Pages: 1",
+   "REFERRAL REQUEST",
+   "To: Tamsen Ridge Cardiology  \u00b7  Cardiology",
+   "Patient last name",
+   "Jablonski",
+   "First name",
+   "Francine",
+   "Date of birth",
+   "03/31/46",
+   "Patient phone",
+   "(740) 555-0171",
+   "Preferred language",
+   "English",
+   "Insurance company",
+   "Oakmere Health Partners",
+   "Member ID",
+   "XR-25453922",
+   "Group #",
+   "179186",
+   "Subscriber, if not the patient (name and relationship)",
+   "Referring provider",
+   "Casimir Holloway, MD",
+   "NPI",
+   "1641650661",
+   "Office fax",
+   "(330) 555-0151",
+   "Reason for referral",
+   "Evaluation of heart palpitations",
+   "Urgency",
+   "Urgent",
+   "Soon",
+   "Routine",
+   "Date",
+   "10/05/2026",
+   "Signature"
+  ]
+ },
+ "R17": {
+  "boxes": {
+   "last_name": [
+    100.6,
+    510.4,
+    228.7,
+    526.8
+   ],
+   "first_name": [
+    465.5,
+    504.8,
+    561.7,
+    522.8
+   ],
+   "dob": [
+    830.5,
+    499.2,
+    990.7,
+    523.9
+   ],
+   "phone": [
+    101.6,
+    602.4,
+    325.8,
+    627.8
+   ],
+   "insurance_company": [
+    102.6,
+    698.1,
+    438.8,
+    722.8
+   ],
+   "insurance_id": [
+    594.6,
+    696.6,
+    770.8,
+    717.5
+   ],
+   "group_number": [
+    955.6,
+    693.5,
+    1051.8,
+    709.6
+   ],
+   "referring_provider": [
+    104.5,
+    874.8,
+    376.8,
+    898.8
+   ],
+   "npi": [
+    596.5,
+    872.7,
+    756.7,
+    889.4
+   ],
+   "referring_fax": [
+    957.5,
+    865.4,
+    1153.7,
+    889.5
+   ],
+   "urgency": [
+    112.7,
+    1068.1,
+    813.9,
+    1191.7
+   ],
+   "date_sent": [
+    836.8,
+    1079.1,
+    997.0,
+    1103.9
+   ]
+  },
+  "frames": {
+   "last_name": [
+    86.1,
+    462.0,
+    452.1,
+    561.9
+   ],
+   "first_name": [
+    451.1,
+    458.0,
+    817.1,
+    558.0
+   ],
+   "dob": [
+    816.0,
+    454.1,
+    1182.1,
+    554.0
+   ],
+   "phone": [
+    87.1,
+    558.0,
+    453.1,
+    657.9
+   ],
+   "insurance_company": [
+    88.2,
+    652.6,
+    581.2,
+    753.9
+   ],
+   "insurance_id": [
+    580.1,
+    648.7,
+    942.1,
+    748.6
+   ],
+   "group_number": [
+    941.1,
+    646.1,
+    1184.1,
+    744.7
+   ],
+   "referring_provider": [
+    90.1,
+    828.6,
+    583.1,
+    929.9
+   ],
+   "npi": [
+    582.0,
+    824.7,
+    944.1,
+    924.6
+   ],
+   "referring_fax": [
+    943.0,
+    822.1,
+    1186.0,
+    920.7
+   ],
+   "urgency": [
+    92.3,
+    1032.0,
+    824.0,
+    1199.9
+   ],
+   "date_sent": [
+    822.2,
+    1028.1,
+    1189.0,
+    1192.0
+   ]
+  },
+  "ubox": {
+   "Urgent": [
+    122.8,
+    1085.3,
+    149.1,
+    1111.6
+   ],
+   "Soon": [
+    123.2,
+    1119.3,
+    149.4,
+    1145.6
+   ],
+   "Routine": [
+    123.5,
+    1153.3,
+    149.8,
+    1179.6
+   ]
+  },
+  "marks": [],
+  "printed": {
+   "receiver_as_sender": "(330) 555-0111"
+  },
+  "stroke": null,
+  "glyph": null,
+  "strings": [
+   "NOV 07 2026 16:21   FROM: (330) 555-0111   TO: (419) 555-0131   P. 1/1",
+   "FAX",
+   "From: Tamsen Ridge Cardiology",
+   "Fax: (330) 555-0111",
+   "To: Ashgrove Internal Medicine",
+   "Fax: (419) 555-0131",
+   "Date: 11/07/2026",
+   "Pages: 1",
+   "REFERRAL REQUEST",
+   "To: Tamsen Ridge Cardiology  \u00b7  Cardiology",
+   "Patient last name",
+   "Sorensen",
+   "First name",
+   "Ishaan",
+   "Date of birth",
+   "02/06/1956",
+   "Patient phone",
+   "(419) 555-0169",
+   "Preferred language",
+   "English",
+   "Insurance company",
+   "Quillmoor Health Plan",
+   "Member ID",
+   "QV-43063805",
+   "Group #",
+   "811727",
+   "Subscriber, if not the patient (name and relationship)",
+   "Referring provider",
+   "Lucan Brevard, MD",
+   "NPI",
+   "2837290918",
+   "Office fax",
+   "(419) 555-0131",
+   "Reason for referral",
+   "Follow-up after a stress test",
+   "Urgency",
+   "Urgent",
+   "Soon",
+   "Routine",
+   "Date",
+   "11/07/2026",
+   "Signature"
+  ]
+ },
+ "R18": {
+  "boxes": {
+   "last_name": [
+    105.8,
+    500.7,
+    266.0,
+    523.7
+   ],
+   "first_name": [
+    470.9,
+    503.0,
+    599.0,
+    520.8
+   ],
+   "dob": [
+    835.8,
+    504.2,
+    996.0,
+    528.2
+   ],
+   "phone": [
+    470.2,
+    598.0,
+    694.4,
+    622.3
+   ],
+   "insurance_company": [
+    104.7,
+    692.7,
+    472.8,
+    712.0
+   ],
+   "insurance_id": [
+    596.7,
+    697.7,
+    772.8,
+    713.8
+   ],
+   "group_number": [
+    957.7,
+    700.0,
+    1037.8,
+    715.5
+   ],
+   "referring_provider": [
+    103.6,
+    868.7,
+    455.7,
+    891.9
+   ],
+   "npi": [
+    595.6,
+    873.7,
+    755.7,
+    889.7
+   ],
+   "referring_fax": [
+    956.6,
+    873.0,
+    1152.7,
+    896.2
+   ],
+   "urgency": [
+    107.8,
+    1066.8,
+    808.5,
+    1187.1
+   ],
+   "date_sent": [
+    832.3,
+    1084.2,
+    992.4,
+    1108.2
+   ]
+  },
+  "frames": {
+   "last_name": [
+    91.7,
+    456.6,
+    457.2,
+    554.9
+   ],
+   "first_name": [
+    456.7,
+    458.9,
+    822.2,
+    557.1
+   ],
+   "dob": [
+    821.6,
+    461.1,
+    1187.2,
+    559.4
+   ],
+   "phone": [
+    456.1,
+    554.9,
+    821.6,
+    653.1
+   ],
+   "insurance_company": [
+    90.5,
+    648.6,
+    583.1,
+    747.7
+   ],
+   "insurance_id": [
+    582.5,
+    651.7,
+    944.1,
+    749.9
+   ],
+   "group_number": [
+    943.5,
+    653.9,
+    1186.1,
+    751.4
+   ],
+   "referring_provider": [
+    89.4,
+    824.6,
+    582.0,
+    923.7
+   ],
+   "npi": [
+    581.4,
+    827.7,
+    943.0,
+    925.9
+   ],
+   "referring_fax": [
+    942.4,
+    829.9,
+    1185.0,
+    927.4
+   ],
+   "urgency": [
+    87.7,
+    1030.6,
+    818.7,
+    1195.1
+   ],
+   "date_sent": [
+    817.7,
+    1035.1,
+    1183.7,
+    1197.4
+   ]
+  },
+  "ubox": {
+   "Urgent": [
+    118.3,
+    1076.8,
+    144.4,
+    1103.0
+   ],
+   "Soon": [
+    118.1,
+    1110.8,
+    144.2,
+    1137.0
+   ],
+   "Routine": [
+    117.9,
+    1144.8,
+    144.0,
+    1171.0
+   ]
+  },
+  "marks": [
+   "Urgent"
+  ],
+  "printed": {
+   "office_phone": "(740) 555-0140"
+  },
+  "stroke": {
+   "pair": "3/8",
+   "segments": [
+    [
+     645,
+     699,
+     645,
+     703
+    ],
+    [
+     645,
+     706,
+     645,
+     710
+    ]
+   ],
+   "glyph": [
+    644.7,
+    698.0,
+    660.8,
+    713.1
+   ]
+  },
+  "glyph": [
+   [
+    644.7,
+    698.0,
+    660.8,
+    713.1
+   ],
+   "3/8"
+  ],
+  "strings": [
+   "NOV 18 2026 11:14   FROM: (740) 555-0141   TO: (330) 555-0111   P. 1/1",
+   "FAX",
+   "From: Pell Creek Family Practice",
+   "Fax: (740) 555-0141",
+   "To: Tamsen Ridge Cardiology",
+   "Fax: (330) 555-0111",
+   "Date: 11/18/2026",
+   "Pages: 1",
+   "REFERRAL REQUEST",
+   "To: Tamsen Ridge Cardiology  \u00b7  Cardiology",
+   "Patient last name",
+   "Pellegrini",
+   "First name",
+   "Matthias",
+   "Date of birth",
+   "08/18/1985",
+   "Office phone",
+   "(740) 555-0140",
+   "Patient phone",
+   "(330) 555-0136",
+   "Preferred language",
+   "English",
+   "Insurance company",
+   "Oakmere Health Partners",
+   "Member ID",
+   "XR-36233839",
+   "Group #",
+   "62923",
+   "Subscriber, if not the patient (name and relationship)",
+   "Referring provider",
+   "Odette Fairweather, DO",
+   "NPI",
+   "1192685849",
+   "Office fax",
+   "(740) 555-0141",
+   "Reason for referral",
+   "Evaluation of heart palpitations",
+   "Urgency",
+   "Urgent",
+   "Soon",
+   "Routine",
+   "Date",
+   "11/18/2026",
+   "Signature"
+  ]
+ },
+ "R19": {
+  "boxes": {
+   "last_name": [
+    107.8,
+    497.4,
+    252.0,
+    516.2
+   ],
+   "first_name": [
+    472.7,
+    501.9,
+    569.0,
+    525.1
+   ],
+   "dob": [
+    837.7,
+    505.4,
+    997.9,
+    530.4
+   ],
+   "phone": [
+    106.5,
+    592.4,
+    330.8,
+    618.2
+   ],
+   "insurance_company": [
+    105.4,
+    689.4,
+    473.6,
+    711.0
+   ],
+   "insurance_id": [
+    597.4,
+    697.5,
+    773.6,
+    714.7
+   ],
+   "group_number": [
+    958.4,
+    701.9,
+    1054.5,
+    718.1
+   ],
+   "referring_provider": [
+    102.2,
+    865.4,
+    391.4,
+    891.0
+   ],
+   "npi": [
+    595.2,
+    873.5,
+    755.4,
+    890.5
+   ],
+   "referring_fax": [
+    956.1,
+    874.9,
+    1152.4,
+    899.4
+   ],
+   "urgency": [
+    105.6,
+    1063.5,
+    807.0,
+    1188.1
+   ],
+   "date_sent": [
+    830.5,
+    1085.4,
+    990.8,
+    1110.4
+   ]
+  },
+  "frames": {
+   "last_name": [
+    93.4,
+    453.3,
+    459.5,
+    553.8
+   ],
+   "first_name": [
+    458.3,
+    457.8,
+    824.5,
+    558.3
+   ],
+   "dob": [
+    823.3,
+    462.3,
+    1189.5,
+    562.8
+   ],
+   "phone": [
+    92.2,
+    549.3,
+    458.3,
+    649.8
+   ],
+   "insurance_company": [
+    91.0,
+    645.3,
+    584.1,
+    747.3
+   ],
+   "insurance_id": [
+    583.0,
+    651.3,
+    945.1,
+    751.8
+   ],
+   "group_number": [
+    943.9,
+    655.8,
+    1187.1,
+    754.8
+   ],
+   "referring_provider": [
+    88.8,
+    821.2,
+    582.0,
+    923.3
+   ],
+   "npi": [
+    580.8,
+    827.3,
+    942.9,
+    927.8
+   ],
+   "referring_fax": [
+    941.8,
+    831.8,
+    1184.9,
+    930.7
+   ],
+   "urgency": [
+    85.5,
+    1027.2,
+    817.4,
+    1196.2
+   ],
+   "date_sent": [
+    815.4,
+    1036.2,
+    1182.4,
+    1200.7
+   ]
+  },
+  "ubox": {
+   "Urgent": [
+    116.6,
+    1073.6,
+    142.9,
+    1099.9
+   ],
+   "Soon": [
+    116.2,
+    1107.6,
+    142.5,
+    1133.9
+   ],
+   "Routine": [
+    115.7,
+    1141.6,
+    142.1,
+    1167.9
+   ]
+  },
+  "marks": [
+   "Routine"
+  ],
+  "printed": {
+   "fax_header": "OCT 23 2026",
+   "plan_type": "EPO"
+  },
+  "stroke": {
+   "pair": "5/6",
+   "segments": [
+    [
+     741,
+     705,
+     741,
+     711
+    ]
+   ],
+   "glyph": [
+    741.4,
+    699.3,
+    757.6,
+    714.5
+   ]
+  },
+  "glyph": [
+   [
+    741.4,
+    699.3,
+    757.6,
+    714.5
+   ],
+   "5/6"
+  ],
+  "strings": [
+   "OCT 23 2026 16:02   FROM: (330) 555-0121   TO: (330) 555-0111   P. 1/1",
+   "FAX",
+   "From: Wrenfield Family Medicine",
+   "Fax: (330) 555-0121",
+   "To: Tamsen Ridge Cardiology",
+   "Fax: (330) 555-0111",
+   "Date: 10/22/2026",
+   "Pages: 1",
+   "REFERRAL REQUEST",
+   "To: Tamsen Ridge Cardiology  \u00b7  Cardiology",
+   "Patient last name",
+   "Fitzwater",
+   "First name",
+   "Odalys",
+   "Date of birth",
+   "12/03/1966",
+   "Patient phone",
+   "(740) 555-0108",
+   "Preferred language",
+   "English",
+   "Insurance company",
+   "Plan: EPO",
+   "Oakmere Health Partners",
+   "Member ID",
+   "XR-79282254",
+   "Group #",
+   "620836",
+   "Subscriber, if not the patient (name and relationship)",
+   "Referring provider",
+   "Wren Abernathy, NP",
+   "NPI",
+   "2065228857",
+   "Office fax",
+   "(330) 555-0121",
+   "Reason for referral",
+   "Evaluation of heart palpitations",
+   "Urgency",
+   "Urgent",
+   "Soon",
+   "Routine",
+   "Date",
+   "10/22/2026",
+   "Signature"
+  ]
+ },
+ "R20": {
+  "boxes": {
+   "last_name": [
+    103.1,
+    505.1,
+    231.2,
+    522.4
+   ],
+   "first_name": [
+    468.1,
+    504.2,
+    548.2,
+    521.5
+   ],
+   "dob": [
+    833.1,
+    502.1,
+    993.2,
+    525.5
+   ],
+   "phone": [
+    103.4,
+    599.8,
+    327.5,
+    623.4
+   ],
+   "insurance_company": [
+    103.7,
+    696.5,
+    439.7,
+    718.4
+   ],
+   "insurance_id": [
+    595.7,
+    697.6,
+    771.7,
+    717.1
+   ],
+   "group_number": [
+    956.7,
+    696.9,
+    1052.7,
+    712.1
+   ],
+   "referring_provider": [
+    104.1,
+    872.7,
+    376.2,
+    894.4
+   ],
+   "npi": [
+    596.1,
+    873.7,
+    756.2,
+    889.1
+   ],
+   "referring_fax": [
+    957.1,
+    869.6,
+    1153.2,
+    892.1
+   ],
+   "urgency": [
+    110.7,
+    1069.5,
+    811.0,
+    1187.4
+   ],
+   "date_sent": [
+    834.7,
+    1082.0,
+    994.7,
+    1105.5
+   ]
+  },
+  "frames": {
+   "last_name": [
+    89.0,
+    460.5,
+    454.3,
+    557.5
+   ],
+   "first_name": [
+    454.0,
+    459.5,
+    819.3,
+    556.5
+   ],
+   "dob": [
+    819.0,
+    458.5,
+    1184.3,
+    555.5
+   ],
+   "phone": [
+    89.3,
+    556.5,
+    454.5,
+    653.5
+   ],
+   "insurance_company": [
+    89.5,
+    652.1,
+    581.8,
+    749.5
+   ],
+   "insurance_id": [
+    581.5,
+    651.2,
+    942.8,
+    748.1
+   ],
+   "group_number": [
+    942.5,
+    650.5,
+    1184.8,
+    747.2
+   ],
+   "referring_provider": [
+    90.0,
+    828.1,
+    582.3,
+    925.5
+   ],
+   "npi": [
+    582.0,
+    827.2,
+    943.3,
+    924.1
+   ],
+   "referring_fax": [
+    943.0,
+    826.5,
+    1185.3,
+    923.2
+   ],
+   "urgency": [
+    90.6,
+    1033.5,
+    821.0,
+    1195.5
+   ],
+   "date_sent": [
+    820.6,
+    1032.5,
+    1186.0,
+    1193.5
+   ]
+  },
+  "ubox": {
+   "Urgent": [
+    120.7,
+    1081.3,
+    146.8,
+    1107.4
+   ],
+   "Soon": [
+    120.8,
+    1115.3,
+    146.8,
+    1141.4
+   ],
+   "Routine": [
+    120.9,
+    1149.3,
+    146.9,
+    1175.4
+   ]
+  },
+  "marks": [
+   "between"
+  ],
+  "printed": {
+   "fax_header": "OCT 12 2026"
+  },
+  "stroke": null,
+  "glyph": null,
+  "strings": [
+   "OCT 12 2026 13:13   FROM: (419) 555-0131   TO: (330) 555-0111   P. 1/1",
+   "FAX",
+   "From: Ashgrove Internal Medicine",
+   "Fax: (419) 555-0131",
+   "To: Tamsen Ridge Cardiology",
+   "Fax: (330) 555-0111",
+   "Date: 10/09/2026",
+   "Pages: 1",
+   "REFERRAL REQUEST",
+   "To: Tamsen Ridge Cardiology  \u00b7  Cardiology",
+   "Patient last name",
+   "Holbrook",
+   "First name",
+   "Emeka",
+   "Date of birth",
+   "08/27/1962",
+   "Patient phone",
+   "(419) 555-0102",
+   "Preferred language",
+   "English",
+   "Insurance company",
+   "Quillmoor Health Plan",
+   "Member ID",
+   "QV-41826380",
+   "Group #",
+   "356912",
+   "Subscriber, if not the patient (name and relationship)",
+   "Referring provider",
+   "Lucan Brevard, MD",
+   "NPI",
+   "2837290918",
+   "Office fax",
+   "(419) 555-0131",
+   "Reason for referral",
+   "Review of echocardiogram results",
+   "Urgency",
+   "Urgent",
+   "Soon",
+   "Routine",
+   "Date",
+   "10/09/2026",
+   "Signature"
+  ]
+ },
+ "R26": {
+  "boxes": {
+   "last_name": [
+    104,
+    210.5,
+    277.6,
+    253.8
+   ],
+   "first_name": [
+    469,
+    211.9,
+    605.2,
+    242.4
+   ],
+   "dob": [
+    834,
+    212.9,
+    1031.0,
+    244.5
+   ],
+   "phone": [
+    104,
+    308.0,
+    383.4,
+    340.7
+   ],
+   "insurance_company": [
+    101,
+    403.6,
+    448.4,
+    435.5
+   ],
+   "insurance_id": [
+    596,
+    404.3,
+    840.1,
+    434.4
+   ],
+   "group_number": [
+    956,
+    404.9,
+    1070.0,
+    434.8
+   ],
+   "referring_provider": [
+    104,
+    576.8,
+    490.8,
+    620.4
+   ],
+   "npi": [
+    596,
+    581.1,
+    832.1,
+    610.3
+   ],
+   "referring_fax": [
+    957,
+    582.0,
+    1176.1,
+    607.7
+   ],
+   "urgency": [
+    110,
+    780,
+    810,
+    896
+   ],
+   "date_sent": [
+    833,
+    793.4,
+    1034.2,
+    824.1
+   ]
+  },
+  "frames": {
+   "last_name": [
+    90,
+    170,
+    455,
+    266
+   ],
+   "first_name": [
+    455,
+    170,
+    820,
+    266
+   ],
+   "dob": [
+    820,
+    170,
+    1185,
+    266
+   ],
+   "phone": [
+    90,
+    266,
+    455,
+    362
+   ],
+   "insurance_company": [
+    90,
+    362,
+    582,
+    458
+   ],
+   "insurance_id": [
+    582,
+    362,
+    943,
+    458
+   ],
+   "group_number": [
+    943,
+    362,
+    1185,
+    458
+   ],
+   "referring_provider": [
+    90,
+    538,
+    582,
+    634
+   ],
+   "npi": [
+    582,
+    538,
+    943,
+    634
+   ],
+   "referring_fax": [
+    943,
+    538,
+    1185,
+    634
+   ],
+   "urgency": [
+    90,
+    744,
+    820,
+    904
+   ],
+   "date_sent": [
+    820,
+    744,
+    1185,
+    904
+   ]
+  },
+  "ubox": {
+   "Urgent": [
+    120,
+    790,
+    146,
+    816
+   ],
+   "Soon": [
+    120,
+    824,
+    146,
+    850
+   ],
+   "Routine": [
+    120,
+    858,
+    146,
+    884
+   ]
+  },
+  "marks": [
+   "Soon"
+  ],
+  "printed": {
+   "plan_type": "Bellcourt Logistics"
+  },
+  "stroke": null,
+  "glyph": null,
+  "strings": [
+   "REFERRAL REQUEST",
+   "To: Tamsen Ridge Cardiology  \u00b7  Cardiology",
+   "Patient last name",
+   "Zimmerly",
+   "First name",
+   "Lucinda",
+   "Date of birth",
+   "05/18/1961",
+   "Patient phone",
+   "(740) 555-0173",
+   "Preferred language",
+   "English",
+   "Insurance company",
+   "Employer: Bellcourt Logistics",
+   "Tarnwick Care Plan",
+   "Member ID",
+   "JN-13353182",
+   "Group #",
+   "37494",
+   "Subscriber, if not the patient (name and relationship)",
+   "Referring provider",
+   "Wren Abernathy, NP",
+   "NPI",
+   "2065228857",
+   "Office fax",
+   "(330) 555-0121",
+   "Reason for referral",
+   "Follow-up of high blood pressure",
+   "Urgency",
+   "Urgent",
+   "Soon",
+   "Routine",
+   "Date",
+   "11/25/2026",
+   "Signature",
+   "Wren Abernathy"
+  ]
+ },
+ "R27": {
+  "boxes": {
+   "last_name": [
+    104,
+    215.8,
+    250.1,
+    250.9
+   ],
+   "first_name": [
+    469,
+    219.8,
+    546.4,
+    251.0
+   ],
+   "dob": [
+    834,
+    212.0,
+    1026.8,
+    250.5
+   ],
+   "phone": [
+    104,
+    304.6,
+    364.6,
+    348.9
+   ],
+   "insurance_company": [
+    104,
+    405.8,
+    494.8,
+    444.1
+   ],
+   "insurance_id": [
+    596,
+    406.8,
+    826.2,
+    443.0
+   ],
+   "group_number": [
+    957,
+    410.9,
+    1084.4,
+    443.0
+   ],
+   "referring_provider": [
+    104,
+    582.4,
+    414.6,
+    626.1
+   ],
+   "npi": [
+    596,
+    586.9,
+    802.2,
+    618.0
+   ],
+   "referring_fax": [
+    957,
+    581.0,
+    1167.4,
+    618.3
+   ],
+   "urgency": [
+    110,
+    780,
+    810,
+    896
+   ],
+   "date_sent": [
+    834,
+    792.4,
+    1028.4,
+    832.8
+   ]
+  },
+  "frames": {
+   "last_name": [
+    90,
+    170,
+    455,
+    266
+   ],
+   "first_name": [
+    455,
+    170,
+    820,
+    266
+   ],
+   "dob": [
+    820,
+    170,
+    1185,
+    266
+   ],
+   "phone": [
+    90,
+    266,
+    455,
+    362
+   ],
+   "insurance_company": [
+    90,
+    362,
+    582,
+    458
+   ],
+   "insurance_id": [
+    582,
+    362,
+    943,
+    458
+   ],
+   "group_number": [
+    943,
+    362,
+    1185,
+    458
+   ],
+   "referring_provider": [
+    90,
+    538,
+    582,
+    634
+   ],
+   "npi": [
+    582,
+    538,
+    943,
+    634
+   ],
+   "referring_fax": [
+    943,
+    538,
+    1185,
+    634
+   ],
+   "urgency": [
+    90,
+    744,
+    820,
+    904
+   ],
+   "date_sent": [
+    820,
+    744,
+    1185,
+    904
+   ]
+  },
+  "ubox": {
+   "Urgent": [
+    120,
+    790,
+    146,
+    816
+   ],
+   "Soon": [
+    120,
+    824,
+    146,
+    850
+   ],
+   "Routine": [
+    120,
+    858,
+    146,
+    884
+   ]
+  },
+  "marks": [
+   "Soon"
+  ],
+  "printed": {
+   "family_member": "Emeka Underhill"
+  },
+  "stroke": null,
+  "glyph": null,
+  "strings": [
+   "REFERRAL REQUEST",
+   "To: Tamsen Ridge Cardiology  \u00b7  Cardiology",
+   "Patient last name",
+   "Underhill",
+   "First name",
+   "Thea",
+   "Date of birth",
+   "04/17/1956",
+   "Patient phone",
+   "(330) 555-0109",
+   "Preferred language",
+   "English",
+   "Insurance company",
+   "Fenmarch Mutual Health",
+   "Member ID",
+   "WK-57737636",
+   "Group #",
+   "851724",
+   "Subscriber, if not the patient (name and relationship)",
+   "Emeka Underhill, parent",
+   "Referring provider",
+   "Soren Kettleby, MD",
+   "NPI",
+   "1941574889",
+   "Office fax",
+   "(740) 555-0141",
+   "Reason for referral",
+   "Second opinion on a heart rhythm finding",
+   "Urgency",
+   "Urgent",
+   "Soon",
+   "Routine",
+   "Date",
+   "10/24/2026",
+   "Signature",
+   "Soren Kettleby"
+  ]
+ },
+ "R28": {
+  "boxes": {
+   "last_name": [
+    104,
+    208.7,
+    267.7,
+    246.3
+   ],
+   "first_name": [
+    469,
+    214.9,
+    571.4,
+    253.7
+   ],
+   "dob": [
+    833,
+    211.5,
+    1020.4,
+    243.5
+   ],
+   "phone": [
+    104,
+    305.7,
+    376.1,
+    341.1
+   ],
+   "insurance_company": [
+    101,
+    403.2,
+    452.4,
+    436.4
+   ],
+   "insurance_id": [
+    596,
+    404.8,
+    831.4,
+    436.3
+   ],
+   "group_number": [
+    957,
+    404.3,
+    1095.7,
+    434.3
+   ],
+   "referring_provider": [
+    104,
+    577.2,
+    488.9,
+    622.3
+   ],
+   "npi": [
+    596,
+    581.8,
+    827.9,
+    609.9
+   ],
+   "referring_fax": [
+    957,
+    583.7,
+    1171.8,
+    611.0
+   ],
+   "urgency": [
+    110,
+    780,
+    810,
+    896
+   ],
+   "date_sent": [
+    833,
+    792.8,
+    1029.2,
+    824.4
+   ]
+  },
+  "frames": {
+   "last_name": [
+    90,
+    170,
+    455,
+    266
+   ],
+   "first_name": [
+    455,
+    170,
+    820,
+    266
+   ],
+   "dob": [
+    820,
+    170,
+    1185,
+    266
+   ],
+   "phone": [
+    90,
+    266,
+    455,
+    362
+   ],
+   "insurance_company": [
+    90,
+    362,
+    582,
+    458
+   ],
+   "insurance_id": [
+    582,
+    362,
+    943,
+    458
+   ],
+   "group_number": [
+    943,
+    362,
+    1185,
+    458
+   ],
+   "referring_provider": [
+    90,
+    538,
+    582,
+    634
+   ],
+   "npi": [
+    582,
+    538,
+    943,
+    634
+   ],
+   "referring_fax": [
+    943,
+    538,
+    1185,
+    634
+   ],
+   "urgency": [
+    90,
+    744,
+    820,
+    904
+   ],
+   "date_sent": [
+    820,
+    744,
+    1185,
+    904
+   ]
+  },
+  "ubox": {
+   "Urgent": [
+    120,
+    790,
+    146,
+    816
+   ],
+   "Soon": [
+    120,
+    824,
+    146,
+    850
+   ],
+   "Routine": [
+    120,
+    858,
+    146,
+    884
+   ]
+  },
+  "marks": [
+   "Routine"
+  ],
+  "printed": {},
+  "stroke": {
+   "pair": "1/7",
+   "segments": [
+    [
+     814,
+     407,
+     833,
+     407
+    ]
+   ],
+   "glyph": [
+    812.4,
+    409.2,
+    831.4,
+    430.2
+   ]
+  },
+  "glyph": [
+   [
+    812.4,
+    409.2,
+    831.4,
+    430.2
+   ],
+   "1/7"
+  ],
+  "strings": [
+   "REFERRAL REQUEST",
+   "To: Tamsen Ridge Cardiology  \u00b7  Cardiology",
+   "Patient last name",
+   "Quintero",
+   "First name",
+   "Cyrus",
+   "Date of birth",
+   "11/29/1964",
+   "Patient phone",
+   "(740) 555-0191",
+   "Preferred language",
+   "English",
+   "Insurance company",
+   "Tarnwick Care Plan",
+   "Member ID",
+   "JN-16621751",
+   "Group #",
+   "839973",
+   "Subscriber, if not the patient (name and relationship)",
+   "Referring provider",
+   "Wren Abernathy, NP",
+   "NPI",
+   "2065228857",
+   "Office fax",
+   "(330) 555-0121",
+   "Reason for referral",
+   "Second opinion on a heart rhythm finding",
+   "Urgency",
+   "Urgent",
+   "Soon",
+   "Routine",
+   "Date",
+   "10/11/2026",
+   "Signature",
+   "Wren Abernathy"
+  ]
+ },
+ "R29": {
+  "boxes": {
+   "last_name": [
+    104,
+    218.5,
+    219.8,
+    250.5
+   ],
+   "first_name": [
+    469,
+    213.0,
+    579.3,
+    250.0
+   ],
+   "dob": [
+    834,
+    212.7,
+    1030.9,
+    251.2
+   ],
+   "phone": [
+    104,
+    307.8,
+    365.0,
+    349.8
+   ],
+   "insurance_company": [
+    104,
+    406.3,
+    410.9,
+    442.2
+   ],
+   "insurance_id": [
+    593,
+    406.2,
+    817.4,
+    447.3
+   ],
+   "group_number": [
+    957,
+    412.4,
+    1082.2,
+    443.5
+   ],
+   "referring_provider": [
+    104,
+    580.9,
+    410.6,
+    619.9
+   ],
+   "npi": [
+    596,
+    587.3,
+    803.2,
+    617.2
+   ],
+   "referring_fax": [
+    957,
+    580.7,
+    1168.1,
+    614.8
+   ],
+   "urgency": [
+    110,
+    780,
+    810,
+    896
+   ],
+   "date_sent": [
+    834,
+    794.7,
+    1029.1,
+    834.2
+   ]
+  },
+  "frames": {
+   "last_name": [
+    90,
+    170,
+    455,
+    266
+   ],
+   "first_name": [
+    455,
+    170,
+    820,
+    266
+   ],
+   "dob": [
+    820,
+    170,
+    1185,
+    266
+   ],
+   "phone": [
+    90,
+    266,
+    455,
+    362
+   ],
+   "insurance_company": [
+    90,
+    362,
+    582,
+    458
+   ],
+   "insurance_id": [
+    582,
+    362,
+    943,
+    458
+   ],
+   "group_number": [
+    943,
+    362,
+    1185,
+    458
+   ],
+   "referring_provider": [
+    90,
+    538,
+    582,
+    634
+   ],
+   "npi": [
+    582,
+    538,
+    943,
+    634
+   ],
+   "referring_fax": [
+    943,
+    538,
+    1185,
+    634
+   ],
+   "urgency": [
+    90,
+    744,
+    820,
+    904
+   ],
+   "date_sent": [
+    820,
+    744,
+    1185,
+    904
+   ]
+  },
+  "ubox": {
+   "Urgent": [
+    120,
+    790,
+    146,
+    816
+   ],
+   "Soon": [
+    120,
+    824,
+    146,
+    850
+   ],
+   "Routine": [
+    120,
+    858,
+    146,
+    884
+   ]
+  },
+  "marks": [
+   "Routine"
+  ],
+  "printed": {
+   "day_first": "24/09/1966"
+  },
+  "stroke": null,
+  "glyph": null,
+  "strings": [
+   "REFERRAL REQUEST",
+   "To: Tamsen Ridge Cardiology  \u00b7  Cardiology",
+   "Patient last name",
+   "Iverson",
+   "First name",
+   "Noreen",
+   "Date of birth",
+   "24/09/1966",
+   "Patient phone",
+   "(330) 555-0142",
+   "Preferred language",
+   "English",
+   "Insurance company",
+   "Tarnwick Care Plan",
+   "Member ID",
+   "JN-88147143",
+   "Group #",
+   "271986",
+   "Subscriber, if not the patient (name and relationship)",
+   "Referring provider",
+   "Lucan Brevard, MD",
+   "NPI",
+   "2837290918",
+   "Office fax",
+   "(419) 555-0131",
+   "Reason for referral",
+   "Evaluation of heart palpitations",
+   "Urgency",
+   "Urgent",
+   "Soon",
+   "Routine",
+   "Date",
+   "11/17/2026",
+   "Signature",
+   "Lucan Brevard"
+  ]
+ },
+ "R30": {
+  "boxes": {
+   "last_name": [
+    104,
+    205.6,
+    313.3,
+    254.3
+   ],
+   "first_name": [
+    469,
+    211.8,
+    589.4,
+    241.3
+   ],
+   "dob": [
+    834,
+    209.7,
+    1037.7,
+    243.7
+   ],
+   "phone": [
+    469,
+    308.6,
+    748.9,
+    342.4
+   ],
+   "insurance_company": [
+    104,
+    403.3,
+    556.6,
+    437.1
+   ],
+   "insurance_id": [
+    595,
+    405.5,
+    835.9,
+    436.5
+   ],
+   "group_number": [
+    956,
+    404.1,
+    1093.4,
+    432.7
+   ],
+   "referring_provider": [
+    104,
+    578.2,
+    505.3,
+    623.3
+   ],
+   "npi": [
+    595,
+    580.1,
+    811.0,
+    609.7
+   ],
+   "referring_fax": [
+    957,
+    581.6,
+    1172.8,
+    608.2
+   ],
+   "urgency": [
+    110,
+    780,
+    810,
+    896
+   ],
+   "date_sent": [
+    833,
+    790.2,
+    1032.1,
+    824.5
+   ]
+  },
+  "frames": {
+   "last_name": [
+    90,
+    170,
+    455,
+    266
+   ],
+   "first_name": [
+    455,
+    170,
+    820,
+    266
+   ],
+   "dob": [
+    820,
+    170,
+    1185,
+    266
+   ],
+   "phone": [
+    455,
+    266,
+    820,
+    362
+   ],
+   "insurance_company": [
+    90,
+    362,
+    582,
+    458
+   ],
+   "insurance_id": [
+    582,
+    362,
+    943,
+    458
+   ],
+   "group_number": [
+    943,
+    362,
+    1185,
+    458
+   ],
+   "referring_provider": [
+    90,
+    538,
+    582,
+    634
+   ],
+   "npi": [
+    582,
+    538,
+    943,
+    634
+   ],
+   "referring_fax": [
+    943,
+    538,
+    1185,
+    634
+   ],
+   "urgency": [
+    90,
+    744,
+    820,
+    904
+   ],
+   "date_sent": [
+    820,
+    744,
+    1185,
+    904
+   ]
+  },
+  "ubox": {
+   "Urgent": [
+    120,
+    790,
+    146,
+    816
+   ],
+   "Soon": [
+    120,
+    824,
+    146,
+    850
+   ],
+   "Routine": [
+    120,
+    858,
+    146,
+    884
+   ]
+  },
+  "marks": [
+   "Routine"
+  ],
+  "printed": {
+   "office_phone": "(330) 555-0150"
+  },
+  "stroke": null,
+  "glyph": null,
+  "strings": [
+   "REFERRAL REQUEST",
+   "To: Tamsen Ridge Cardiology  \u00b7  Cardiology",
+   "Patient last name",
+   "Okafor-Lyle",
+   "First name",
+   "Harlan",
+   "Date of birth",
+   "02/08/1942",
+   "Office phone",
+   "(330) 555-0150",
+   "Patient phone",
+   "(330) 555-0197",
+   "Preferred language",
+   "English",
+   "Insurance company",
+   "Oakmere Health Partners",
+   "Member ID",
+   "XR-43152368",
+   "Group #",
+   "925973",
+   "Subscriber, if not the patient (name and relationship)",
+   "Referring provider",
+   "Casimir Holloway, MD",
+   "NPI",
+   "1641650661",
+   "Office fax",
+   "(330) 555-0151",
+   "Reason for referral",
+   "Follow-up after a stress test",
+   "Urgency",
+   "Urgent",
+   "Soon",
+   "Routine",
+   "Date",
+   "11/01/2026",
+   "Signature",
+   "Casimir Holloway"
+  ]
+ }
+}

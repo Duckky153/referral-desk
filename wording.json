@@ -1,0 +1,187 @@
+{
+ "note": "The public wording list. tests/test_page.py runs it over every string the page shows (and its meta tags) and over README.md, DECISIONS.md and CHANGES.md. A sentence with an absolute word must contain one of the allowed fragments, and each fragment names the test or file that backs it.",
+ "banned_page": [
+  "HIPAA",
+  "compliant",
+  "certified",
+  "secure",
+  "clinical",
+  "diagnose",
+  "triage",
+  "medical advice",
+  "patient safety",
+  "guaranteed",
+  "perfect",
+  "eliminates",
+  "zero errors",
+  "100%",
+  "proves",
+  "fully automated",
+  "autonomous",
+  "learns",
+  "verified",
+  "audited",
+  "independent",
+  "blind",
+  "by hand",
+  "checked by a person",
+  "a person checked",
+  "accuracy",
+  "accurate",
+  "99%",
+  "built with",
+  "made by",
+  "not affiliated",
+  "demo",
+  "agentic",
+  "pipeline",
+  "confidence score"
+ ],
+ "banned_docs": [
+  "hipaa",
+  "compliant",
+  "certified",
+  "triage",
+  "medical advice",
+  "accuracy",
+  "accurate",
+  "99%",
+  "built with",
+  "made by",
+  "not affiliated",
+  "fully automated",
+  "verified",
+  "audited"
+ ],
+ "absolutes": [
+  "every",
+  "all",
+  "none",
+  "only",
+  "never",
+  "always",
+  "zero"
+ ],
+ "allow": [
+  {
+   "text": "their only wrong field was this kind of mark",
+   "proof": "tests/test_page.py::test_bar_origin"
+  },
+  {
+   "text": "reads every page without the answers before the agent reads that half",
+   "proof": "tests/test_page.py::test_keys_locked_before_reads"
+  },
+  {
+   "text": "recomputes every number from the saved reads with no private file",
+   "proof": "tests/test_page.py::test_results_reproduce_without_private_files"
+  },
+  {
+   "text": "plans every value and every hard case",
+   "proof": "tests/test_records.py::test_planted_table_per_half"
+  },
+  {
+   "text": "planned every value and every hard case",
+   "proof": "tests/test_records.py::test_planted_table_per_half"
+  },
+  {
+   "text": "code drew every page",
+   "proof": "tests/test_records.py::test_every_field_drawn"
+  },
+  {
+   "text": "Code drew every page",
+   "proof": "tests/test_records.py::test_every_field_drawn"
+  },
+  {
+   "text": "Every page was drawn by code",
+   "proof": "tests/test_records.py::test_every_field_drawn"
+  },
+  {
+   "text": "every provider number fails the real check digit so none can belong to anyone",
+   "proof": "tests/test_records.py::test_npi_cannot_be_issued"
+  },
+  {
+   "text": "every insurance ID has one made-up shape",
+   "proof": "tests/test_records.py::test_id_shape_on_printed_form"
+  },
+  {
+   "text": "Every call is checked for its tools",
+   "proof": "ask.py::Every call is checked"
+  },
+  {
+   "text": "Urgency is copied, never judged",
+   "proof": "tests/test_score.py::test_five_outcomes"
+  },
+  {
+   "text": "Not marked always goes to a person",
+   "proof": "tests/test_score.py::test_five_outcomes"
+  },
+  {
+   "text": "One bar for every field",
+   "proof": "practice.py::def set_bar"
+  },
+  {
+   "text": "Only an instruction change counts",
+   "proof": "fix.py::read-v2.txt"
+  },
+  {
+   "text": "every read, every second-read answer and every page is saved",
+   "proof": "tests/test_page.py::test_results_reproduce_without_private_files"
+  },
+  {
+   "text": "all under the SIL Open Font License",
+   "proof": "fonts/OFL-caveat.txt"
+  },
+  {
+   "text": "ties each sentence that says every, all, none, only, never, always or zero to the test or file that backs it",
+   "proof": "tests/test_page.py::test_absolutes_are_backed"
+  },
+  {
+   "text": "with each sentence that says every, all, none, only, never, always or zero tied to the test or file that backs it",
+   "proof": "tests/test_page.py::test_absolutes_are_backed"
+  },
+  {
+   "text": "a line under a field where it adds something, and none where it doesn't",
+   "proof": "site/app.js::function subLine"
+  },
+  {
+   "text": "catches it in all",
+   "proof": "tests/test_page.py::test_bar90_catches_all"
+  },
+  {
+   "text": "a referral marked with no urgency always goes to a person",
+   "proof": "tests/test_score.py::test_five_outcomes"
+  },
+  {
+   "text": "Across all six reads of that page the agent rated it between 72 and 80",
+   "proof": "tests/test_page.py::test_r20_reads"
+  },
+  {
+   "text": "Every read of these marks, by the agent and by the second model, said Urgent",
+   "proof": "tests/test_page.py::test_between_marks_read_urgent"
+  },
+  {
+   "text": "each handwritten insurance ID on the test referrals already went through in all six reads",
+   "proof": "tests/test_page.py::test_hand_ids_through"
+  },
+  {
+   "text": "that always goes to a person, as",
+   "proof": "tests/test_score.py::test_five_outcomes"
+  },
+  {
+   "text": "12 warm-up referrals that are never in the results",
+   "proof": "tests/test_page.py::test_practice_not_counted"
+  },
+  {
+   "text": "the planted hard cases were read right in every read (162 readings of planted fields)",
+   "proof": "tests/test_page.py::test_planted_read_right"
+  },
+  {
+   "text": "show every planted field beside its answer",
+   "proof": "draw.py::Every planted field's crop"
+  },
+  {
+   "text": "nothing on those 15 called for a change at all",
+   "proof": "tests/test_page.py::test_rule_pick_none"
+  }
+ ]
+}

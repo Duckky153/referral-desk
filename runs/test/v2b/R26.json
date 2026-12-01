@@ -1,0 +1,70 @@
+{
+ "id": "R26",
+ "answer": {
+  "last_name": {
+   "value": "Zimmerly",
+   "rating": 97,
+   "seen": "Patient last name: Zimmerly"
+  },
+  "first_name": {
+   "value": "Lucinda",
+   "rating": 98,
+   "seen": "First name: Lucinda"
+  },
+  "dob": {
+   "value": "1961-05-18",
+   "rating": 97,
+   "seen": "Date of birth 05/18/1961"
+  },
+  "urgency": {
+   "value": "Soon",
+   "rating": 99,
+   "seen": "Soon box marked with X"
+  },
+  "insurance_id": {
+   "value": "JN-13353182",
+   "rating": 90,
+   "seen": "Member ID JN-13353182"
+  },
+  "insurance_company": {
+   "value": "Tarnwick Care Plan",
+   "rating": 96,
+   "seen": "Insurance company: Tarnwick Care Plan"
+  },
+  "referring_fax": {
+   "value": "(330) 555-0121",
+   "rating": 96,
+   "seen": "Office fax (330) 555-0121"
+  },
+  "phone": {
+   "value": "(740) 555-0173",
+   "rating": 97,
+   "seen": "Patient phone (740) 555-0173"
+  },
+  "group_number": {
+   "value": "37494",
+   "rating": 97,
+   "seen": "Group # 37494"
+  },
+  "npi": {
+   "value": "2065228857",
+   "rating": 93,
+   "seen": "NPI 2065228857"
+  },
+  "referring_provider": {
+   "value": "Wren Abernathy, NP",
+   "rating": 98,
+   "seen": "Referring provider: Wren Abernathy, NP"
+  },
+  "date_sent": {
+   "value": "2026-11-25",
+   "rating": 96,
+   "seen": "Date 11/25/2026"
+  }
+ },
+ "attempts": 1,
+ "prompt_sha": "405b81c3be4908173033bea9e1346201717807ffbd3930b367e08a6fc798327d",
+ "page_sha": "aa0f81fd3586da7964f98e5347b24fbdc15400525841089209f6b492a5aa1b9e",
+ "record_sha": "3bec1be65effab7f516612ca40cc778898d0e230ded226e20f2ed44a7c3d51d6",
+ "notional_usd": 0.009219399999999999
+}

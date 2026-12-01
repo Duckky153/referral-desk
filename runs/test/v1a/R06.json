@@ -1,0 +1,70 @@
+{
+ "id": "R06",
+ "answer": {
+  "last_name": {
+   "value": "Delacroix",
+   "rating": 99,
+   "seen": "Patient: Annika Delacroix"
+  },
+  "first_name": {
+   "value": "Annika",
+   "rating": 99,
+   "seen": "Patient: Annika Delacroix"
+  },
+  "dob": {
+   "value": "1972-01-30",
+   "rating": 99,
+   "seen": "Date of birth: January 30, 1972"
+  },
+  "urgency": {
+   "value": "Routine",
+   "rating": 99,
+   "seen": "Urgency: Routine."
+  },
+  "insurance_id": {
+   "value": "XR-63091940",
+   "rating": 98,
+   "seen": "Member ID: XR-63091940"
+  },
+  "insurance_company": {
+   "value": "Oakmere Health Partners",
+   "rating": 99,
+   "seen": "Insurance: Oakmere Health Partners"
+  },
+  "referring_fax": {
+   "value": "(740) 555-0141",
+   "rating": 99,
+   "seen": "Phone (740) 555-0140 Fax (740) 555-0141"
+  },
+  "phone": {
+   "value": "(419) 555-0125",
+   "rating": 99,
+   "seen": "Patient phone: (419) 555-0125"
+  },
+  "group_number": {
+   "value": "697182",
+   "rating": 99,
+   "seen": "Group: 697182"
+  },
+  "npi": {
+   "value": "1192685849",
+   "rating": 98,
+   "seen": "NPI 1192685849"
+  },
+  "referring_provider": {
+   "value": "Odette Fairweather, DO",
+   "rating": 98,
+   "seen": "Odette Fairweather, DO"
+  },
+  "date_sent": {
+   "value": "2026-10-03",
+   "rating": 99,
+   "seen": "October 3, 2026"
+  }
+ },
+ "attempts": 1,
+ "prompt_sha": "44a95940216bdfe9a3fafc87bf7f6c5fade42eeca2f9a335e83bbfe2f99a8285",
+ "page_sha": "82b69a66157dec8a8fb1a1864daf808ea627d1311b759bf23b5826b038c5e55e",
+ "record_sha": "b662cee042beba7d84f6f66da64b2e26e4dc07f21e2d1680c1fd3b736af7ffc2",
+ "notional_usd": 0.01988
+}

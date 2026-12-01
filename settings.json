@@ -1,0 +1,60 @@
+{
+ "version": "settings-v2",
+ "reader": {
+  "tool": "Claude Code",
+  "model": "claude-sonnet-5-5",
+  "effort": "medium",
+  "route": "read_tool",
+  "system": "You read one referral page image (doc.png in the current folder) and fill a form from it. Open doc.png with the Read tool, then answer only from what is printed or written on the page.",
+  "timeout_s": 240
+ },
+ "double_read": {
+  "tool": "Codex",
+  "model": "gpt-6-luna",
+  "effort": "medium",
+  "timeout_s": 240,
+  "disable": [
+   "apps",
+   "plugins",
+   "remote_plugin",
+   "plugin_sharing",
+   "skill_search",
+   "skill_mcp_dependency_install",
+   "browser_use",
+   "browser_use_external",
+   "browser_use_full_cdp_access",
+   "computer_use",
+   "image_generation",
+   "multi_agent",
+   "hooks",
+   "goals",
+   "tool_suggest",
+   "in_app_browser",
+   "shell_tool",
+   "unified_exec",
+   "view_image",
+   "worktrees"
+  ],
+  "allowed_items": [
+   "agent_message",
+   "reasoning"
+  ],
+  "max_input_tokens": 60000,
+  "config": [
+   "web_search=\"disabled\""
+  ]
+ },
+ "work_root": "/private/tmp/referral-desk",
+ "caps": {
+  "run2": {
+   "claude_reads": 170,
+   "codex_calls": 85
+  },
+  "build": {
+   "claude_reads": 330,
+   "codex_calls": 130,
+   "claude_list_usd": 21.0
+  }
+ },
+ "T_rule": "the lowest of 60, 70, 80, 90, 95, 98 at which the final practice round, with contested practice fields left out, has no slip in harm tiers 1 to 3 and slips are at most 2% of sure fields; if none qualifies, 98. Applied by practice.py bar, written to runs/bar.json"
+}

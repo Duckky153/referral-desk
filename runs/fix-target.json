@@ -1,0 +1,118 @@
+{
+ "T": 70,
+ "rule_pick": {
+  "type": "none",
+  "field": null,
+  "rule": "no slips and no needless sends"
+ },
+ "change_tested": {
+  "type": "needless-sends",
+  "field": "insurance_id",
+  "cause": null,
+  "prompt": "prompts/read-v2.txt",
+  "rule": "fixed in advance (PLAN-v6): the first run's change, tested unchanged on new referrals"
+ },
+ "rule_pick_matches_change": false,
+ "misses": [
+  {
+   "id": "R15",
+   "field": "urgency",
+   "outcome": "caught",
+   "key": "unclear",
+   "read": "Urgent",
+   "rating": 55,
+   "contested": false,
+   "cause": "a tick drawn between two boxes"
+  },
+  {
+   "id": "R22",
+   "field": "date_sent",
+   "outcome": "caught",
+   "key": "2026-10-06",
+   "read": "2026-06-10",
+   "rating": 62,
+   "contested": false,
+   "cause": "day and month swapped"
+  }
+ ],
+ "contested_left_out": [
+  [
+   "P09",
+   "group_number"
+  ],
+  [
+   "P10",
+   "insurance_company"
+  ],
+  [
+   "P10",
+   "npi"
+  ],
+  [
+   "P10",
+   "referring_provider"
+  ],
+  [
+   "P12",
+   "npi"
+  ],
+  [
+   "R22",
+   "dob"
+  ],
+  [
+   "R23",
+   "insurance_id"
+  ],
+  [
+   "R24",
+   "insurance_id"
+  ]
+ ],
+ "summary": {
+  "referrals": 15,
+  "no_person": 11,
+  "with_slip": 0,
+  "fields": 177,
+  "right": 173,
+  "slip": 0,
+  "needless": 0,
+  "caught": 2,
+  "rule": 2,
+  "failed_reads": 0,
+  "slips_by_field": {},
+  "needless_by_field": {},
+  "slips_by_tier": {
+   "1": 0,
+   "2": 0,
+   "3": 0,
+   "4": 0,
+   "5": 0
+  },
+  "urgency_downgrades": 0,
+  "urgency_upgrades": 0
+ },
+ "summary_contested_counted": {
+  "referrals": 15,
+  "no_person": 11,
+  "with_slip": 0,
+  "fields": 180,
+  "right": 176,
+  "slip": 0,
+  "needless": 0,
+  "caught": 2,
+  "rule": 2,
+  "failed_reads": 0,
+  "slips_by_field": {},
+  "needless_by_field": {},
+  "slips_by_tier": {
+   "1": 0,
+   "2": 0,
+   "3": 0,
+   "4": 0,
+   "5": 0
+  },
+  "urgency_downgrades": 0,
+  "urgency_upgrades": 0
+ }
+}

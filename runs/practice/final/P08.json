@@ -1,0 +1,71 @@
+{
+ "id": "P08",
+ "answer": {
+  "last_name": {
+   "value": "Farrington",
+   "rating": 99,
+   "seen": "Patient last name: Farrington"
+  },
+  "first_name": {
+   "value": "Osgood",
+   "rating": 99,
+   "seen": "First name: Osgood"
+  },
+  "dob": {
+   "value": "1986-09-19",
+   "rating": 98,
+   "seen": "Date of birth 09/19/1986"
+  },
+  "urgency": {
+   "value": "Urgent",
+   "rating": 68,
+   "seen": "X mark at the Urgent checkbox, low and close to the Soon box"
+  },
+  "insurance_id": {
+   "value": "QV-49663933",
+   "rating": 80,
+   "seen": "Member ID QV-49663933 (stray mark between the 6s and 3)"
+  },
+  "insurance_company": {
+   "value": "Quillmoor Health Plan",
+   "rating": 98,
+   "seen": "Insurance company: Quillmoor Health Plan"
+  },
+  "referring_fax": {
+   "value": "(330) 555-0121",
+   "rating": 99,
+   "seen": "Office fax (330) 555-0121"
+  },
+  "phone": {
+   "value": "(740) 555-0112",
+   "rating": 99,
+   "seen": "Patient phone (740) 555-0112"
+  },
+  "group_number": {
+   "value": "273696",
+   "rating": 98,
+   "seen": "Group # 273696"
+  },
+  "npi": {
+   "value": "1124743865",
+   "rating": 98,
+   "seen": "NPI 1124743865"
+  },
+  "referring_provider": {
+   "value": "Imogen Thackery, MD",
+   "rating": 98,
+   "seen": "Referring provider Imogen Thackery, MD"
+  },
+  "date_sent": {
+   "value": "2026-10-21",
+   "rating": 98,
+   "seen": "Date 10/21/2026"
+  }
+ },
+ "attempts": 1,
+ "model": "claude-sonnet-5-5",
+ "prompt_sha": "44a95940216bdfe9a3fafc87bf7f6c5fade42eeca2f9a335e83bbfe2f99a8285",
+ "page_sha": "48595ab15cad4a905e816b49315aee223ad0b2d6ddb497b688958dfb1ce32fa6",
+ "record_sha": "8e0d19bbc23f39b1c738ca4279f43772ed8b981fe56a290866d63083f72c339f",
+ "notional_usd": 0.02158
+}

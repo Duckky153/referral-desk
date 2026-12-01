@@ -1,0 +1,31 @@
+{
+ "version": "bars-v1",
+ "note": "Written before the first run's first read (PLAN section 7). Used unchanged in the second run (PLAN-v6); the result sentences' wording was changed in the first run after its results (wording only: 'goal' for the change's target, 'sure-but-wrong fields' for slips). Each change type has outcomes that can't overlap, checked in the order in bars.py. 'Slips' here means wrong values let through with no person.",
+ "too_few_slips": 2,
+ "share_drop_points": 5,
+ "share_rise_points": 5,
+ "target_needless_rise": 2,
+ "sentences": {
+  "met": "Met its goal.",
+  "missed": "Missed its goal.",
+  "did_not_work": "Did not work.",
+  "too_few": "Too few sure-but-wrong fields on the test set to measure."
+ },
+ "slip_cutting": {
+  "too_few": "v1 averages under 2 slips per read on the test set",
+  "did_not_work": "v2 average slips are the same or higher, or any guard is broken",
+  "met": "v2 average slips are half of v1 or less, and fall by more than the run-to-run swing",
+  "missed": "otherwise",
+  "guards": [
+   "no tier 1 to 3 field's average slips rises by 1 or more beyond its own swing",
+   "the share of fields with no person falls by 5 points or less",
+   "the target field's needless sends rise by no more than the larger of 2 per read or that field's needless-sends swing",
+   "v2 has no more failed reads than v1"
+  ]
+ },
+ "needless_sends": {
+  "did_not_work": "the share of fields with no person doesn't rise, or average slips rise by more than the swing, or v2 has more failed reads",
+  "met": "the share rises by 5 points or more",
+  "missed": "otherwise (it rose, by less than 5 points)"
+ }
+}

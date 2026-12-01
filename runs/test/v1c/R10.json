@@ -1,0 +1,70 @@
+{
+ "id": "R10",
+ "answer": {
+  "last_name": {
+   "value": "Corrigan",
+   "rating": 99,
+   "seen": "Patient: Ezekiel Corrigan"
+  },
+  "first_name": {
+   "value": "Ezekiel",
+   "rating": 99,
+   "seen": "Patient: Ezekiel Corrigan"
+  },
+  "dob": {
+   "value": "1955-04-02",
+   "rating": 99,
+   "seen": "Date of birth: April 2, 1955"
+  },
+  "urgency": {
+   "value": "Urgent",
+   "rating": 99,
+   "seen": "Urgency: Urgent."
+  },
+  "insurance_id": {
+   "value": "XR-24349243",
+   "rating": 98,
+   "seen": "Member ID: XR-24349243"
+  },
+  "insurance_company": {
+   "value": "Oakmere Health Partners",
+   "rating": 99,
+   "seen": "Insurance: Oakmere Health Partners"
+  },
+  "referring_fax": {
+   "value": "(740) 555-0141",
+   "rating": 99,
+   "seen": "Phone (740) 555-0140 Fax (740) 555-0141"
+  },
+  "phone": {
+   "value": "(330) 555-0186",
+   "rating": 99,
+   "seen": "Patient phone: (330) 555-0186"
+  },
+  "group_number": {
+   "value": "130306",
+   "rating": 99,
+   "seen": "Group: 130306"
+  },
+  "npi": {
+   "value": "1192685849",
+   "rating": 98,
+   "seen": "NPI 1192685849"
+  },
+  "referring_provider": {
+   "value": "Odette Fairweather, DO",
+   "rating": 98,
+   "seen": "Odette Fairweather, DO"
+  },
+  "date_sent": {
+   "value": "2026-10-08",
+   "rating": 99,
+   "seen": "October 8, 2026"
+  }
+ },
+ "attempts": 1,
+ "prompt_sha": "44a95940216bdfe9a3fafc87bf7f6c5fade42eeca2f9a335e83bbfe2f99a8285",
+ "page_sha": "ae9f080e03a8a4bddbf0005b71e68259accdf33d74309b4acb5ab70796bd6465",
+ "record_sha": "3aab108b7b999dcc5adbd42e857ec604a61c682e6fd16762a163f4c2cdb1e574",
+ "notional_usd": 0.019989999999999997
+}

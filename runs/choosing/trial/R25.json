@@ -1,0 +1,71 @@
+{
+ "id": "R25",
+ "answer": {
+  "last_name": {
+   "value": "Stavros",
+   "rating": 98,
+   "seen": "Patient last name: Stavros"
+  },
+  "first_name": {
+   "value": "Imelda",
+   "rating": 97,
+   "seen": "First name: Imelda"
+  },
+  "dob": {
+   "value": "1988-12-04",
+   "rating": 90,
+   "seen": "Date of birth 12/04/1988"
+  },
+  "urgency": {
+   "value": "Routine",
+   "rating": 99,
+   "seen": "Routine box checked with X"
+  },
+  "insurance_id": {
+   "value": "XR-37310014",
+   "rating": 93,
+   "seen": "Member ID XR-37310014"
+  },
+  "insurance_company": {
+   "value": "Oakmere Health Partners",
+   "rating": 97,
+   "seen": "Insurance company Oakmere Health Partners"
+  },
+  "referring_fax": {
+   "value": "(330) 555-0151",
+   "rating": 96,
+   "seen": "Office fax (330) 555-0151"
+  },
+  "phone": {
+   "value": "(330) 555-0147",
+   "rating": 97,
+   "seen": "Patient phone (330) 555-0147"
+  },
+  "group_number": {
+   "value": "707671",
+   "rating": 95,
+   "seen": "Group # 707671"
+  },
+  "npi": {
+   "value": "1641650661",
+   "rating": 93,
+   "seen": "NPI 1641650661"
+  },
+  "referring_provider": {
+   "value": "Casimir Holloway, MD",
+   "rating": 97,
+   "seen": "Referring provider Casimir Holloway, MD"
+  },
+  "date_sent": {
+   "value": "2026-10-20",
+   "rating": 96,
+   "seen": "Date 10/20/2026"
+  }
+ },
+ "attempts": 1,
+ "model": "claude-sonnet-5-5",
+ "prompt_sha": "405b81c3be4908173033bea9e1346201717807ffbd3930b367e08a6fc798327d",
+ "page_sha": "490198da5f02a720eefddd716781819734a12b26c526d86ba21bd370ec12d7f3",
+ "record_sha": "c8fd3a4a92984ad5abafd3bc24576ce020d1c0e50ec28c2522cfc2f487e0a605",
+ "notional_usd": 0.020617200000000002
+}

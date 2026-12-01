@@ -1,0 +1,23 @@
+[
+ {
+  "id": "R20",
+  "set": "test",
+  "field": "urgency",
+  "key": "unclear",
+  "double_read": "Urgent"
+ },
+ {
+  "id": "R26",
+  "set": "test",
+  "field": "insurance_company",
+  "key": "Tarnwick Care Plan",
+  "double_read": "Tarwick Care Plan"
+ },
+ {
+  "id": "R28",
+  "set": "test",
+  "field": "phone",
+  "key": "(740) 555-0191",
+  "double_read": "(740) 555-0199"
+ }
+]

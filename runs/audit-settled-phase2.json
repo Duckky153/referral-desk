@@ -1,0 +1,74 @@
+[
+ {
+  "id": "R18",
+  "set": "test",
+  "field": "insurance_id",
+  "key": "XR-36233839",
+  "double_read": "(agreed)",
+  "crop_reads": [
+   "XR-36233839",
+   "XR-36233839"
+  ],
+  "settled": "key kept",
+  "how": "two crop reads (look-alike)"
+ },
+ {
+  "id": "R19",
+  "set": "test",
+  "field": "insurance_id",
+  "key": "XR-79282254",
+  "double_read": "(agreed)",
+  "crop_reads": [
+   "XR-79282254",
+   "XR-79282254"
+  ],
+  "settled": "key kept",
+  "how": "two crop reads (look-alike)"
+ },
+ {
+  "id": "R20",
+  "set": "test",
+  "field": "urgency",
+  "key": "unclear",
+  "double_read": "Urgent",
+  "settled": "key kept",
+  "how": "fixed by construction; drawing gate passed"
+ },
+ {
+  "id": "R26",
+  "set": "test",
+  "field": "insurance_company",
+  "key": "Tarnwick Care Plan",
+  "double_read": "Tarwick Care Plan",
+  "crop_reads": [
+   "Tarnwick"
+  ],
+  "settled": "contested",
+  "how": "one crop read"
+ },
+ {
+  "id": "R28",
+  "set": "test",
+  "field": "insurance_id",
+  "key": "JN-16621751",
+  "double_read": "(agreed)",
+  "crop_reads": [
+   "JN-16621751",
+   "JN-16621751"
+  ],
+  "settled": "key kept",
+  "how": "two crop reads (look-alike)"
+ },
+ {
+  "id": "R28",
+  "set": "test",
+  "field": "phone",
+  "key": "(740) 555-0191",
+  "double_read": "(740) 555-0199",
+  "crop_reads": [
+   "(740) 555-0199"
+  ],
+  "settled": "contested",
+  "how": "one crop read"
+ }
+]

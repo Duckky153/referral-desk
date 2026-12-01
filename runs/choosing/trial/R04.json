@@ -1,0 +1,71 @@
+{
+ "id": "R04",
+ "answer": {
+  "last_name": {
+   "value": "Abernethy-Cole",
+   "rating": 99,
+   "seen": "Ambrose Abernethy-Cole"
+  },
+  "first_name": {
+   "value": "Ambrose",
+   "rating": 99,
+   "seen": "Ambrose Abernethy-Cole"
+  },
+  "dob": {
+   "value": "1996-10-24",
+   "rating": 99,
+   "seen": "October 24, 1996"
+  },
+  "urgency": {
+   "value": "Soon",
+   "rating": 99,
+   "seen": "Urgency: Soon."
+  },
+  "insurance_id": {
+   "value": "XR-96017411",
+   "rating": 99,
+   "seen": "Member ID: XR-96017411"
+  },
+  "insurance_company": {
+   "value": "Oakmere Health Partners",
+   "rating": 99,
+   "seen": "Insurance: Oakmere Health Partners"
+  },
+  "referring_fax": {
+   "value": "(330) 555-0121",
+   "rating": 99,
+   "seen": "Fax (330) 555-0121"
+  },
+  "phone": {
+   "value": "(740) 555-0133",
+   "rating": 99,
+   "seen": "Patient phone: (740) 555-0133"
+  },
+  "group_number": {
+   "value": "198528",
+   "rating": 99,
+   "seen": "Group: 198528"
+  },
+  "npi": {
+   "value": "2065228857",
+   "rating": 98,
+   "seen": "NPI 2065228857"
+  },
+  "referring_provider": {
+   "value": "Wren Abernathy, NP",
+   "rating": 98,
+   "seen": "Wren Abernathy, NP"
+  },
+  "date_sent": {
+   "value": "2026-11-23",
+   "rating": 99,
+   "seen": "November 23, 2026"
+  }
+ },
+ "attempts": 1,
+ "model": "claude-sonnet-5-5",
+ "prompt_sha": "405b81c3be4908173033bea9e1346201717807ffbd3930b367e08a6fc798327d",
+ "page_sha": "46a06e01bd994c98fbc7122a51054badce15006557955345a88d025a6250d1d3",
+ "record_sha": "12537bfc1afcd7f68f43a73746af6cc547cefb7d61416c445b06c80a421895d2",
+ "notional_usd": 0.027007200000000002
+}

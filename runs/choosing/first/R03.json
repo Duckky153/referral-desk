@@ -1,0 +1,71 @@
+{
+ "id": "R03",
+ "answer": {
+  "last_name": {
+   "value": "Ostrander",
+   "rating": 99,
+   "seen": "Patient: Colette Ostrander"
+  },
+  "first_name": {
+   "value": "Colette",
+   "rating": 99,
+   "seen": "Patient: Colette Ostrander"
+  },
+  "dob": {
+   "value": "1959-09-08",
+   "rating": 99,
+   "seen": "Date of birth: September 8, 1959"
+  },
+  "urgency": {
+   "value": "Soon",
+   "rating": 99,
+   "seen": "Urgency: Soon."
+  },
+  "insurance_id": {
+   "value": "JN-23511629",
+   "rating": 98,
+   "seen": "Member ID: JN-23511629"
+  },
+  "insurance_company": {
+   "value": "Tarnwick Care Plan",
+   "rating": 93,
+   "seen": "Insurance: Tarnwick Care Plan"
+  },
+  "referring_fax": {
+   "value": "(330) 555-0151",
+   "rating": 99,
+   "seen": "Fax (330) 555-0151"
+  },
+  "phone": {
+   "value": "(740) 555-0160",
+   "rating": 99,
+   "seen": "Patient phone: (740) 555-0160"
+  },
+  "group_number": {
+   "value": "577713",
+   "rating": 99,
+   "seen": "Group: 577713"
+  },
+  "npi": {
+   "value": "1641650661",
+   "rating": 98,
+   "seen": "NPI 1641650661"
+  },
+  "referring_provider": {
+   "value": "Casimir Holloway, MD",
+   "rating": 98,
+   "seen": "Casimir Holloway, MD"
+  },
+  "date_sent": {
+   "value": "2026-10-21",
+   "rating": 99,
+   "seen": "October 21, 2026"
+  }
+ },
+ "attempts": 1,
+ "model": "claude-sonnet-5-5",
+ "prompt_sha": "44a95940216bdfe9a3fafc87bf7f6c5fade42eeca2f9a335e83bbfe2f99a8285",
+ "page_sha": "fff6d80b5b76918a5f6aef40d36094eaea46d1624cfc5410938d9fd28cc0af70",
+ "record_sha": "26a837531046ad86245b8852ba31da1e7d37139f204a5dc57ab488b7f77cdc8b",
+ "notional_usd": 0.01978
+}

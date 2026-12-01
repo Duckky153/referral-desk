@@ -1,0 +1,71 @@
+{
+ "id": "P02",
+ "answer": {
+  "last_name": {
+   "value": "Northcott",
+   "rating": 99,
+   "seen": "Patient: Wendell Northcott"
+  },
+  "first_name": {
+   "value": "Wendell",
+   "rating": 99,
+   "seen": "Patient: Wendell Northcott"
+  },
+  "dob": {
+   "value": "1957-06-14",
+   "rating": 99,
+   "seen": "Date of birth: June 14, 1957"
+  },
+  "urgency": {
+   "value": "Soon",
+   "rating": 99,
+   "seen": "Urgency: Soon."
+  },
+  "insurance_id": {
+   "value": "WK-74040857",
+   "rating": 98,
+   "seen": "Member ID: WK-74040857"
+  },
+  "insurance_company": {
+   "value": "Fenmarch Mutual Health",
+   "rating": 99,
+   "seen": "Insurance: Fenmarch Mutual Health"
+  },
+  "referring_fax": {
+   "value": "(330) 555-0121",
+   "rating": 99,
+   "seen": "Phone (330) 555-0120 Fax (330) 555-0121"
+  },
+  "phone": {
+   "value": "(740) 555-0156",
+   "rating": 99,
+   "seen": "Patient phone: (740) 555-0156"
+  },
+  "group_number": {
+   "value": "205492",
+   "rating": 99,
+   "seen": "Group: 205492"
+  },
+  "npi": {
+   "value": "1124743865",
+   "rating": 98,
+   "seen": "NPI 1124743865"
+  },
+  "referring_provider": {
+   "value": "Imogen Thackery, MD",
+   "rating": 98,
+   "seen": "Imogen Thackery, MD"
+  },
+  "date_sent": {
+   "value": "2026-10-13",
+   "rating": 99,
+   "seen": "October 13, 2026"
+  }
+ },
+ "attempts": 1,
+ "model": "claude-sonnet-5-5",
+ "prompt_sha": "44a95940216bdfe9a3fafc87bf7f6c5fade42eeca2f9a335e83bbfe2f99a8285",
+ "page_sha": "d65ca8665f41f89d862cbd7e4ff1c817460ce4f4d8050feff1ec28a080343dd1",
+ "record_sha": "273b586589d80ddb7a901f9b14771cfba3a97434160bca22bee2b22f85748ca7",
+ "notional_usd": 0.02723
+}

@@ -1,0 +1,177 @@
+{
+ "seeds": {
+  "records_phase1": "referral-desk|slots|v2",
+  "drawing": "referral-desk|draw|v2|<id>",
+  "test_half": "referral-desk|test|v2|<fp>|<drand randomness>",
+  "fp": "sha256 of the sorted 'path:sha256' lines of the fix stage's files in lock.json",
+  "drand": "the first round published at least 10 minutes after the fix lock's time"
+ },
+ "ids": {
+  "practice": [
+   "P01",
+   "P02",
+   "P03",
+   "P04",
+   "P05",
+   "P06",
+   "P07",
+   "P08",
+   "P09",
+   "P10",
+   "P11",
+   "P12"
+  ],
+  "choosing": [
+   "R01",
+   "R02",
+   "R03",
+   "R04",
+   "R05",
+   "R11",
+   "R12",
+   "R13",
+   "R14",
+   "R15",
+   "R21",
+   "R22",
+   "R23",
+   "R24",
+   "R25"
+  ],
+  "test": [
+   "R06",
+   "R07",
+   "R08",
+   "R09",
+   "R10",
+   "R16",
+   "R17",
+   "R18",
+   "R19",
+   "R20",
+   "R26",
+   "R27",
+   "R28",
+   "R29",
+   "R30"
+  ]
+ },
+ "table_per_half": [
+  {
+   "kind": "lookalike",
+   "page": "fax",
+   "detail": "3/8"
+  },
+  {
+   "kind": "lookalike",
+   "page": "hand",
+   "detail": "1/7"
+  },
+  {
+   "kind": "lookalike",
+   "page": "fax",
+   "detail": "5/6"
+  },
+  {
+   "kind": "office_phone",
+   "page": "typed",
+   "detail": null
+  },
+  {
+   "kind": "office_phone",
+   "page": "fax",
+   "detail": null
+  },
+  {
+   "kind": "office_phone",
+   "page": "hand",
+   "detail": null
+  },
+  {
+   "kind": "fax_header",
+   "page": "fax",
+   "detail": null
+  },
+  {
+   "kind": "fax_header",
+   "page": "fax",
+   "detail": null
+  },
+  {
+   "kind": "fax_header",
+   "page": "fax",
+   "detail": null
+  },
+  {
+   "kind": "family_member",
+   "page": "typed",
+   "detail": null
+  },
+  {
+   "kind": "family_member",
+   "page": "hand",
+   "detail": null
+  },
+  {
+   "kind": "tick_between",
+   "page": "fax",
+   "detail": "Urgent/Soon"
+  },
+  {
+   "kind": "no_urgency",
+   "page": "typed",
+   "detail": null
+  },
+  {
+   "kind": "no_urgency",
+   "page": "fax",
+   "detail": null
+  },
+  {
+   "kind": "day_first",
+   "page": "hand",
+   "detail": null
+  },
+  {
+   "kind": "two_digit_year",
+   "page": "fax",
+   "detail": null
+  },
+  {
+   "kind": "receiver_as_sender",
+   "page": "fax",
+   "detail": null
+  },
+  {
+   "kind": "plan_type",
+   "page": "fax",
+   "detail": null
+  },
+  {
+   "kind": "plan_type",
+   "page": "hand",
+   "detail": null
+  }
+ ],
+ "max_plants_per_record": 3,
+ "exclusive": [
+  [
+   "no_urgency",
+   "tick_between"
+  ],
+  [
+   "day_first",
+   "two_digit_year"
+  ],
+  [
+   "fax_header",
+   "receiver_as_sender"
+  ]
+ ],
+ "insurers": [
+  "Quillmoor Health Plan",
+  "Fenmarch Mutual Health",
+  "Tarnwick Care Plan",
+  "Oakmere Health Partners"
+ ]
+}

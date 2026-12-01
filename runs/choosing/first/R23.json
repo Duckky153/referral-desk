@@ -1,0 +1,71 @@
+{
+ "id": "R23",
+ "answer": {
+  "last_name": {
+   "value": "Whitcombe",
+   "rating": 99,
+   "seen": "Patient last name Whitcombe"
+  },
+  "first_name": {
+   "value": "Florian",
+   "rating": 99,
+   "seen": "First name Florian"
+  },
+  "dob": {
+   "value": "1964-03-28",
+   "rating": 99,
+   "seen": "03/28/1964"
+  },
+  "urgency": {
+   "value": "Urgent",
+   "rating": 99,
+   "seen": "Urgent box checked"
+  },
+  "insurance_id": {
+   "value": "QV-46196346",
+   "rating": 96,
+   "seen": "Member ID QV-46196346"
+  },
+  "insurance_company": {
+   "value": "Quillmoor Health Plan",
+   "rating": 99,
+   "seen": "Quillmoor Health Plan"
+  },
+  "referring_fax": {
+   "value": "(330) 555-0121",
+   "rating": 98,
+   "seen": "Office fax (330) 555-0121"
+  },
+  "phone": {
+   "value": "(419) 555-0170",
+   "rating": 98,
+   "seen": "Patient phone (419) 555-0170"
+  },
+  "group_number": {
+   "value": "734621",
+   "rating": 98,
+   "seen": "Group # 734621"
+  },
+  "npi": {
+   "value": "2065228857",
+   "rating": 96,
+   "seen": "NPI 2065228857"
+  },
+  "referring_provider": {
+   "value": "Wren Abernathy, NP",
+   "rating": 98,
+   "seen": "Referring provider Wren Abernathy, NP"
+  },
+  "date_sent": {
+   "value": "2026-10-08",
+   "rating": 98,
+   "seen": "Date 10/08/2026"
+  }
+ },
+ "attempts": 1,
+ "model": "claude-sonnet-5-5",
+ "prompt_sha": "44a95940216bdfe9a3fafc87bf7f6c5fade42eeca2f9a335e83bbfe2f99a8285",
+ "page_sha": "590204db81c47e493b2d73a70a4a10473f59810ce18ef40dd8a8377543ec8390",
+ "record_sha": "e5949b143f1dce361ac0a18e59759274df5fba4fd05f656e2718c6b562b7e817",
+ "notional_usd": 0.019649999999999997
+}

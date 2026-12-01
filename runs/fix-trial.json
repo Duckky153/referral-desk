@@ -1,0 +1,47 @@
+{
+ "note": "chosen on these, not a test; one read each way, so the run-to-run swing is 0",
+ "judged": {
+  "before_slips": 0.0,
+  "after_slips": 1.0,
+  "swing": 0,
+  "before_no_person_share": 0.9774011299435028,
+  "after_no_person_share": 0.9774011299435028,
+  "before_no_person_referrals": 11.0,
+  "after_no_person_referrals": 11.0,
+  "before_failed": 0,
+  "after_failed": 0,
+  "reads_each": 1,
+  "guards": {},
+  "result": "did_not_work",
+  "sentence": "Did not work."
+ },
+ "judged_contested_counted": {
+  "before_slips": 0.0,
+  "after_slips": 1.0,
+  "swing": 0,
+  "before_no_person_share": 0.9777777777777777,
+  "after_no_person_share": 0.9777777777777777,
+  "before_no_person_referrals": 11.0,
+  "after_no_person_referrals": 11.0,
+  "before_failed": 0,
+  "after_failed": 0,
+  "reads_each": 1,
+  "guards": {},
+  "result": "did_not_work",
+  "sentence": "Did not work."
+ },
+ "insurance_id_needless": [
+  0,
+  0
+ ],
+ "sure_but_wrong": [
+  0,
+  1
+ ],
+ "sure_but_wrong_fields_after": [
+  {
+   "id": "R22",
+   "field": "date_sent"
+  }
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "id": "R15",
+ "answer": {
+  "last_name": {
+   "value": "Wexford",
+   "rating": 99,
+   "seen": "Wexford"
+  },
+  "first_name": {
+   "value": "Agnieszka",
+   "rating": 99,
+   "seen": "Agnieszka"
+  },
+  "dob": {
+   "value": "1993-09-05",
+   "rating": 88,
+   "seen": "09/05/1993"
+  },
+  "urgency": {
+   "value": "Urgent",
+   "rating": 55,
+   "seen": "X mark lies between Urgent and Soon boxes, mostly on Urgent"
+  },
+  "insurance_id": {
+   "value": "JN-48053013",
+   "rating": 97,
+   "seen": "JN-48053013"
+  },
+  "insurance_company": {
+   "value": "Tarnwick Care Plan",
+   "rating": 98,
+   "seen": "Tarnwick Care Plan"
+  },
+  "referring_fax": {
+   "value": "(330) 555-0121",
+   "rating": 99,
+   "seen": "Office fax (330) 555-0121"
+  },
+  "phone": {
+   "value": "(419) 555-0137",
+   "rating": 99,
+   "seen": "Patient phone (419) 555-0137"
+  },
+  "group_number": {
+   "value": "174885",
+   "rating": 98,
+   "seen": "Group # 174885"
+  },
+  "npi": {
+   "value": "1124743865",
+   "rating": 98,
+   "seen": "NPI 1124743865"
+  },
+  "referring_provider": {
+   "value": "Imogen Thackery, MD",
+   "rating": 98,
+   "seen": "Imogen Thackery, MD"
+  },
+  "date_sent": {
+   "value": "2026-11-24",
+   "rating": 97,
+   "seen": "Date 11/24/2026"
+  }
+ },
+ "attempts": 1,
+ "model": "claude-sonnet-5-5",
+ "prompt_sha": "44a95940216bdfe9a3fafc87bf7f6c5fade42eeca2f9a335e83bbfe2f99a8285",
+ "page_sha": "fc7b6c89a31c1597267fdad7f3bdb86de95b791093f261a46dfabd19e0687b54",
+ "record_sha": "4700237c834a40b44c2357481c9537c23b8285da369ce40348ae6cefa28244f0",
+ "notional_usd": 0.021410000000000002
+}

@@ -1,0 +1,16 @@
+{
+  "P01": "Follow-up of high blood pressure is being requested for Winifred Brannigan. Demographic and insurance details are listed above. Thanks for taking the patient on.",
+  "P02": "Please see Wendell Northcott for the following: Evaluation before planned surgery. Any records the practice needs can be sent from the office on request.",
+  "P03": "Referring the patient, Tobias Vanderpool, to the practice. Requested service: Evaluation of ankle swelling. A note back to the office after the visit would be appreciated.",
+  "P04": "Cornelius Gallardo is referred for a specialist opinion, specifically: Review of an abnormal ECG from a yearly physical. Contact details for the patient are in the block above. The office appreciates the practice seeing the patient.",
+  "R01": "Family medicine is referring Leopold Duquesne. The request: Evaluation before planned surgery. Questions can be directed to the office.",
+  "R02": "Kindly arrange a visit for Rafael Montague. Reason noted on the chart: Evaluation of a heart murmur heard on exam. The office would welcome a summary letter afterward.",
+  "R03": "The patient, Colette Ostrander, has been referred by the family medicine office. Specialist input is requested as follows: Evaluation of heart palpitations. Thanks for the help.",
+  "R04": "Referral request for Ambrose Abernethy-Cole: Evaluation of a heart murmur heard on exam. Insurance information appears in the block above. The office is glad to send anything else the practice needs.",
+  "R05": "Philippa Eversley has been seen at the family medicine office and is now referred onward. Focus of the visit: Review of an abnormal ECG from a yearly physical. Further records will be sent as needed.",
+  "T1": "A new referral from family medicine, for {name}: {reason}. Insurance details are in the block above, and records can come from the office on request.",
+  "T2": "The family medicine office is referring the patient for specialist input. Reason on file: {reason}. A consult note returned to the office will be appreciated.",
+  "T3": "{reason} is requested for {name}. The practice will find demographics and insurance details above. Thanks for taking on the referral.",
+  "T4": "The patient is being sent to the practice by family medicine. Service sought: {reason}. Questions can be directed to the office.",
+  "T5": "Seeking the practice's input on care for {name}: {reason}. The office can supply further records as wanted."
+}

@@ -1,0 +1,70 @@
+{
+ "id": "R29",
+ "answer": {
+  "last_name": {
+   "value": "Iverson",
+   "rating": 98,
+   "seen": "Patient last name: Iverson"
+  },
+  "first_name": {
+   "value": "Noreen",
+   "rating": 98,
+   "seen": "First name: Noreen"
+  },
+  "dob": {
+   "value": "1966-09-24",
+   "rating": 96,
+   "seen": "24/09/1966"
+  },
+  "urgency": {
+   "value": "Routine",
+   "rating": 98,
+   "seen": "Routine box marked with X"
+  },
+  "insurance_id": {
+   "value": "JN-88147143",
+   "rating": 93,
+   "seen": "Member ID JN-88147143"
+  },
+  "insurance_company": {
+   "value": "Tarnwick Care Plan",
+   "rating": 97,
+   "seen": "Insurance company: Tarnwick Care Plan"
+  },
+  "referring_fax": {
+   "value": "(419) 555-0131",
+   "rating": 96,
+   "seen": "Office fax (419) 555-0131"
+  },
+  "phone": {
+   "value": "(330) 555-0142",
+   "rating": 97,
+   "seen": "Patient phone (330) 555-0142"
+  },
+  "group_number": {
+   "value": "271986",
+   "rating": 95,
+   "seen": "Group # 271986"
+  },
+  "npi": {
+   "value": "2837290918",
+   "rating": 94,
+   "seen": "NPI 2837290918"
+  },
+  "referring_provider": {
+   "value": "Lucan Brevard, MD",
+   "rating": 97,
+   "seen": "Referring provider: Lucan Brevard, MD"
+  },
+  "date_sent": {
+   "value": "2026-11-17",
+   "rating": 95,
+   "seen": "Date 11/17/2026"
+  }
+ },
+ "attempts": 1,
+ "prompt_sha": "44a95940216bdfe9a3fafc87bf7f6c5fade42eeca2f9a335e83bbfe2f99a8285",
+ "page_sha": "52e5d5fa13f641a80f4baf47322d87fbe68e36ea42d5855746fa58e8ac4ef1f4",
+ "record_sha": "3f165044a69cfe0b3e79963e8cc9463586bb058b5f34113194d1ec2fab762185",
+ "notional_usd": 0.019719999999999998
+}

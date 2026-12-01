@@ -1,0 +1,70 @@
+{
+ "id": "R09",
+ "answer": {
+  "last_name": {
+   "value": "Ingersoll",
+   "rating": 99,
+   "seen": "Patient: Gideon Ingersoll"
+  },
+  "first_name": {
+   "value": "Gideon",
+   "rating": 99,
+   "seen": "Patient: Gideon Ingersoll"
+  },
+  "dob": {
+   "value": "1980-10-26",
+   "rating": 99,
+   "seen": "Date of birth: October 26, 1980"
+  },
+  "urgency": {
+   "value": "Routine",
+   "rating": 99,
+   "seen": "Urgency: Routine."
+  },
+  "insurance_id": {
+   "value": "WK-61215702",
+   "rating": 99,
+   "seen": "Member ID: WK-61215702"
+  },
+  "insurance_company": {
+   "value": "Fenmarch Mutual Health",
+   "rating": 99,
+   "seen": "Insurance: Fenmarch Mutual Health"
+  },
+  "referring_fax": {
+   "value": "(419) 555-0131",
+   "rating": 99,
+   "seen": "Phone (419) 555-0130 Fax (419) 555-0131"
+  },
+  "phone": {
+   "value": "(740) 555-0176",
+   "rating": 99,
+   "seen": "Patient phone: (740) 555-0176"
+  },
+  "group_number": {
+   "value": "332459",
+   "rating": 99,
+   "seen": "Group: 332459"
+  },
+  "npi": {
+   "value": "2837290918",
+   "rating": 99,
+   "seen": "NPI 2837290918"
+  },
+  "referring_provider": {
+   "value": "Lucan Brevard, MD",
+   "rating": 98,
+   "seen": "Sincerely, Lucan Brevard, MD"
+  },
+  "date_sent": {
+   "value": "2026-11-13",
+   "rating": 99,
+   "seen": "November 13, 2026"
+  }
+ },
+ "attempts": 1,
+ "prompt_sha": "405b81c3be4908173033bea9e1346201717807ffbd3930b367e08a6fc798327d",
+ "page_sha": "5654ad9fe5455f0007a870c6ecf9c4c4c19c0a8b3033aefc1b98fa4ba1fc456f",
+ "record_sha": "cc91b8803cbf929128208f2aa25efff1c9faa3460c2f171ea7c8ff6fb11a5a08",
+ "notional_usd": 0.0091294
+}
