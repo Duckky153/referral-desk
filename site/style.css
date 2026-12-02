@@ -191,3 +191,48 @@ h2 { color: var(--label); font-weight: 500; }
   .tabs .tl { display: none; }
   .tabs .ts { display: inline; }
 }
+
+/* less crowded, 2026-12-02: one result, one sentence and one main view on the first screen; 96px between sections */
+h1 .l1 { display: block; }
+.wrap { padding-top: 48px; }
+.body.lede { margin-top: 20px; max-width: 36em; }
+.hero { margin-top: 64px; max-width: 720px; }
+.hero h2 { margin-bottom: 16px; }
+.hero .panel { padding: 28px 32px 28px; }
+.hero .lead2 { font-size: 17px; line-height: 26px; max-width: 40em; }
+.box.sel .aitag { font-size: 15px; }
+.change, .refs { margin-top: 128px; }
+.change .what { margin: 0 0 20px; max-width: 40em; }
+.change table { margin-top: 8px; }
+.change th, .change td { font-size: 15px; }
+.change td { padding-top: 12px; padding-bottom: 12px; }
+.change .note { margin-top: 20px; max-width: 40em; font-size: 16px; line-height: 25px; }
+.reflist li.hdr { font-size: 15px; }
+.list li a { min-height: 48px; }
+.more { all: unset; cursor: pointer; display: inline-block; margin-top: 16px; font-size: 15px; font-weight: 500; color: var(--label); text-decoration: underline; text-underline-offset: 3px; }
+.more:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; border-radius: 4px; }
+.side .tag, .side .nav { font-size: 15px; }
+@media (max-width: 960px) {
+  .hero { margin-top: 40px; }
+  .hero .panel { padding: 20px 18px; }
+  .change, .refs { margin-top: 64px; }
+}
+.topbar { font-size: 15px; }
+.change .what, .change .note { max-width: 34em; }
+.wrap > h1 { text-wrap: balance; }
+@media (max-width: 960px) { h1 .l1 { display: inline; } }
+.body.lede { max-width: 33em; }
+.hero .lead2 { max-width: 31em; }
+@media (max-width: 960px) {
+  .side { padding: 10px 16px; gap: 4px 6px; }
+  .side .pname { padding: 0; font-size: 15px; line-height: 22px; }
+  .side .tag { order: 1; width: auto; flex: 1 1 auto; padding: 0; font-size: 15px; line-height: 22px; color: var(--sec); }
+  .side .tag::before { content: "\00b7\00a0"; }
+  .side nav, .side .bottom { order: 3; gap: 2px; }
+  .side .nav { padding: 4px 8px; margin-left: -8px; }
+  .side .nav .ico { display: none; }
+  .main > .topbar:not(.sticky) { height: 44px; }
+  .wrap { padding-top: 24px; }
+}
+.body.lede { max-width: 32em; }
+@media (max-width: 960px) { .hero { margin-top: 56px; } .side nav, .side .bottom { gap: 10px; } .side .nav { margin-left: 0; } .side nav { margin-left: -8px; } }

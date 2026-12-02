@@ -174,10 +174,6 @@
   {
    "text": "nothing on those 15 called for a change at all",
    "proof": "tests/test_page.py::test_rule_pick_none"
-  },
-  {
-   "text": "catches it every time (",
-   "proof": "tests/test_page.py::test_bar90_catches_all"
   }
  ]
 }

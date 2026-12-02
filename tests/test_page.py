@@ -87,31 +87,37 @@ class Wording(unittest.TestCase):
 
 
 class FirstScreen(unittest.TestCase):
-    def test_word_cap(self):
-        """The work area's first screen (top bar, headline, the line under it, the panel and the steps; not the
-        sidebar), rebuilt from the same data and templates as site/app.js, is at most 150 words."""
-        h, c, T = DESK["headline"], DESK["closest"], DESK["T"]
-        lines = ["Referral intake", f"{h['no_person']} of 30 referrals got no human check.",
-                 "One of them had a wrong field." if h["with_slip"] == 1 else "No referral had a wrong field.",
-                 f"{DESK['model']} read 30 made-up referrals, filling 12 fields each and rating how sure it was of each, out of 100. Fields under the bar of {T} went to a person (in this test, the answer key)."]
+    """The overview's first screen at 1360 x 900, rebuilt from the same data and templates as site/app.js: one headline
+    result, one sentence under it, at most three numbers and about 80 words outside the main view (the side menu, the
+    top bar, the headline and the sentence), and one main view (the wrong field)."""
+
+    def outside(self):
+        h, T = DESK["headline"], DESK["T"]
+        return [DESK["practice"], "Made-up practice", "Overview", "Referrals", "How it was tested", "Referral intake",
+                f"{h['no_person']} of 30 referrals got no human check.",
+                "One of them had a wrong field." if h["with_slip"] == 1 else "No referral had a wrong field.",
+                f"An AI agent read each made-up referral and rated how sure it was of each field; fields under the bar of {T} went to a person (in this test, a key of the right answers)."]
+
+    def test_words_and_numbers_outside_the_main_view(self):
+        text = " ".join(self.outside())
+        n = len(text.split())
+        self.assertLessEqual(n, 80, f"{n} words outside the main view")
+        numbers = re.findall(r"\d[\d,.]*", text)
+        self.assertLessEqual(len(numbers), 3, numbers)
+
+    def test_one_main_view(self):
+        c, T = DESK["closest"], DESK["T"]
         through = c["outcome"] == "slip"
-        lines += ["Wrong, not caught" if through else "The closest call", c["label"], str(c["read"]), "Read by the agent",
-                  f"Rated {c['rating']}, over the bar." if through else f"Rated {c['rating']}, under the bar of {T}, so it went to a person.",
-                  "The X sits between two boxes. The answer key says unclear." if c["key"] == "unclear" else f"The answer key has {c['key']}."]
-        origin = [x for x in DESK["bar"]["rests_on"] if x["field"] == c["field"]]
-        if origin:
-            lines.append(f"The bar was set to catch the warm-up round's one miss: this kind of mark, rated {origin[0]['rating']}.")
-        higher = [t for t in DESK["thresholds"] if t["T"] > c["max_rating"]]
-        if through and higher:
-            lines.append(f"A bar of {higher[0]['T']} catches it every time (six reads), and {higher[0]['no_person']} of 30 still get no check.")
-        lines += [f"Open referral {c['id'][1:]}", "Steps", "Rules: 12 fields, written first.",
-                  f"Answer key checked by another company's model: {DESK['audit']['scored_agree']} of {DESK['audit']['scored_of']} matched.",
-                  f"Bar: {T}, set on warm-up referrals.", "One prompt change on new referrals.", DESK["change"]["sentence"]]
-        n = len(" ".join(lines).split())
-        self.assertLessEqual(n, 150, f"{n} words on the first screen")
-        for fragment in ("filling 12 fields each and rating how sure it was of each, out of 100", "(in this test, the answer key)",
-                         "set on warm-up referrals.", "this kind of mark, rated "):
+        main = [("The wrong field" if through else "The closest call") + f": referral {c['id'][1:]}, " + c["label"].lower(), str(c["read"]),
+                f"Read by {DESK['model']}", (f"Rated {c['rating']}, over the bar." if through else f"Rated {c['rating']}, under the bar, so it went to a person.") +
+                (" The X sits between two boxes. The answer key says unclear." if c["key"] == "unclear" else f" The answer key has {c['key']}."),
+                f"Open referral {c['id'][1:]}"]
+        self.assertLessEqual(len(" ".join(main).split()), 40)
+        for fragment in ("rated how sure it was of each field; fields under the bar of ", " went to a person (in this test, a key of the right answers).", '"The wrong field"',
+                         'class="aitag">Read by ', '"How it was tested</a>'):
             self.assertIn(fragment, APP, fragment)
+        for gone in ("function steps()", "Reason, as written", "No human check: typed letters"):
+            self.assertNotIn(gone, APP, gone)
 
 
 def reads(label_dir, rid):

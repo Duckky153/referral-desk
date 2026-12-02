@@ -2,7 +2,8 @@
   "use strict";
   var D = null;
   var REPO = "https://github.com/Duckky153/referral-desk";
-  var state = { view: "overview", id: null, field: null, tab: "all", hash: "", lastRef: null };
+  var state = { view: "overview", id: null, field: null, tab: "all", hash: "", lastRef: null, allRefs: false };
+  var ROWS = 8;
   var FILM = new URLSearchParams(location.search).get("film") === "1" &&
     (location.hostname === "127.0.0.1" || location.hostname === "localhost");
   var app = document.getElementById("app");
@@ -64,11 +65,10 @@
 
   function side() {
     var onRefs = state.view === "referral" || state.hash === "referrals";
-    return '<aside class="side"><div class="pname">' + esc(D.practice) + '</div><div class="tag">Made-up practice and referrals</div>' +
+    return '<aside class="side"><div class="pname">' + esc(D.practice) + '</div><div class="tag">Made-up practice</div>' +
       '<nav aria-label="Views"><a class="nav" href="#"' + (onRefs ? "" : ' aria-current="page"') + ">" + I.grid + "Overview</a>" +
-      '<a class="nav" href="#referrals"' + (onRefs ? ' aria-current="page"' : "") + ">" + I.list + 'Referrals<span class="n">' + D.referrals.length + "</span></a></nav>" +
-      '<div class="bottom"><a class="nav" href="' + REPO + '#how-it-works">' + I.eye + "How it works (GitHub)</a>" +
-      '<a class="nav" href="' + REPO + '">' + I.out + "Code</a></div></aside>";
+      '<a class="nav" href="#referrals"' + (onRefs ? ' aria-current="page"' : "") + ">" + I.list + "Referrals</a></nav>" +
+      '<div class="bottom"><a class="nav" href="' + REPO + '#how-it-was-tested">' + I.eye + "How it was tested</a></div></aside>";
   }
 
   // a crop of the page around one field, never scaled above the page's own size
@@ -90,30 +90,12 @@
     if (!c) return '<h2>Wrong fields</h2><div class="panel"><p class="body" style="margin:0">Every field the agent read matched the answer key.</p></div>';
     var r = ref(c.id), f = fieldOf(r, c.field);
     var through = f.outcome === "slip";
-    var lower = D.thresholds.filter(function (t) { return t.T <= f.rating && t.T < D.T; }).map(function (t) { return t.T; }).pop();
-    var lines = [through ? "Rated " + f.rating + ", over the bar." :
-      "Rated " + f.rating + ", under the bar of " + D.T + ", so it went to a person.", esc(keyLine(f, r))];
-    var origin = D.bar.rests_on.filter(function (x) { return x.field === f.field; })[0];
-    if (origin) lines.push("The bar was set to catch the warm-up round's one miss: this kind of mark, rated " + origin.rating + ".");
-    var higher = D.thresholds.filter(function (t) { return t.T > c.max_rating; })[0];
-    if (through && higher) lines.push("A bar of " + higher.T + " catches it every time (" + words(c.reads) + " reads), and " + higher.no_person + " of 30 still get no check.");
-    if (!through && lower) lines.push("At a bar of " + lower + ", it would have gone through wrong.");
+    var line = (through ? "Rated " + f.rating + ", over the bar. " : "Rated " + f.rating + ", under the bar, so it went to a person. ") + keyLine(f, r);
     var cp = f.box ? crop(r, f, cropW()) : null;
-    return "<h2>" + (through ? "Wrong, not caught" : "The closest call") + '</h2><div class="panel"><div class="label" style="margin-bottom:8px">' + esc(f.label) + "</div>" +
+    return "<h2>" + (through ? "The wrong field" : "The closest call") + ": referral " + pad(r.n) + ", " + esc(inline(f.label)) + '</h2><div class="panel">' +
       (cp ? cp.html + '<div class="dots" style="margin-left:' + (cp.markLeft + 14) + 'px"></div>' : "") +
-      '<div class="box sel"><span>' + esc(shown(f.read)) + '</span><span class="aitag">Read by the agent</span></div>' +
-      lines.map(function (l) { return '<p class="lead2">' + l + "</p>"; }).join("") +
-      '<a class="open" href="#referral-' + pad(r.n) + '">Open referral ' + pad(r.n) + " " + I.arrow + "</a></div>";
-  }
-
-  function steps() {
-    var ch = D.change, met = ch.result === "met";
-    return "<h2>Steps</h2><ol>" +
-      '<li class="done">' + I.rules + '<div class="t"><b>Rules:</b> 12 fields, written first.</div></li>' +
-      '<li class="done">' + I.eye + '<div class="t"><b>Answer key</b> checked by another company\'s model: ' + D.audit.scored_agree + " of " + D.audit.scored_of + " matched.</div></li>" +
-      '<li class="done">' + I.gauge + '<div class="t"><b>Bar: ' + D.T + ",</b> set on warm-up referrals.</div></li>" +
-      '<li class="last">' + (met ? '<span class="check" aria-hidden="true">✓</span>' : '<span class="neutral" aria-hidden="true">' + I.swap + "</span>") +
-      '<div class="t"><b>One prompt change</b> on new referrals.<br><span class="res">' + esc(ch.sentence) + "</span></div></li></ol>";
+      '<div class="box sel"><span>' + esc(shown(f.read)) + '</span><span class="aitag">Read by ' + esc(D.model) + "</span></div>" +
+      '<p class="lead2">' + esc(line) + '</p><a class="open" href="#referral-' + pad(r.n) + '">Open referral ' + pad(r.n) + " " + I.arrow + "</a></div>";
   }
 
   function changeTable() {
@@ -123,24 +105,17 @@
     var moved = rise > 0 ? "Fields with no check rose " + rise + " points" : rise < 0 ? "Fields with no check fell " + (-rise) + " points" : "Fields with no check stayed at " + pct(b.no_person_share);
     var wrongMore = a.slips > b.slips;
     var full = b.no_person_share >= 0.95 ? ", which left no room for a 5-point rise." : ".";
-    var testMoves = ch.surer.filter(function (s) { return !s.trial; }), trialMoves = ch.surer.filter(function (s) { return s.trial; });
-    var p2 = ch.surer.length ? "Ratings on the wrong fields moved both ways. " + testMoves.map(function (s) {
-      return "Referral " + s.id.slice(1) + "'s " + s.label + ": " + s.before + " before, " + s.after + " after.";
-    }).join(" ") + (trialMoves.length ? " On the trial referrals, " + trialMoves.map(function (s) {
-      return "referral " + s.id.slice(1) + "'s " + s.label + " " + s.way + " from " + s.before + " to " + s.after + (s.way === "rose" && +s.after >= D.T ? ", over the bar" : "");
-    }).join("; ") + "." : "") : "";
-    return '<section class="change" id="change"><h2>One prompt change, locked, then tested on the 15 test referrals</h2>' +
-      '<p class="body what">The 30 are 15 trial referrals, where the change was tried first, and 15 test referrals made after it was locked. 12 warm-up referrals set the bar.</p>' +
-      '<p class="body what">Two sentences added to the prompt: rate a clear handwritten insurance ID like a typed one, and under 90 if a character reads two ways.</p>' +
-      "<table><thead><tr><th>Each number: average of " + ch.reads_each + " reads</th><th>Before</th><th>After</th></tr></thead><tbody>" +
+    return '<section class="change" id="change"><h2>One prompt change, tested on 15 new referrals</h2>' +
+      '<p class="body what">Two sentences added to the prompt: rate a clear handwritten insurance ID like a typed one, and under 90 if a character reads two ways. ' +
+      "It was tried on 15 trial referrals, then tested on 15 new ones made after it was locked.</p>" +
+      "<table><thead><tr><th>Average of " + ch.reads_each + " reads</th><th>Before</th><th>After</th></tr></thead><tbody>" +
       '<tr class="goal"><td>Fields with no human check</td><td class=num>' + pct(b.no_person_share) + "</td><td class=num>" + pct(a.no_person_share) + "</td></tr>" +
       "<tr><td>Referrals with no human check (of\u00a015)</td><td class=num>" + num(b.no_person_referrals) + "</td><td class=num>" + num(a.no_person_referrals) + "</td></tr>" +
       "<tr><td>Wrong fields not caught</td><td class=num>" + num(b.slips) + "</td><td class=num>" + num(a.slips) + "</td></tr>" +
       "<tr><td>Insurance IDs read right but sent to a person</td><td class=num>" + num(avg(ch.target_needless[0])) + "</td><td class=num>" + num(avg(ch.target_needless[1])) + "</td></tr>" +
       "</tbody></table>" +
-      '<div class="note"><p>Goal, set in advance: 5 points more fields with no human check, and no more wrong fields. ' + moved + full +
-      (wrongMore ? " More wrong fields went through." : "") + "</p>" + (p2 ? "<p>" + p2 + "</p><p>With so few reads, that can't be told apart from run-to-run change.</p>" : "") +
-      "</div></section>";
+      '<p class="body note"><b>' + esc(ch.sentence) + "</b> Goal, set in advance: 5 points more fields with no human check, and no more wrong fields. " + moved + full +
+      (wrongMore ? " More wrong fields went through." : "") + "</p></section>";
   }
 
   function refRows(list) {
@@ -164,23 +139,23 @@
     var list = R.filter(function (r) {
       return state.tab === "all" || (state.tab === "slip" && r.slips) || (state.tab === "sent" && !r.no_person) || (state.tab === "none" && r.no_person && !r.slips);
     }).slice().sort(function (a, b) { return (b.slips - a.slips) || ((b.sent > 0) - (a.sent > 0)) || (a.n - b.n); });
-    var k = D.by_kind;
-    return '<section class="refs" id="referrals"><h2>Referrals</h2><p class="body kinds">' +
-      "No human check: typed letters " + k.typed.no_person + " of 10, fax-like forms " + k.fax.no_person + " of 10, handwritten-style forms " + k.hand.no_person + ' of 10.</p><div class="tabs" role="tablist">' + tabs.map(function (t) {
+    var shownList = state.allRefs || list.length <= ROWS + 2 ? list : list.slice(0, ROWS);
+    return '<section class="refs" id="referrals"><h2>Referrals</h2><div class="tabs" role="tablist">' + tabs.map(function (t) {
       var short = { all: "All", slip: "Wrong", sent: "To a person", none: "No check" }[t[0]];
       return '<button role="tab" data-tab="' + t[0] + '" aria-selected="' + (state.tab === t[0]) + '"><span class="tl">' + t[1] + '</span><span class="ts">' + short +
         '</span> <span class="n">' + t[2] + "</span></button>";
-    }).join("") + "</div>" + refRows(list) + "</section>";
+    }).join("") + "</div>" + refRows(shownList) +
+      (shownList.length < list.length ? '<button class="more" id="allrefs" type="button">Show all ' + list.length + "</button>" : "") + "</section>";
   }
 
   function overview() {
     var h = D.headline;
     return '<div class="topbar"><span class="crumb">Referral intake</span></div><div class="wrap">' +
-      "<h1>" + h.no_person + " of 30 referrals got no human check. " +
+      '<h1><span class="l1">' + h.no_person + " of 30 referrals got no human check.</span> " +
       (h.with_slip === 1 ? "One of them had a wrong field." : h.with_slip ? cap(words(h.with_slip)) + " of them had a wrong field." : "No referral had a wrong field.") + "</h1>" +
-      '<p class="body">' + esc(D.model) + " read 30 made-up referrals, filling 12 fields each and rating how sure it was of each, out of 100. Fields under the bar of " + D.T +
-      " went to a person (in this test, the answer key).</p>" +
-      '<div class="grid2"><section class="hero">' + closest() + '</section><section class="steps">' + steps() + "</section></div>" +
+      '<p class="body lede">An AI agent read each made-up referral and rated how sure it was of each field; fields under the bar of ' + D.T +
+      " went to a person (in this test, a key of the right answers).</p>" +
+      '<section class="hero">' + closest() + "</section>" +
       changeTable() + refsSection() + "</div>";
   }
 
@@ -239,9 +214,8 @@
       '<div class="task" id="task"><svg class="link" aria-hidden="true"><path id="linkpath" d=""/></svg>' +
       '<div class="docwell"><div class="stick">' + loupe + '<div class="doc"><img src="pages/' + r.id + '.png" alt="Referral ' + pad(r.n) + ", a made-up " + esc(r.kind_words.toLowerCase()) + '">' + mark + "</div></div></div>" +
       '<div class="fields"><div class="head"><p class="small" style="margin:0 0 6px">' + esc(r.kind_words) + " · " +
-      (r.set === "test" ? "Test referral" : "Trial referral") + " · Under " + D.T + " goes to a person" +
-      '</p><h1>From ' + esc(r.office) + '</h1><p class="small" style="margin:6px 0 0">Reason, as written: ' + esc(r.reason) + "</p>" +
-      notable(r) + '<p class="small hint">Numbers: how sure the agent was, of 100.</p></div>' + fh + "</div></div>";
+      (r.set === "test" ? "Test referral" : "Trial referral") + " · Rated out of 100; under " + D.T + " goes to a person" +
+      '</p><h1>From ' + esc(r.office) + "</h1>" + notable(r) + "</div>" + fh + "</div></div>";
   }
 
   // a right-angled dotted line from the page's edge, level with the outline, to the selected field; it runs only
@@ -318,9 +292,11 @@
     drawLink();
   }
   function bind() {
+    var ar = document.getElementById("allrefs");
+    if (ar) ar.onclick = function () { state.allRefs = true; render(); };
     [].forEach.call(document.querySelectorAll(".tabs button"), function (b, k, all) {
       b.setAttribute("tabindex", b.getAttribute("aria-selected") === "true" ? "0" : "-1");
-      b.onclick = function () { state.tab = b.getAttribute("data-tab"); render(); var t = document.querySelector('.tabs button[data-tab="' + state.tab + '"]'); if (t) t.focus(); };
+      b.onclick = function () { state.tab = b.getAttribute("data-tab"); state.allRefs = false; render(); var t = document.querySelector('.tabs button[data-tab="' + state.tab + '"]'); if (t) t.focus(); };
       b.onkeydown = function (e) {
         if (e.key !== "ArrowRight" && e.key !== "ArrowLeft") return;
         e.preventDefault(); e.stopPropagation();
