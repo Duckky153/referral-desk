@@ -1,8 +1,8 @@
 # Referral intake
 
-For Valerie Health's Agent Operations posting (https://jobs.ashbyhq.com/valeriehealth/f393fcb0-8955-4cf8-893a-ccd3e84921ec), which asks for someone who can "Use data and operational feedback to diagnose issues, prioritize improvements, and deliver measurable results." This tries that on one made-up practice's referral intake.
+A test of an AI agent on referral intake.
 
-An agent reads 30 made-up referrals for a made-up cardiology practice, fills 12 fields from each and rates how sure it is of each field, from 0 to 100. A field rated under a bar goes to a person; the bar is a cut-off on the agent's own rating, not a measure of how often it's right. The bar is set by a written rule on 12 warm-up referrals, the answer key is checked by another company's model before the agent reads those referrals, and one change to the agent's instructions is tested on referrals made after the change was locked.
+An agent reads 30 made-up referrals for a made-up cardiology practice, fills 12 fields from each and rates how sure it is of each field, from 0 to 100. A field rated under a bar goes to a person; the bar is a cut-off on the agent's own rating, not a measure of how often it's right. The bar is set by a written rule on 12 warm-up referrals, the answer key is checked by another company's model before the agent reads the pages, and one change to the agent's instructions is tested on referrals made after the change was locked.
 
 **The page:** https://duckky153.github.io/referral-desk/
 
