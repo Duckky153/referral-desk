@@ -236,3 +236,12 @@ h1 .l1 { display: block; }
 }
 .body.lede { max-width: 32em; }
 @media (max-width: 960px) { .hero { margin-top: 56px; } .side nav, .side .bottom { gap: 10px; } .side .nav { margin-left: 0; } .side nav { margin-left: -8px; } }
+@media (min-width: 961px) { .hero { margin-top: 48px; } }
+.hero .open { font-size: 15px; }
+.change .what, .change .note { max-width: 31em; }
+@media (max-width: 960px) {
+  .wrap > h1 { font-size: 28px; line-height: 32px; }
+  .hero .panel { padding: 16px 16px 18px; }
+  .hero .lead2 { font-size: 16px; line-height: 23px; margin-top: 10px; }
+}
+@media (max-width: 960px) { .hero { margin-top: 48px; } .hero .dots { height: 16px; } .main > .topbar:not(.sticky) { height: 40px; } .hero h2 { margin-bottom: 12px; } }

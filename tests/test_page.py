@@ -109,10 +109,10 @@ class FirstScreen(unittest.TestCase):
         c, T = DESK["closest"], DESK["T"]
         through = c["outcome"] == "slip"
         main = [("The wrong field" if through else "The closest call") + f": referral {c['id'][1:]}, " + c["label"].lower(), str(c["read"]),
-                f"Read by {DESK['model']}", (f"Rated {c['rating']}, over the bar." if through else f"Rated {c['rating']}, under the bar, so it went to a person.") +
+                f"Read by {DESK['model']}", (f"Rated {c['rating']} of 100, over the bar." if through else f"Rated {c['rating']} of 100, under the bar, so it went to a person.") +
                 (" The X sits between two boxes. The answer key says unclear." if c["key"] == "unclear" else f" The answer key has {c['key']}."),
-                f"Open referral {c['id'][1:]}"]
-        self.assertLessEqual(len(" ".join(main).split()), 40)
+                "The bar was set to catch this same kind of mark in the warm-up round.", f"Open referral {c['id'][1:]}"]
+        self.assertLessEqual(len(" ".join(main).split()), 60)
         for fragment in ("rated how sure it was of each field; fields under the bar of ", " went to a person (in this test, a key of the right answers).", '"The wrong field"',
                          'class="aitag">Read by ', '"How it was tested</a>'):
             self.assertIn(fragment, APP, fragment)

@@ -83,19 +83,21 @@
       "px;height:" + Math.round((b[3] - b[1] + 10) * s) + "px";
     return { html: '<div class="crop" style="' + st + '" role="img" aria-label="Part of referral ' + pad(r.n) + '"><span class="mark" style="' + mk + '"></span></div>', markLeft: ml };
   }
-  function cropW() { return Math.min(440, Math.max(260, window.innerWidth - (window.innerWidth > 960 ? 760 : 76))); }
+  function cropW() { return window.innerWidth > 960 ? Math.min(440, Math.max(260, window.innerWidth - 760)) : Math.min(270, window.innerWidth - 76); }
 
   function closest() {
     var c = D.closest;
     if (!c) return '<h2>Wrong fields</h2><div class="panel"><p class="body" style="margin:0">Every field the agent read matched the answer key.</p></div>';
     var r = ref(c.id), f = fieldOf(r, c.field);
     var through = f.outcome === "slip";
-    var line = (through ? "Rated " + f.rating + ", over the bar. " : "Rated " + f.rating + ", under the bar, so it went to a person. ") + keyLine(f, r);
+    var line = (through ? "Rated " + f.rating + " of 100, over the bar. " : "Rated " + f.rating + " of 100, under the bar, so it went to a person. ") + keyLine(f, r);
+    var origin = D.bar.rests_on.filter(function (x) { return x.field === f.field; })[0];
+    var why = origin ? "The bar was set to catch this same kind of mark in the warm-up round." : "";
     var cp = f.box ? crop(r, f, cropW()) : null;
     return "<h2>" + (through ? "The wrong field" : "The closest call") + ": referral " + pad(r.n) + ", " + esc(inline(f.label)) + '</h2><div class="panel">' +
       (cp ? cp.html + '<div class="dots" style="margin-left:' + (cp.markLeft + 14) + 'px"></div>' : "") +
       '<div class="box sel"><span>' + esc(shown(f.read)) + '</span><span class="aitag">Read by ' + esc(D.model) + "</span></div>" +
-      '<p class="lead2">' + esc(line) + '</p><a class="open" href="#referral-' + pad(r.n) + '">Open referral ' + pad(r.n) + " " + I.arrow + "</a></div>";
+      '<p class="lead2">' + esc(line) + "</p>" + (why ? '<p class="lead2">' + esc(why) + "</p>" : "") + '<a class="open" href="#referral-' + pad(r.n) + '">Open referral ' + pad(r.n) + " " + I.arrow + "</a></div>";
   }
 
   function changeTable() {
@@ -104,17 +106,17 @@
     var rise = Math.round((a.no_person_share - b.no_person_share) * 1000) / 10;
     var moved = rise > 0 ? "Fields with no check rose " + rise + " points" : rise < 0 ? "Fields with no check fell " + (-rise) + " points" : "Fields with no check stayed at " + pct(b.no_person_share);
     var wrongMore = a.slips > b.slips;
-    var full = b.no_person_share >= 0.95 ? ", which left no room for a 5-point rise." : ".";
-    return '<section class="change" id="change"><h2>One prompt change, tested on 15 new referrals</h2>' +
+    var full = b.no_person_share >= 0.95 ? ", which left no room for a 5\u2011point rise." : ".";
+    return '<section class="change" id="change"><h2>One prompt change, tested on 15 of the\u00a030</h2>' +
       '<p class="body what">Two sentences added to the prompt: rate a clear handwritten insurance ID like a typed one, and under 90 if a character reads two ways. ' +
-      "It was tried on 15 trial referrals, then tested on 15 new ones made after it was locked.</p>" +
+      "It was tried on 15 of the 30 first, then tested on the other 15, which were made after it was locked.</p>" +
       "<table><thead><tr><th>Average of " + ch.reads_each + " reads</th><th>Before</th><th>After</th></tr></thead><tbody>" +
       '<tr class="goal"><td>Fields with no human check</td><td class=num>' + pct(b.no_person_share) + "</td><td class=num>" + pct(a.no_person_share) + "</td></tr>" +
       "<tr><td>Referrals with no human check (of\u00a015)</td><td class=num>" + num(b.no_person_referrals) + "</td><td class=num>" + num(a.no_person_referrals) + "</td></tr>" +
       "<tr><td>Wrong fields not caught</td><td class=num>" + num(b.slips) + "</td><td class=num>" + num(a.slips) + "</td></tr>" +
       "<tr><td>Insurance IDs read right but sent to a person</td><td class=num>" + num(avg(ch.target_needless[0])) + "</td><td class=num>" + num(avg(ch.target_needless[1])) + "</td></tr>" +
       "</tbody></table>" +
-      '<p class="body note"><b>' + esc(ch.sentence) + "</b> Goal, set in advance: 5 points more fields with no human check, and no more wrong fields. " + moved + full +
+      '<p class="body note"><b>' + esc(ch.sentence) + "</b> It was written in the first run (later discarded), whose bar was 98, where many insurance IDs read right still went to a person; at\u00a0" + D.T + ", not one did. Goal, set in advance: 5 points more fields with no human check, and no more wrong fields. " + moved + full +
       (wrongMore ? " More wrong fields went through." : "") + "</p></section>";
   }
 
